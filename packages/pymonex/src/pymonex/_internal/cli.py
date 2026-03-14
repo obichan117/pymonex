@@ -8,6 +8,15 @@ from rich.table import Table
 
 from pymonex import Scouter
 
+_use_cache: bool = False
+
+
+def _cache_callback(value: bool) -> bool:
+    global _use_cache
+    _use_cache = value
+    return value
+
+
 app = typer.Typer(
     name="pymonex",
     help="Monex 銘柄スカウター CLI — Japanese stock analysis data",
@@ -16,8 +25,15 @@ app = typer.Typer(
 console = Console()
 
 
+@app.callback()
+def main(
+    cache: bool = typer.Option(False, "--cache", help="Enable ETag-based SQLite cache", callback=_cache_callback, is_eager=True),
+) -> None:
+    """Monex 銘柄スカウター CLI — Japanese stock analysis data."""
+
+
 def _get_scouter() -> Scouter:
-    s = Scouter()
+    s = Scouter(cache=_use_cache)
     if not s.restore_session():
         console.print("[red]Not logged in.[/red] Run [bold]pymonex login[/bold] first.")
         raise typer.Exit(1)
@@ -89,12 +105,51 @@ def karte(code: str = typer.Argument(help="Stock code")) -> None:
     _print_df(df, f"銘柄カルテ — {code}")
 
 
+@app.command(name="balance-sheet")
+def balance_sheet(code: str = typer.Argument(help="Stock code")) -> None:
+    """貸借対照表 — Balance sheet."""
+    s = _get_scouter()
+    df = s.balance_sheet(code)
+    _print_df(df, f"貸借対照表 — {code}")
+
+
+@app.command(name="cash-flow")
+def cash_flow(code: str = typer.Argument(help="Stock code")) -> None:
+    """キャッシュフロー推移 — Cash flow statement."""
+    s = _get_scouter()
+    df = s.cash_flow(code)
+    _print_df(df, f"キャッシュフロー推移 — {code}")
+
+
+@app.command()
+def employees(code: str = typer.Argument(help="Stock code")) -> None:
+    """従業員数・1人当り業績 — Headcount & per-employee metrics."""
+    s = _get_scouter()
+    df = s.employees(code)
+    _print_df(df, f"従業員数・1人当り業績 — {code}")
+
+
+@app.command()
+def summary(code: str = typer.Argument(help="Stock code")) -> None:
+    """銘柄概要 — Stock summary."""
+    s = _get_scouter()
+    df = s.summary(code)
+    _print_df(df, f"銘柄概要 — {code}")
+
+
+@app.command(name="company-info")
+def company_info(code: str = typer.Argument(help="Stock code")) -> None:
+    """企業情報 — Company information."""
+    s = _get_scouter()
+    df = s.company_info(code)
+    _print_df(df, f"企業情報 — {code}")
+
+
 @app.command()
 def search(query: str = typer.Argument(help="Stock name or code")) -> None:
     """Search stocks by name or code."""
     console.print(f"Searching for: {query}")
-    # TODO: implement search result display
-    raise NotImplementedError("TODO")
+    console.print("[dim]Search is not yet implemented. Coming soon.[/dim]")
 
 
 def _print_df(df, title: str) -> None:

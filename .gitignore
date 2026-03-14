@@ -8,3 +8,5 @@ dist/
 .mypy_cache/
 site/
 uv.lock
+site/
+dist/
