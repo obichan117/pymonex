@@ -27,6 +27,8 @@ from pymonex_core._internal.parsers.jsonp import (
     map_segment_data,
 )
 
+from pymonex._internal.db import ScouterCache
+
 logger = logging.getLogger(__name__)
 
 # Japanese column labels mirroring 銘柄スカウター website
@@ -124,15 +126,73 @@ def _models_to_df(models: list, columns: dict[str, str]) -> pd.DataFrame:
     return df
 
 
-def _fetch_json_or_none(
+def _fetch_json_safe(
     client: ScouterClient, data_type: str, code: str, **kwargs: Any
 ) -> dict[str, Any] | list | None:
-    """Fetch JSONP data, returning None if data is unavailable (403/404)."""
+    """Fetch JSONP data, returning None on 403/404."""
     try:
         return client.fetch_json(data_type, code, **kwargs)
     except httpx.HTTPStatusError as e:
         if e.response.status_code in (403, 404):
             logger.debug("No %s data for %s: %s", data_type, code, e.response.status_code)
+            return None
+        raise
+
+
+def _fetch_json_cached(
+    client: ScouterClient,
+    cache: ScouterCache,
+    data_type: str,
+    code: str,
+    *,
+    live: bool = False,
+) -> dict[str, Any] | list | None:
+    """Fetch JSONP data with cache + ETag conditional request.
+
+    When live=True, always fetches from network and updates cache.
+    When live=False, checks cache first, then does conditional fetch.
+    Returns None on 403/404.
+    """
+    if live:
+        # Bypass cache read, fetch fresh, update cache
+        try:
+            result = client.fetch_json_conditional(data_type, code)
+            if result.data is not None:
+                cache.write(code, data_type, result.data, result.etag)
+            return result.data
+        except httpx.HTTPStatusError as e:
+            if e.response.status_code in (403, 404):
+                return None
+            raise
+
+    # Cache-first path
+    entry = cache.read(code, data_type)
+
+    if entry is not None:
+        # Conditional fetch with ETag
+        try:
+            result = client.fetch_json_conditional(
+                data_type, code, if_none_match=entry.etag
+            )
+            if result.not_modified:
+                return entry.data
+            # Data changed — update cache
+            if result.data is not None:
+                cache.write(code, data_type, result.data, result.etag)
+                return result.data
+        except httpx.HTTPStatusError as e:
+            if e.response.status_code in (403, 404):
+                return None
+            raise
+
+    # No cache entry — full fetch
+    try:
+        result = client.fetch_json_conditional(data_type, code)
+        if result.data is not None:
+            cache.write(code, data_type, result.data, result.etag)
+        return result.data
+    except httpx.HTTPStatusError as e:
+        if e.response.status_code in (403, 404):
             return None
         raise
 
@@ -143,10 +203,16 @@ def _jsonp_to_df(
     code: str,
     mapper: Callable,
     columns: dict[str, str],
-    **fetch_kwargs: Any,
+    *,
+    cache: ScouterCache | None = None,
+    live: bool = False,
 ) -> pd.DataFrame:
-    """Fetch JSONP data → map to models → DataFrame. Returns empty on 403/404."""
-    data = _fetch_json_or_none(client, data_type, code, **fetch_kwargs)
+    """Fetch JSONP → map to models → DataFrame."""
+    if cache is not None:
+        data = _fetch_json_cached(client, cache, data_type, code, live=live)
+    else:
+        data = _fetch_json_safe(client, data_type, code)
+
     if data is None:
         return pd.DataFrame(columns=list(columns.values()))
     models = mapper(data)
@@ -165,14 +231,29 @@ class Scouter:
 
         df = s.financials("7203")
         df = s.quarterly("7203")
-        df = s.segments("7203")
-        df = s.dividends("7203")
+
+    With caching (ETag-based, SQLite-backed)::
+
+        s = Scouter(cache=True)
+        s.login()
+
+        df = s.financials("7203")              # cache-first + conditional fetch
+        df = s.financials("7203", live=True)   # force fresh, update cache
     """
 
-    def __init__(self, cookie_path: Path | None = None) -> None:
+    def __init__(
+        self,
+        cookie_path: Path | None = None,
+        *,
+        cache: bool = False,
+        cache_path: Path | None = None,
+    ) -> None:
         kwargs = {"cookie_path": cookie_path} if cookie_path else {}
         self._auth = ScouterAuth(**kwargs)
         self._client: ScouterClient | None = None
+        self._cache: ScouterCache | None = None
+        if cache:
+            self._cache = ScouterCache(cache_path) if cache_path else ScouterCache()
 
     def login(self, *, headless: bool = False) -> None:
         """Open browser for manual passkey authentication."""
@@ -197,35 +278,68 @@ class Scouter:
                 raise RuntimeError("Not authenticated. Call login() first or restore_session().")
         return self._client
 
-    def financials(self, code: str) -> pd.DataFrame:
-        """通期業績推移 — Annual financials matching the website table layout."""
-        return _jsonp_to_df(self._c, "zaimu_fy_all", code, map_annual_financials, _FY_COLUMNS)
+    def clear_cache(self, code: str | None = None) -> None:
+        """Clear cached data. If code is given, clear only that stock."""
+        if self._cache:
+            self._cache.clear(code)
 
-    def quarterly(self, code: str, *, cumulative: bool = False) -> pd.DataFrame:
+    # ── JSONP-backed methods ─────────────────────────────────────
+
+    def financials(self, code: str, *, live: bool = False) -> pd.DataFrame:
+        """通期業績推移 — Annual financials matching the website table layout."""
+        return _jsonp_to_df(
+            self._c, "zaimu_fy_all", code, map_annual_financials, _FY_COLUMNS,
+            cache=self._cache, live=live,
+        )
+
+    def quarterly(self, code: str, *, cumulative: bool = False, live: bool = False) -> pd.DataFrame:
         """四半期業績推移 — Quarterly financials."""
         if cumulative:
-            return _jsonp_to_df(self._c, "zaimu_4q_acc", code, map_quarterly_cumulative, _Q_COLUMNS)
-        return _jsonp_to_df(self._c, "zaimu_4q_all", code, map_quarterly_financials, _Q_COLUMNS)
+            return _jsonp_to_df(
+                self._c, "zaimu_4q_acc", code, map_quarterly_cumulative, _Q_COLUMNS,
+                cache=self._cache, live=live,
+            )
+        return _jsonp_to_df(
+            self._c, "zaimu_4q_all", code, map_quarterly_financials, _Q_COLUMNS,
+            cache=self._cache, live=live,
+        )
 
-    def cash_flow(self, code: str) -> pd.DataFrame:
+    def cash_flow(self, code: str, *, live: bool = False) -> pd.DataFrame:
         """キャッシュフロー推移."""
-        return _jsonp_to_df(self._c, "zaimu_fy_all", code, map_cash_flows, _CF_COLUMNS)
+        return _jsonp_to_df(
+            self._c, "zaimu_fy_all", code, map_cash_flows, _CF_COLUMNS,
+            cache=self._cache, live=live,
+        )
 
-    def balance_sheet(self, code: str) -> pd.DataFrame:
+    def balance_sheet(self, code: str, *, live: bool = False) -> pd.DataFrame:
         """貸借対照表."""
-        return _jsonp_to_df(self._c, "zaimu_bs", code, map_balance_sheets, _BS_COLUMNS)
+        return _jsonp_to_df(
+            self._c, "zaimu_bs", code, map_balance_sheets, _BS_COLUMNS,
+            cache=self._cache, live=live,
+        )
 
-    def employees(self, code: str) -> pd.DataFrame:
+    def employees(self, code: str, *, live: bool = False) -> pd.DataFrame:
         """従業員数・1人当り業績."""
-        return _jsonp_to_df(self._c, "employee", code, map_employee_data, _EMP_COLUMNS)
+        return _jsonp_to_df(
+            self._c, "employee", code, map_employee_data, _EMP_COLUMNS,
+            cache=self._cache, live=live,
+        )
 
-    def segments(self, code: str) -> pd.DataFrame:
+    def segments(self, code: str, *, live: bool = False) -> pd.DataFrame:
         """セグメント業績."""
-        return _jsonp_to_df(self._c, "segment_fy", code, map_segment_data, _SEG_COLUMNS)
+        return _jsonp_to_df(
+            self._c, "segment_fy", code, map_segment_data, _SEG_COLUMNS,
+            cache=self._cache, live=live,
+        )
 
-    def dividends(self, code: str) -> pd.DataFrame:
+    def dividends(self, code: str, *, live: bool = False) -> pd.DataFrame:
         """配当・株主還元."""
-        return _jsonp_to_df(self._c, "zaimu_dps", code, map_dividends, _DPS_COLUMNS)
+        return _jsonp_to_df(
+            self._c, "zaimu_dps", code, map_dividends, _DPS_COLUMNS,
+            cache=self._cache, live=live,
+        )
+
+    # ── HTML-backed methods (no cache — HTML pages have no-cache headers) ──
 
     def summary(self, code: str) -> pd.DataFrame:
         """銘柄概要 — Stock summary from page header."""

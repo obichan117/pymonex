@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+from dataclasses import dataclass
 from typing import Any
 
 import httpx
@@ -12,6 +13,20 @@ _SCOUTER_BASE = "https://monex.ifis.co.jp"
 _JSON_BASE = "https://img-sec.ifis.co.jp"
 
 _JSONP_WRAPPER_RE = re.compile(r"^[a-zA-Z0-9_]+\((.+)\);?\s*$", re.DOTALL)
+
+
+@dataclass
+class FetchResult:
+    """Result of a conditional JSONP fetch."""
+
+    data: dict[str, Any] | list | None
+    """Parsed JSON data. None if 304 Not Modified."""
+
+    etag: str | None
+    """ETag from response headers."""
+
+    not_modified: bool
+    """True if server returned 304 (data unchanged since last ETag)."""
 
 
 class ScouterClient:
@@ -108,6 +123,52 @@ class ScouterClient:
         resp.raise_for_status()
 
         return self._strip_jsonp(resp.text)
+
+    def fetch_json_conditional(
+        self,
+        data_type: str,
+        code: str,
+        *,
+        realtime: bool = False,
+        if_none_match: str | None = None,
+    ) -> FetchResult:
+        """Fetch JSONP data with conditional request support.
+
+        If ``if_none_match`` is provided, sends an ``If-None-Match`` header.
+        The server returns 304 (no body) if the data hasn't changed.
+
+        Args:
+            data_type: Endpoint name.
+            code: Stock code.
+            realtime: Use graph_rt/ base.
+            if_none_match: ETag from a previous fetch.
+
+        Returns:
+            FetchResult with data, etag, and not_modified flag.
+        """
+        base = "graph_rt" if realtime else "graph"
+        url = f"{_JSON_BASE}/{base}/{data_type}/{code}.json"
+
+        headers = {}
+        if if_none_match:
+            headers["If-None-Match"] = if_none_match
+
+        resp = self._http.get(url, headers=headers)
+
+        if resp.status_code == 304:
+            return FetchResult(
+                data=None,
+                etag=if_none_match,
+                not_modified=True,
+            )
+
+        resp.raise_for_status()
+
+        return FetchResult(
+            data=self._strip_jsonp(resp.text),
+            etag=resp.headers.get("etag"),
+            not_modified=False,
+        )
 
     @staticmethod
     def _strip_jsonp(text: str) -> dict[str, Any]:
