@@ -7,17 +7,21 @@ from pathlib import Path
 import pandas as pd
 from pymonex_core import ScouterAuth, ScouterClient
 from pymonex_core._internal.parsers.html import (
+    parse_analyst,
     parse_company_info,
     parse_karte,
     parse_stock_summary,
+    parse_valuation,
 )
 from pymonex_core._internal.parsers.jsonp import (
     map_annual_financials,
     map_balance_sheets,
     map_cash_flows,
+    map_dividends,
     map_employee_data,
     map_quarterly_cumulative,
     map_quarterly_financials,
+    map_segment_data,
 )
 
 # Japanese column labels mirroring 銘柄スカウター website
@@ -85,6 +89,21 @@ _EMP_COLUMNS = {
     "op_per_employee": "営業利益/人",
     "rp_per_employee": "経常利益/人",
     "ni_per_employee": "当期利益/人",
+}
+
+_SEG_COLUMNS = {
+    "fiscal_period": "決算期",
+    "segment_name": "セグメント",
+    "revenue": "売上高",
+    "revenue_yoy": "売上高前期比(%)",
+    "profit": "利益",
+    "profit_yoy": "利益前期比(%)",
+    "profit_pct": "利益率(%)",
+}
+
+_DPS_COLUMNS = {
+    "fiscal_period": "決算期",
+    "dps": "1株配当(円)",
 }
 
 
@@ -211,19 +230,27 @@ class Scouter:
 
     def segments(self, code: str) -> pd.DataFrame:
         """セグメント業績."""
-        raise NotImplementedError("TODO: segment parser not yet implemented")
+        data = self._c.fetch_json("segment_fy", code)
+        models = map_segment_data(data)
+        return _models_to_df(models, _SEG_COLUMNS)
 
     def dividends(self, code: str) -> pd.DataFrame:
         """配当・株主還元."""
-        raise NotImplementedError("TODO: dividend parser not yet implemented")
+        data = self._c.fetch_json("zaimu_dps", code)
+        models = map_dividends(data)
+        return _models_to_df(models, _DPS_COLUMNS)
 
     def analyst(self, code: str) -> pd.DataFrame:
         """アナリスト予想."""
-        raise NotImplementedError("TODO: analyst parser not yet implemented")
+        soup = self._c.fetch_page("report_est", code)
+        a = parse_analyst(soup, code)
+        return pd.DataFrame([a.model_dump()])
 
     def valuation(self, code: str) -> pd.DataFrame:
         """株価指標."""
-        raise NotImplementedError("TODO: valuation parser not yet implemented")
+        soup = self._c.fetch_page("report_index", code)
+        v = parse_valuation(soup, code)
+        return pd.DataFrame([v.model_dump()])
 
     def close(self) -> None:
         if self._client:

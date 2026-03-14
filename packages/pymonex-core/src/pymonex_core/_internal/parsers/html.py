@@ -7,10 +7,12 @@ import re
 from bs4 import BeautifulSoup, Tag
 
 from pymonex_core._internal.models import (
+    AnalystConsensus,
     CompanyInfo,
     Karte,
     KarteItem,
     StockSummary,
+    ValuationMetrics,
 )
 
 
@@ -254,3 +256,123 @@ def parse_financials_page(soup: BeautifulSoup, code: str) -> dict:
         "company_info": parse_company_info(soup, code),
         "karte": parse_karte(soup, code),
     }
+
+
+# ── Analyst page (report_est) ────────────────────────────────────
+
+def _find_section_table(soup: BeautifulSoup, heading: str) -> Tag | None:
+    """Find the first table after an h2 containing the given text."""
+    for h2 in soup.find_all("h2"):
+        if heading in h2.get_text():
+            return h2.find_next("table")
+    return None
+
+
+def parse_analyst(soup: BeautifulSoup, code: str) -> AnalystConsensus:
+    """Parse analyst consensus data from the report_est page.
+
+    Extracts rating distribution, target price, and analyst count.
+    """
+    # Rating distribution
+    rating = None
+    num_analysts = 0
+    rating_table = _find_section_table(soup, "レーティング分布")
+    if rating_table:
+        total_score = 0.0
+        total_people = 0
+        for tr in rating_table.find_all("tr"):
+            cells = [c.get_text(strip=True) for c in tr.find_all(["th", "td"])]
+            if len(cells) >= 2:
+                # Pattern: "強気(5点)" → score=5, "9人" → count=9
+                score_match = re.search(r"(\d)点", cells[0])
+                count_match = re.search(r"(\d+)人", cells[1])
+                if score_match and count_match:
+                    score = int(score_match.group(1))
+                    count = int(count_match.group(1))
+                    total_score += score * count
+                    total_people += count
+        if total_people > 0:
+            rating = round(total_score / total_people, 2)
+            num_analysts = total_people
+
+    # Target price
+    target_price = None
+    target_price_diff_pct = None
+    target_table = _find_section_table(soup, "目標株価コンセンサス")
+    if target_table:
+        rows = target_table.find_all("tr")
+        if len(rows) >= 2:
+            cells = [c.get_text(strip=True) for c in rows[1].find_all(["th", "td"])]
+            if len(cells) >= 3:
+                target_price = _parse_number(cells[0])
+                target_price_diff_pct = _parse_number(cells[2])
+
+    return AnalystConsensus(
+        code=code,
+        rating=rating,
+        target_price=target_price,
+        target_price_diff_pct=target_price_diff_pct,
+        num_analysts=num_analysts,
+    )
+
+
+# ── Valuation page (report_index) ────────────────────────────────
+
+def parse_valuation(soup: BeautifulSoup, code: str) -> ValuationMetrics:
+    """Parse valuation metrics from the report_index page.
+
+    Extracts PER, PBR, EV/EBITDA, and profitability ratios from the
+    指標一覧 section (same structure as report_zaimu bottom section).
+    """
+    # Build a lookup of all th→td pairs on the page
+    metrics: dict[str, str] = {}
+
+    for table in soup.find_all("table"):
+        rows = table.find_all("tr")
+        for tr in rows:
+            cells = tr.find_all(["th", "td"])
+            if len(cells) == 2:
+                label = cells[0].get_text(strip=True)
+                value = cells[1].get_text(strip=True)
+                if label:
+                    metrics[label] = value
+            elif len(cells) == 4:
+                # Summary-style 4-column rows
+                for i in range(0, 3, 2):
+                    label = cells[i].get_text(strip=True)
+                    value = cells[i + 1].get_text(strip=True)
+                    if label:
+                        metrics[label] = value
+
+        # Dedicated PER/PBR tables: header row has label, data row has value
+        # Pattern: row0 = ["予想PER", "", "株価", "予想1株当り利益"]
+        #          row1 = ["12.3倍", "", "3,370.0円", "273.9円"]
+        if len(rows) >= 2:
+            header = [c.get_text(strip=True) for c in rows[0].find_all(["th", "td"])]
+            data = [c.get_text(strip=True) for c in rows[1].find_all(["th", "td"])]
+            if header and data:
+                if "予想PER" in header[0] and data and "倍" in data[0]:
+                    metrics["予想PER_top"] = data[0]
+                elif "実績PBR" in header[0] and data and "倍" in data[0]:
+                    metrics["実績PBR_top"] = data[0]
+
+    per = _parse_number(
+        metrics.get("予想PER_top", metrics.get("予想PER（会社予想）", ""))
+    )
+    pbr = _parse_number(
+        metrics.get("実績PBR_top", metrics.get("PBR", ""))
+    )
+
+    return ValuationMetrics(
+        code=code,
+        per_forecast=per,
+        per_relative_2yr=_parse_number(metrics.get("予想PER相対水準（2年）", "")),
+        per_relative_5yr=_parse_number(metrics.get("予想PER相対水準（5年）", "")),
+        pbr=pbr,
+        pbr_relative_2yr=_parse_number(metrics.get("PBR相対水準（2年）", "")),
+        pbr_relative_5yr=_parse_number(metrics.get("PBR相対水準（5年）", "")),
+        ev_ebitda=_parse_number(metrics.get("EV/EBITDA", "")),
+        roe=_parse_number(metrics.get("実績ROE", metrics.get("ROE(実)", ""))),
+        roa=_parse_number(metrics.get("実績ROA", metrics.get("ROA(実)", ""))),
+        roic=_parse_number(metrics.get("ROIC", metrics.get("ROIC(実)", ""))),
+    )

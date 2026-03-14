@@ -11,8 +11,10 @@ from pymonex_core._internal.models import (
     BalanceSheetRow,
     CashFlow,
     DebtMetrics,
+    DividendRow,
     EmployeeData,
     QuarterlyFinancials,
+    SegmentData,
 )
 
 _JSONP_RE = re.compile(r"^[a-zA-Z0-9_]+\((.+)\);?\s*$", re.DOTALL)
@@ -290,4 +292,78 @@ def map_employee_data(data: dict[str, Any]) -> list[EmployeeData]:
             rp_per_employee=_safe_float(d.get("rp_per_employee")),
             ni_per_employee=_safe_float(d.get("ni_per_employee")),
         ))
+    return result
+
+
+# ── Segment data (segment_fy) ────────────────────────────────────
+
+def _extract_graph_series(data: list[dict]) -> dict[str, list]:
+    """Extract named series data from graph performance array."""
+    return {s["name"]: s.get("data", []) for s in data}
+
+
+def map_segment_data(data: dict[str, Any]) -> list[SegmentData]:
+    """Map segment_fy JSONP data to SegmentData models.
+
+    The data has graph.sales and graph.prof, each with performance/prev/per series.
+    """
+    graph = data.get("graph", {})
+
+    sales_perf = _extract_graph_series(graph.get("sales", {}).get("performance", []))
+    sales_prev = _extract_graph_series(graph.get("sales", {}).get("prev", []))
+    prof_perf = _extract_graph_series(graph.get("prof", {}).get("performance", []))
+    prof_prev = _extract_graph_series(graph.get("prof", {}).get("prev", []))
+    prof_pct = _extract_graph_series(graph.get("prof", {}).get("per", []))
+
+    # Collect all segment names
+    segment_names = list(sales_perf.keys())
+
+    result = []
+    for seg_name in segment_names:
+        s_data = sales_perf.get(seg_name, [])
+        s_prev = {d: v for d, v in sales_prev.get(seg_name, [])}
+        p_data = {d: v for d, v in prof_perf.get(seg_name, [])}
+        p_prev = {d: v for d, v in prof_prev.get(seg_name, [])}
+        p_pct = {d: v for d, v in prof_pct.get(seg_name, [])}
+
+        for date, revenue in s_data:
+            result.append(SegmentData(
+                fiscal_period=date,
+                segment_name=seg_name,
+                revenue=_safe_float(revenue),
+                revenue_yoy=_safe_float(s_prev.get(date)),
+                profit=_safe_float(p_data.get(date)),
+                profit_yoy=_safe_float(p_prev.get(date)),
+                profit_pct=_safe_float(p_pct.get(date)),
+            ))
+    return result
+
+
+# ── Dividend data (zaimu_dps) ────────────────────────────────────
+
+def map_dividends(data: list | dict) -> list[DividendRow]:
+    """Map zaimu_dps JSONP chart data to DividendRow models.
+
+    The data is an array with a single series named '配当'.
+    """
+    series_list = data if isinstance(data, list) else data.get("table", [])
+
+    result = []
+    for series in series_list:
+        if not isinstance(series, dict) or "data" not in series:
+            continue
+        for point in series["data"]:
+            date_str, value = point[0], point[1]
+            # Date format: "YY/MM" or "YY/MM(予)"
+            is_forecast = "(予)" in str(date_str)
+            clean_date = str(date_str).replace("(予)", "")
+            # Convert "YY/MM" → "20YY/MM"
+            parts = clean_date.split("/")
+            if len(parts) == 2 and len(parts[0]) == 2:
+                clean_date = f"20{parts[0]}/{parts[1]}"
+            fiscal_period = f"{clean_date}{'(予)' if is_forecast else ''}"
+            result.append(DividendRow(
+                fiscal_period=fiscal_period,
+                dps=_safe_float(value),
+            ))
     return result

@@ -11,16 +11,20 @@ from pymonex_core._internal.parsers.jsonp import (
     map_balance_sheets,
     map_cash_flows,
     map_debt_metrics,
+    map_dividends,
     map_employee_data,
     map_quarterly_cumulative,
     map_quarterly_financials,
+    map_segment_data,
     parse_jsonp_response,
 )
 from pymonex_core._internal.parsers.html import (
+    parse_analyst,
     parse_company_info,
     parse_financials_page,
     parse_karte,
     parse_stock_summary,
+    parse_valuation,
 )
 
 FIXTURES = Path(__file__).parent / "fixtures"
@@ -284,3 +288,113 @@ class TestFinancialsPage:
         assert "summary" in result
         assert "company_info" in result
         assert "karte" in result
+
+
+# ── Segment mapper ───────────────────────────────────────────────
+
+
+@pytest.fixture()
+def segment_data():
+    return _load_json("jsonp_segment_fy_7203.json")
+
+
+class TestSegmentData:
+    def test_maps_segment_rows(self, segment_data):
+        result = map_segment_data(segment_data)
+        assert len(result) > 0
+
+    def test_segment_names(self, segment_data):
+        result = map_segment_data(segment_data)
+        names = {r.segment_name for r in result}
+        assert "自動車" in names
+        assert "金融" in names
+
+    def test_auto_segment_values(self, segment_data):
+        result = map_segment_data(segment_data)
+        auto = [r for r in result if r.segment_name == "自動車"]
+        assert len(auto) == 5  # 5 years of data
+        first = auto[0]
+        assert first.fiscal_period == "2021/03"
+        assert first.revenue == 24651552.0
+        assert first.profit is not None
+
+    def test_yoy_and_pct(self, segment_data):
+        result = map_segment_data(segment_data)
+        auto = [r for r in result if r.segment_name == "自動車"]
+        assert auto[0].revenue_yoy is not None
+        assert auto[0].profit_pct is not None
+
+
+# ── Dividend mapper ──────────────────────────────────────────────
+
+
+@pytest.fixture()
+def dps_data():
+    return _load_json("jsonp_zaimu_dps_7203.json")
+
+
+class TestDividends:
+    def test_maps_dividend_rows(self, dps_data):
+        result = map_dividends(dps_data)
+        assert len(result) == 13
+
+    def test_first_dividend(self, dps_data):
+        result = map_dividends(dps_data)
+        first = result[0]
+        assert first.fiscal_period == "2014/03"
+        assert first.dps == 33.0
+
+    def test_forecast_label(self, dps_data):
+        result = map_dividends(dps_data)
+        last = result[-1]
+        assert "(予)" in last.fiscal_period
+        assert last.dps == 95.0
+
+
+# ── Analyst HTML parser ──────────────────────────────────────────
+
+
+@pytest.fixture()
+def est_html():
+    return _load_html("report_est_7203.html")
+
+
+class TestAnalyst:
+    def test_rating(self, est_html):
+        result = parse_analyst(est_html, "7203")
+        assert result.code == "7203"
+        assert result.rating is not None
+        assert result.rating > 4.0  # Toyota is rated bullish
+
+    def test_analyst_count(self, est_html):
+        result = parse_analyst(est_html, "7203")
+        assert result.num_analysts >= 10
+
+    def test_target_price(self, est_html):
+        result = parse_analyst(est_html, "7203")
+        assert result.target_price is not None
+        assert result.target_price > 3000
+        assert result.target_price_diff_pct is not None
+
+
+# ── Valuation HTML parser ────────────────────────────────────────
+
+
+@pytest.fixture()
+def index_html():
+    return _load_html("report_index_7203.html")
+
+
+class TestValuation:
+    def test_per_pbr(self, index_html):
+        result = parse_valuation(index_html, "7203")
+        assert result.code == "7203"
+        assert result.per_forecast is not None
+        assert result.per_forecast > 5
+        assert result.pbr is not None
+        assert result.pbr > 0.5
+
+    def test_profitability(self, index_html):
+        result = parse_valuation(index_html, "7203")
+        assert result.roe is not None
+        assert result.roa is not None
