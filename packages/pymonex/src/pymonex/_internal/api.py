@@ -2,8 +2,11 @@
 
 from __future__ import annotations
 
+import logging
 from pathlib import Path
+from typing import Any, Callable
 
+import httpx
 import pandas as pd
 from pymonex_core import ScouterAuth, ScouterClient
 from pymonex_core._internal.parsers.html import (
@@ -23,6 +26,8 @@ from pymonex_core._internal.parsers.jsonp import (
     map_quarterly_financials,
     map_segment_data,
 )
+
+logger = logging.getLogger(__name__)
 
 # Japanese column labels mirroring 銘柄スカウター website
 _FY_COLUMNS = {
@@ -109,13 +114,43 @@ _DPS_COLUMNS = {
 
 def _models_to_df(models: list, columns: dict[str, str]) -> pd.DataFrame:
     """Convert a list of Pydantic models to a DataFrame with Japanese columns."""
+    if not models:
+        return pd.DataFrame(columns=list(columns.values()))
     rows = [m.model_dump() for m in models]
     df = pd.DataFrame(rows)
-    # Select and rename only columns that exist
     available = [c for c in columns if c in df.columns]
     df = df[available]
     df = df.rename(columns={k: v for k, v in columns.items() if k in available})
     return df
+
+
+def _fetch_json_or_none(
+    client: ScouterClient, data_type: str, code: str, **kwargs: Any
+) -> dict[str, Any] | list | None:
+    """Fetch JSONP data, returning None if data is unavailable (403/404)."""
+    try:
+        return client.fetch_json(data_type, code, **kwargs)
+    except httpx.HTTPStatusError as e:
+        if e.response.status_code in (403, 404):
+            logger.debug("No %s data for %s: %s", data_type, code, e.response.status_code)
+            return None
+        raise
+
+
+def _jsonp_to_df(
+    client: ScouterClient,
+    data_type: str,
+    code: str,
+    mapper: Callable,
+    columns: dict[str, str],
+    **fetch_kwargs: Any,
+) -> pd.DataFrame:
+    """Fetch JSONP data → map to models → DataFrame. Returns empty on 403/404."""
+    data = _fetch_json_or_none(client, data_type, code, **fetch_kwargs)
+    if data is None:
+        return pd.DataFrame(columns=list(columns.values()))
+    models = mapper(data)
+    return _models_to_df(models, columns)
 
 
 class Scouter:
@@ -164,57 +199,50 @@ class Scouter:
 
     def financials(self, code: str) -> pd.DataFrame:
         """通期業績推移 — Annual financials matching the website table layout."""
-        data = self._c.fetch_json("zaimu_fy_all", code)
-        models = map_annual_financials(data)
-        return _models_to_df(models, _FY_COLUMNS)
+        return _jsonp_to_df(self._c, "zaimu_fy_all", code, map_annual_financials, _FY_COLUMNS)
 
     def quarterly(self, code: str, *, cumulative: bool = False) -> pd.DataFrame:
         """四半期業績推移 — Quarterly financials."""
         if cumulative:
-            data = self._c.fetch_json("zaimu_4q_acc", code)
-            models = map_quarterly_cumulative(data)
-        else:
-            data = self._c.fetch_json("zaimu_4q_all", code)
-            models = map_quarterly_financials(data)
-        return _models_to_df(models, _Q_COLUMNS)
+            return _jsonp_to_df(self._c, "zaimu_4q_acc", code, map_quarterly_cumulative, _Q_COLUMNS)
+        return _jsonp_to_df(self._c, "zaimu_4q_all", code, map_quarterly_financials, _Q_COLUMNS)
 
     def cash_flow(self, code: str) -> pd.DataFrame:
         """キャッシュフロー推移."""
-        data = self._c.fetch_json("zaimu_fy_all", code)
-        models = map_cash_flows(data)
-        return _models_to_df(models, _CF_COLUMNS)
+        return _jsonp_to_df(self._c, "zaimu_fy_all", code, map_cash_flows, _CF_COLUMNS)
 
     def balance_sheet(self, code: str) -> pd.DataFrame:
         """貸借対照表."""
-        data = self._c.fetch_json("zaimu_bs", code)
-        models = map_balance_sheets(data)
-        return _models_to_df(models, _BS_COLUMNS)
+        return _jsonp_to_df(self._c, "zaimu_bs", code, map_balance_sheets, _BS_COLUMNS)
 
     def employees(self, code: str) -> pd.DataFrame:
         """従業員数・1人当り業績."""
-        data = self._c.fetch_json("employee", code)
-        models = map_employee_data(data)
-        return _models_to_df(models, _EMP_COLUMNS)
+        return _jsonp_to_df(self._c, "employee", code, map_employee_data, _EMP_COLUMNS)
+
+    def segments(self, code: str) -> pd.DataFrame:
+        """セグメント業績."""
+        return _jsonp_to_df(self._c, "segment_fy", code, map_segment_data, _SEG_COLUMNS)
+
+    def dividends(self, code: str) -> pd.DataFrame:
+        """配当・株主還元."""
+        return _jsonp_to_df(self._c, "zaimu_dps", code, map_dividends, _DPS_COLUMNS)
 
     def summary(self, code: str) -> pd.DataFrame:
         """銘柄概要 — Stock summary from page header."""
         soup = self._c.fetch_page("report_zaimu", code)
         s = parse_stock_summary(soup, code)
-        df = pd.DataFrame([s.model_dump()])
-        return df
+        return pd.DataFrame([s.model_dump()])
 
     def company_info(self, code: str) -> pd.DataFrame:
         """企業情報."""
         soup = self._c.fetch_page("report_zaimu", code)
         info = parse_company_info(soup, code)
-        df = pd.DataFrame([info.model_dump()])
-        return df
+        return pd.DataFrame([info.model_dump()])
 
     def karte(self, code: str) -> pd.DataFrame:
         """銘柄カルテ — Stock health summary."""
         soup = self._c.fetch_page("report_zaimu", code)
         k = parse_karte(soup, code)
-        # Flatten karte items into rows
         rows = []
         for field_name in ["long_term_trend", "short_term_trend", "dividend",
                            "financial_health", "valuation", "analyst_rating"]:
@@ -227,18 +255,6 @@ class Scouter:
                     "サブ値": item.sub_value or "",
                 })
         return pd.DataFrame(rows)
-
-    def segments(self, code: str) -> pd.DataFrame:
-        """セグメント業績."""
-        data = self._c.fetch_json("segment_fy", code)
-        models = map_segment_data(data)
-        return _models_to_df(models, _SEG_COLUMNS)
-
-    def dividends(self, code: str) -> pd.DataFrame:
-        """配当・株主還元."""
-        data = self._c.fetch_json("zaimu_dps", code)
-        models = map_dividends(data)
-        return _models_to_df(models, _DPS_COLUMNS)
 
     def analyst(self, code: str) -> pd.DataFrame:
         """アナリスト予想."""

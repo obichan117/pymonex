@@ -99,6 +99,10 @@ def search(query: str = typer.Argument(help="Stock name or code")) -> None:
 
 def _print_df(df, title: str) -> None:
     """Print a pandas DataFrame as a Rich table."""
+    if df.empty:
+        console.print(f"[dim]{title}: データなし[/dim]")
+        return
+
     table = Table(title=title, show_lines=True)
 
     for col in df.columns:

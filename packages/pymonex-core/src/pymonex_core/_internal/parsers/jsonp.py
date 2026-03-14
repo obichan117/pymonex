@@ -66,7 +66,8 @@ def _safe_int(val: Any) -> int | None:
 
 def map_annual_financials(data: dict[str, Any]) -> list[AnnualFinancials]:
     """Map zaimu_fy_all JSONP data to AnnualFinancials models."""
-    rows = data.get("table", [])
+    raw = data.get("table", [])
+    rows = raw if isinstance(raw, list) else []
     result = []
     for row in rows:
         fy = row.get("FISCAL_YEAR")
@@ -102,7 +103,8 @@ def map_cash_flows(data: dict[str, Any]) -> list[CashFlow]:
 
     Cash flow fields are embedded in the annual financials response.
     """
-    rows = data.get("table", [])
+    raw = data.get("table", [])
+    rows = raw if isinstance(raw, list) else []
     result = []
     for row in rows:
         fy = row.get("FISCAL_YEAR")
@@ -131,7 +133,8 @@ def map_cash_flows(data: dict[str, Any]) -> list[CashFlow]:
 
 def map_quarterly_financials(data: dict[str, Any]) -> list[QuarterlyFinancials]:
     """Map zaimu_4q_all JSONP data to QuarterlyFinancials models."""
-    rows = data.get("table", [])
+    raw = data.get("table", [])
+    rows = raw if isinstance(raw, list) else []
     result = []
     for row in rows:
         fy = row.get("FISCAL_YEAR")
@@ -156,7 +159,8 @@ def map_quarterly_financials(data: dict[str, Any]) -> list[QuarterlyFinancials]:
 
 def map_quarterly_cumulative(data: dict[str, Any]) -> list[QuarterlyFinancials]:
     """Map zaimu_4q_acc JSONP data to QuarterlyFinancials models (cumulative)."""
-    rows = data.get("table", [])
+    raw = data.get("table", [])
+    rows = raw if isinstance(raw, list) else []
     result = []
     for row in rows:
         fy = row.get("FISCAL_YEAR")
@@ -186,7 +190,8 @@ def map_balance_sheets(data: dict[str, Any]) -> list[BalanceSheetRow]:
 
     The data is a flat array of balance sheet snapshots per fiscal year.
     """
-    rows = data.get("table", [])
+    raw = data.get("table", [])
+    rows = raw if isinstance(raw, list) else []
     result = []
     for row in rows:
         fy = row.get("FISCAL_YEAR")
@@ -260,7 +265,8 @@ def map_employee_data(data: dict[str, Any]) -> list[EmployeeData]:
     # Build lookup by series name
     series: dict[str, list] = {}
     for s in performance:
-        series[s["name"]] = s.get("data", [])
+        if isinstance(s, dict) and "name" in s:
+            series[s["name"]] = s.get("data", [])
 
     headcount_data = series.get("従業員数", [])
     revenue_data = series.get("売上高", [])
@@ -297,9 +303,13 @@ def map_employee_data(data: dict[str, Any]) -> list[EmployeeData]:
 
 # ── Segment data (segment_fy) ────────────────────────────────────
 
-def _extract_graph_series(data: list[dict]) -> dict[str, list]:
+def _extract_graph_series(data: list) -> dict[str, list]:
     """Extract named series data from graph performance array."""
-    return {s["name"]: s.get("data", []) for s in data}
+    result: dict[str, list] = {}
+    for s in data:
+        if isinstance(s, dict) and "name" in s:
+            result[s["name"]] = s.get("data", [])
+    return result
 
 
 def map_segment_data(data: dict[str, Any]) -> list[SegmentData]:
