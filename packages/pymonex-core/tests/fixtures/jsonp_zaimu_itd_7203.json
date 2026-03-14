@@ -1,0 +1,1051 @@
+{
+  "table": [
+    {
+      "FISCAL_YEAR": 200703,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "TOTAL_ASSET": "32574779",
+      "OWNERS_EQUITY": "11836092",
+      "Capital_Ratio": 36.335,
+      "BS_INTEREST_BEARING_BALANCE": "12129092",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 37.235,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 102.475,
+      "BS_NET_DEBT": "10202004",
+      "BS_NET_DE_RATIO": 86.194
+    },
+    {
+      "FISCAL_YEAR": 200803,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "TOTAL_ASSET": "32458320",
+      "OWNERS_EQUITY": "11869527",
+      "Capital_Ratio": 36.569,
+      "BS_INTEREST_BEARING_BALANCE": "12210083",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 37.618,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 102.869,
+      "BS_NET_DEBT": "10446763",
+      "BS_NET_DE_RATIO": 88.013
+    },
+    {
+      "FISCAL_YEAR": 200903,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "TOTAL_ASSET": "29062037",
+      "OWNERS_EQUITY": "10061207",
+      "Capital_Ratio": 34.62,
+      "BS_INTEREST_BEARING_BALANCE": "12618653",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 43.42,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 125.419,
+      "BS_NET_DEBT": "10129195",
+      "BS_NET_DE_RATIO": 100.676
+    },
+    {
+      "FISCAL_YEAR": 201003,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "TOTAL_ASSET": "30349287",
+      "OWNERS_EQUITY": "10359723",
+      "Capital_Ratio": 34.135,
+      "BS_INTEREST_BEARING_BALANCE": "12513406",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 41.231,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 120.789,
+      "BS_NET_DEBT": "10254936",
+      "BS_NET_DE_RATIO": 98.989
+    },
+    {
+      "FISCAL_YEAR": 201103,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "TOTAL_ASSET": "29818166",
+      "OWNERS_EQUITY": "10332371",
+      "Capital_Ratio": 34.651,
+      "BS_INTEREST_BEARING_BALANCE": "12401056",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 41.589,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 120.021,
+      "BS_NET_DEBT": "10116473",
+      "BS_NET_DE_RATIO": 97.91
+    },
+    {
+      "FISCAL_YEAR": 201203,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "TOTAL_ASSET": "30650965",
+      "OWNERS_EQUITY": "10550261",
+      "Capital_Ratio": 34.421,
+      "BS_INTEREST_BEARING_BALANCE": "12005546",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 39.169,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 113.794,
+      "BS_NET_DEBT": "10246045",
+      "BS_NET_DE_RATIO": 97.117
+    },
+    {
+      "FISCAL_YEAR": 201303,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "TOTAL_ASSET": "35483317",
+      "OWNERS_EQUITY": "12148035",
+      "Capital_Ratio": 34.236,
+      "BS_INTEREST_BEARING_BALANCE": "14131780",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 39.827,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 116.33,
+      "BS_NET_DEBT": "12306783",
+      "BS_NET_DE_RATIO": 101.307
+    },
+    {
+      "FISCAL_YEAR": 201403,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "TOTAL_ASSET": "41437473",
+      "OWNERS_EQUITY": "14469148",
+      "Capital_Ratio": 34.918,
+      "BS_INTEREST_BEARING_BALANCE": "16327393",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 39.402,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 112.843,
+      "BS_NET_DEBT": "14106016",
+      "BS_NET_DE_RATIO": 97.49
+    },
+    {
+      "FISCAL_YEAR": 201503,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "TOTAL_ASSET": "47729830",
+      "OWNERS_EQUITY": "16788131",
+      "Capital_Ratio": 35.173,
+      "BS_INTEREST_BEARING_BALANCE": "18977887",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 39.761,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 113.043,
+      "BS_NET_DEBT": "16544009",
+      "BS_NET_DE_RATIO": 98.546
+    },
+    {
+      "FISCAL_YEAR": 201603,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "TOTAL_ASSET": "47427597",
+      "OWNERS_EQUITY": "16746935",
+      "Capital_Ratio": 35.311,
+      "BS_INTEREST_BEARING_BALANCE": "18293153",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 38.571,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 109.233,
+      "BS_NET_DEBT": "14321691",
+      "BS_NET_DE_RATIO": 85.518
+    },
+    {
+      "FISCAL_YEAR": 201703,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "TOTAL_ASSET": "48750186",
+      "OWNERS_EQUITY": "17514812",
+      "Capital_Ratio": 35.928,
+      "BS_INTEREST_BEARING_BALANCE": "19155727",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 39.294,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 109.369,
+      "BS_NET_DEBT": "15077998",
+      "BS_NET_DE_RATIO": 86.087
+    },
+    {
+      "FISCAL_YEAR": 201803,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "TOTAL_ASSET": "50308249",
+      "OWNERS_EQUITY": "18735982",
+      "Capital_Ratio": 37.242,
+      "BS_INTEREST_BEARING_BALANCE": "19347564",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 38.458,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 103.264,
+      "BS_NET_DEBT": "15394051",
+      "BS_NET_DE_RATIO": 82.163
+    },
+    {
+      "FISCAL_YEAR": 201903,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "TOTAL_ASSET": "51936949",
+      "OWNERS_EQUITY": "19348152",
+      "Capital_Ratio": 37.253,
+      "BS_INTEREST_BEARING_BALANCE": "20150178",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 38.797,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 104.145,
+      "BS_NET_DEBT": "15449122",
+      "BS_NET_DE_RATIO": 79.848
+    },
+    {
+      "FISCAL_YEAR": 202003,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "TOTAL_ASSET": "52680436",
+      "OWNERS_EQUITY": "20060618",
+      "Capital_Ratio": 38.08,
+      "BS_INTEREST_BEARING_BALANCE": "20833924",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 39.548,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 103.855,
+      "BS_NET_DEBT": "15815186",
+      "BS_NET_DE_RATIO": 78.837
+    },
+    {
+      "FISCAL_YEAR": 202103,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "TOTAL_ASSET": "62267140",
+      "OWNERS_EQUITY": "23404547",
+      "Capital_Ratio": 37.587,
+      "BS_INTEREST_BEARING_BALANCE": "25659635",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 41.209,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 109.635,
+      "BS_NET_DEBT": "17992557",
+      "BS_NET_DE_RATIO": 76.876
+    },
+    {
+      "FISCAL_YEAR": 202203,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "TOTAL_ASSET": "67688771",
+      "OWNERS_EQUITY": "26245969",
+      "Capital_Ratio": 38.774,
+      "BS_INTEREST_BEARING_BALANCE": "26496358",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 39.144,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 100.954,
+      "BS_NET_DEBT": "19877008",
+      "BS_NET_DE_RATIO": 75.734
+    },
+    {
+      "FISCAL_YEAR": 202303,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "TOTAL_ASSET": "74303180",
+      "OWNERS_EQUITY": "28338706",
+      "Capital_Ratio": 38.139,
+      "BS_INTEREST_BEARING_BALANCE": "29380273",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 39.541,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 103.675,
+      "BS_NET_DEBT": "21656813",
+      "BS_NET_DE_RATIO": 76.421
+    },
+    {
+      "FISCAL_YEAR": 202403,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "TOTAL_ASSET": "90114296",
+      "OWNERS_EQUITY": "34220991",
+      "Capital_Ratio": 37.975,
+      "BS_INTEREST_BEARING_BALANCE": "36561780",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 40.573,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 106.84,
+      "BS_NET_DEBT": "25542886",
+      "BS_NET_DE_RATIO": 74.641
+    },
+    {
+      "FISCAL_YEAR": 202503,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "TOTAL_ASSET": "93601350",
+      "OWNERS_EQUITY": "35924825",
+      "Capital_Ratio": 38.381,
+      "BS_INTEREST_BEARING_BALANCE": "38792879",
+      "BS_INTEREST_BEARING_BALANCE_DEBT": 41.445,
+      "BS_INTEREST_BEARING_BALANCE_RATIO": 107.983,
+      "BS_NET_DEBT": "27545634",
+      "BS_NET_DE_RATIO": 76.676
+    }
+  ],
+  "graph": {
+    "perf": [
+      {
+        "name": "総資産",
+        "data": [
+          [
+            "2007/03",
+            32574779
+          ],
+          [
+            "2008/03",
+            32458320
+          ],
+          [
+            "2009/03",
+            29062037
+          ],
+          [
+            "2010/03",
+            30349287
+          ],
+          [
+            "2011/03",
+            29818166
+          ],
+          [
+            "2012/03",
+            30650965
+          ],
+          [
+            "2013/03",
+            35483317
+          ],
+          [
+            "2014/03",
+            41437473
+          ],
+          [
+            "2015/03",
+            47729830
+          ],
+          [
+            "2016/03",
+            47427597
+          ],
+          [
+            "2017/03",
+            48750186
+          ],
+          [
+            "2018/03",
+            50308249
+          ],
+          [
+            "2019/03",
+            51936949
+          ],
+          [
+            "2020/03",
+            52680436
+          ],
+          [
+            "2021/03",
+            62267140
+          ],
+          [
+            "2022/03",
+            67688771
+          ],
+          [
+            "2023/03",
+            74303180
+          ],
+          [
+            "2024/03",
+            90114296
+          ],
+          [
+            "2025/03",
+            93601350
+          ]
+        ],
+        "type": "column",
+        "color": "#4f81bd",
+        "selected": true,
+        "visible": true
+      },
+      {
+        "name": "自己資本",
+        "data": [
+          [
+            "2007/03",
+            11836092
+          ],
+          [
+            "2008/03",
+            11869527
+          ],
+          [
+            "2009/03",
+            10061207
+          ],
+          [
+            "2010/03",
+            10359723
+          ],
+          [
+            "2011/03",
+            10332371
+          ],
+          [
+            "2012/03",
+            10550261
+          ],
+          [
+            "2013/03",
+            12148035
+          ],
+          [
+            "2014/03",
+            14469148
+          ],
+          [
+            "2015/03",
+            16788131
+          ],
+          [
+            "2016/03",
+            16746935
+          ],
+          [
+            "2017/03",
+            17514812
+          ],
+          [
+            "2018/03",
+            18735982
+          ],
+          [
+            "2019/03",
+            19348152
+          ],
+          [
+            "2020/03",
+            20060618
+          ],
+          [
+            "2021/03",
+            23404547
+          ],
+          [
+            "2022/03",
+            26245969
+          ],
+          [
+            "2023/03",
+            28338706
+          ],
+          [
+            "2024/03",
+            34220991
+          ],
+          [
+            "2025/03",
+            35924825
+          ]
+        ],
+        "type": "column",
+        "color": "#c0514d",
+        "selected": true,
+        "visible": true
+      },
+      {
+        "name": "有利子負債",
+        "data": [
+          [
+            "2007/03",
+            12129092
+          ],
+          [
+            "2008/03",
+            12210083
+          ],
+          [
+            "2009/03",
+            12618653
+          ],
+          [
+            "2010/03",
+            12513406
+          ],
+          [
+            "2011/03",
+            12401056
+          ],
+          [
+            "2012/03",
+            12005546
+          ],
+          [
+            "2013/03",
+            14131780
+          ],
+          [
+            "2014/03",
+            16327393
+          ],
+          [
+            "2015/03",
+            18977887
+          ],
+          [
+            "2016/03",
+            18293153
+          ],
+          [
+            "2017/03",
+            19155727
+          ],
+          [
+            "2018/03",
+            19347564
+          ],
+          [
+            "2019/03",
+            20150178
+          ],
+          [
+            "2020/03",
+            20833924
+          ],
+          [
+            "2021/03",
+            25659635
+          ],
+          [
+            "2022/03",
+            26496358
+          ],
+          [
+            "2023/03",
+            29380273
+          ],
+          [
+            "2024/03",
+            36561780
+          ],
+          [
+            "2025/03",
+            38792879
+          ]
+        ],
+        "type": "column",
+        "color": "#9abb59",
+        "selected": true,
+        "visible": true
+      },
+      {
+        "name": "純有利子負債",
+        "data": [
+          [
+            "2007/03",
+            10202004
+          ],
+          [
+            "2008/03",
+            10446763
+          ],
+          [
+            "2009/03",
+            10129195
+          ],
+          [
+            "2010/03",
+            10254936
+          ],
+          [
+            "2011/03",
+            10116473
+          ],
+          [
+            "2012/03",
+            10246045
+          ],
+          [
+            "2013/03",
+            12306783
+          ],
+          [
+            "2014/03",
+            14106016
+          ],
+          [
+            "2015/03",
+            16544009
+          ],
+          [
+            "2016/03",
+            14321691
+          ],
+          [
+            "2017/03",
+            15077998
+          ],
+          [
+            "2018/03",
+            15394051
+          ],
+          [
+            "2019/03",
+            15449122
+          ],
+          [
+            "2020/03",
+            15815186
+          ],
+          [
+            "2021/03",
+            17992557
+          ],
+          [
+            "2022/03",
+            19877008
+          ],
+          [
+            "2023/03",
+            21656813
+          ],
+          [
+            "2024/03",
+            25542886
+          ],
+          [
+            "2025/03",
+            27545634
+          ]
+        ],
+        "type": "column",
+        "color": "#8064a2",
+        "selected": true,
+        "visible": true
+      }
+    ],
+    "assets": [
+      {
+        "name": "自己資本比率",
+        "data": [
+          [
+            "2007/03",
+            36.3
+          ],
+          [
+            "2008/03",
+            36.6
+          ],
+          [
+            "2009/03",
+            34.6
+          ],
+          [
+            "2010/03",
+            34.1
+          ],
+          [
+            "2011/03",
+            34.7
+          ],
+          [
+            "2012/03",
+            34.4
+          ],
+          [
+            "2013/03",
+            34.2
+          ],
+          [
+            "2014/03",
+            34.9
+          ],
+          [
+            "2015/03",
+            35.2
+          ],
+          [
+            "2016/03",
+            35.3
+          ],
+          [
+            "2017/03",
+            35.9
+          ],
+          [
+            "2018/03",
+            37.2
+          ],
+          [
+            "2019/03",
+            37.3
+          ],
+          [
+            "2020/03",
+            38.1
+          ],
+          [
+            "2021/03",
+            37.6
+          ],
+          [
+            "2022/03",
+            38.8
+          ],
+          [
+            "2023/03",
+            38.1
+          ],
+          [
+            "2024/03",
+            38
+          ],
+          [
+            "2025/03",
+            38.4
+          ]
+        ],
+        "type": "line",
+        "legendIndex": 1,
+        "color": "#c0514d",
+        "marker": {
+          "symbol": "square",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": true,
+        "visible": true
+      },
+      {
+        "name": "有利子負債依存度",
+        "data": [
+          [
+            "2007/03",
+            37.2
+          ],
+          [
+            "2008/03",
+            37.6
+          ],
+          [
+            "2009/03",
+            43.4
+          ],
+          [
+            "2010/03",
+            41.2
+          ],
+          [
+            "2011/03",
+            41.6
+          ],
+          [
+            "2012/03",
+            39.2
+          ],
+          [
+            "2013/03",
+            39.8
+          ],
+          [
+            "2014/03",
+            39.4
+          ],
+          [
+            "2015/03",
+            39.8
+          ],
+          [
+            "2016/03",
+            38.6
+          ],
+          [
+            "2017/03",
+            39.3
+          ],
+          [
+            "2018/03",
+            38.5
+          ],
+          [
+            "2019/03",
+            38.8
+          ],
+          [
+            "2020/03",
+            39.5
+          ],
+          [
+            "2021/03",
+            41.2
+          ],
+          [
+            "2022/03",
+            39.1
+          ],
+          [
+            "2023/03",
+            39.5
+          ],
+          [
+            "2024/03",
+            40.6
+          ],
+          [
+            "2025/03",
+            41.4
+          ]
+        ],
+        "type": "line",
+        "legendIndex": 2,
+        "color": "#9abb59",
+        "marker": {
+          "symbol": "triangle",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": true,
+        "visible": true
+      }
+    ],
+    "cap": [
+      {
+        "name": "有利子負債比率",
+        "data": [
+          [
+            "2007/03",
+            102.5
+          ],
+          [
+            "2008/03",
+            102.9
+          ],
+          [
+            "2009/03",
+            125.4
+          ],
+          [
+            "2010/03",
+            120.8
+          ],
+          [
+            "2011/03",
+            120
+          ],
+          [
+            "2012/03",
+            113.8
+          ],
+          [
+            "2013/03",
+            116.3
+          ],
+          [
+            "2014/03",
+            112.8
+          ],
+          [
+            "2015/03",
+            113
+          ],
+          [
+            "2016/03",
+            109.2
+          ],
+          [
+            "2017/03",
+            109.4
+          ],
+          [
+            "2018/03",
+            103.3
+          ],
+          [
+            "2019/03",
+            104.1
+          ],
+          [
+            "2020/03",
+            103.9
+          ],
+          [
+            "2021/03",
+            109.6
+          ],
+          [
+            "2022/03",
+            101
+          ],
+          [
+            "2023/03",
+            103.7
+          ],
+          [
+            "2024/03",
+            106.8
+          ],
+          [
+            "2025/03",
+            108
+          ]
+        ],
+        "type": "line",
+        "legendIndex": 1,
+        "color": "#9abb59",
+        "marker": {
+          "symbol": "triangle",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": true,
+        "visible": true
+      },
+      {
+        "name": "ネットD/Eレシオ",
+        "data": [
+          [
+            "2007/03",
+            86.2
+          ],
+          [
+            "2008/03",
+            88
+          ],
+          [
+            "2009/03",
+            100.7
+          ],
+          [
+            "2010/03",
+            99
+          ],
+          [
+            "2011/03",
+            97.9
+          ],
+          [
+            "2012/03",
+            97.1
+          ],
+          [
+            "2013/03",
+            101.3
+          ],
+          [
+            "2014/03",
+            97.5
+          ],
+          [
+            "2015/03",
+            98.5
+          ],
+          [
+            "2016/03",
+            85.5
+          ],
+          [
+            "2017/03",
+            86.1
+          ],
+          [
+            "2018/03",
+            82.2
+          ],
+          [
+            "2019/03",
+            79.8
+          ],
+          [
+            "2020/03",
+            78.8
+          ],
+          [
+            "2021/03",
+            76.9
+          ],
+          [
+            "2022/03",
+            75.7
+          ],
+          [
+            "2023/03",
+            76.4
+          ],
+          [
+            "2024/03",
+            74.6
+          ],
+          [
+            "2025/03",
+            76.7
+          ]
+        ],
+        "type": "line",
+        "legendIndex": 2,
+        "color": "#6e57a1",
+        "marker": {
+          "symbol": "cross",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": true,
+        "visible": true
+      },
+      {
+        "name": "100%ライン",
+        "data": [
+          [
+            "2007/03",
+            null
+          ],
+          [
+            "2008/03",
+            null
+          ],
+          [
+            "2009/03",
+            null
+          ],
+          [
+            "2010/03",
+            null
+          ],
+          [
+            "2011/03",
+            null
+          ],
+          [
+            "2012/03",
+            null
+          ],
+          [
+            "2013/03",
+            null
+          ],
+          [
+            "2014/03",
+            null
+          ],
+          [
+            "2015/03",
+            null
+          ],
+          [
+            "2016/03",
+            null
+          ],
+          [
+            "2017/03",
+            null
+          ],
+          [
+            "2018/03",
+            null
+          ],
+          [
+            "2019/03",
+            null
+          ],
+          [
+            "2020/03",
+            null
+          ],
+          [
+            "2021/03",
+            null
+          ],
+          [
+            "2022/03",
+            null
+          ],
+          [
+            "2023/03",
+            null
+          ],
+          [
+            "2024/03",
+            null
+          ],
+          [
+            "2025/03",
+            null
+          ]
+        ],
+        "type": "line",
+        "dashStyle": "dash",
+        "legendIndex": 3,
+        "color": "#f00",
+        "lineWidth": 1,
+        "enableMouseTracking": false,
+        "showCheckbox": false
+      }
+    ]
+  }
+}

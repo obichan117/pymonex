@@ -1,0 +1,1678 @@
+{
+  "graph": {
+    "performance": [
+      {
+        "name": "従業員数",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "color": "#5b9bd5",
+        "data": [
+          [
+            "2012/03",
+            325905
+          ],
+          [
+            "2013/03",
+            333498
+          ],
+          [
+            "2014/03",
+            338875
+          ],
+          [
+            "2015/03",
+            344109
+          ],
+          [
+            "2016/03",
+            348877
+          ],
+          [
+            "2017/03",
+            364445
+          ],
+          [
+            "2018/03",
+            369124
+          ],
+          [
+            "2019/03",
+            370870
+          ],
+          [
+            "2020/03",
+            359542
+          ],
+          [
+            "2021/03",
+            366283
+          ],
+          [
+            "2022/03",
+            372817
+          ],
+          [
+            "2023/03",
+            375235
+          ],
+          [
+            "2024/03",
+            380793
+          ],
+          [
+            "2025/03",
+            383853
+          ]
+        ]
+      },
+      {
+        "name": "売上高(右軸)",
+        "type": "column",
+        "selected": true,
+        "visible": true,
+        "color": "#4f81bd",
+        "data": [
+          [
+            "2012/03",
+            57022
+          ],
+          [
+            "2013/03",
+            66160
+          ],
+          [
+            "2014/03",
+            75815
+          ],
+          [
+            "2015/03",
+            79145
+          ],
+          [
+            "2016/03",
+            81413
+          ],
+          [
+            "2017/03",
+            75724
+          ],
+          [
+            "2018/03",
+            79593
+          ],
+          [
+            "2019/03",
+            81499
+          ],
+          [
+            "2020/03",
+            83068
+          ],
+          [
+            "2021/03",
+            74299
+          ],
+          [
+            "2022/03",
+            84169
+          ],
+          [
+            "2023/03",
+            99016
+          ],
+          [
+            "2024/03",
+            118425
+          ],
+          [
+            "2025/03",
+            125143
+          ]
+        ]
+      },
+      {
+        "name": "営業利益",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "color": "#c0504d",
+        "data": [
+          [
+            "2012/03",
+            1091
+          ],
+          [
+            "2013/03",
+            3961
+          ],
+          [
+            "2014/03",
+            6764
+          ],
+          [
+            "2015/03",
+            7993
+          ],
+          [
+            "2016/03",
+            8180
+          ],
+          [
+            "2017/03",
+            5472
+          ],
+          [
+            "2018/03",
+            6502
+          ],
+          [
+            "2019/03",
+            6653
+          ],
+          [
+            "2020/03",
+            6673
+          ],
+          [
+            "2021/03",
+            6000
+          ],
+          [
+            "2022/03",
+            8035
+          ],
+          [
+            "2023/03",
+            7262
+          ],
+          [
+            "2024/03",
+            14057
+          ],
+          [
+            "2025/03",
+            12493
+          ]
+        ]
+      },
+      {
+        "name": "経常利益",
+        "type": "line",
+        "selected": false,
+        "visible": false,
+        "color": "#9abc59",
+        "data": [
+          [
+            "2012/03",
+            1328
+          ],
+          [
+            "2013/03",
+            4209
+          ],
+          [
+            "2014/03",
+            7203
+          ],
+          [
+            "2015/03",
+            8407
+          ],
+          [
+            "2016/03",
+            8551
+          ],
+          [
+            "2017/03",
+            6020
+          ],
+          [
+            "2018/03",
+            7099
+          ],
+          [
+            "2019/03",
+            6162
+          ],
+          [
+            "2020/03",
+            7768
+          ],
+          [
+            "2021/03",
+            8006
+          ],
+          [
+            "2022/03",
+            10704
+          ],
+          [
+            "2023/03",
+            9777
+          ],
+          [
+            "2024/03",
+            18291
+          ],
+          [
+            "2025/03",
+            16711
+          ]
+        ]
+      },
+      {
+        "name": "当期利益",
+        "type": "line",
+        "selected": false,
+        "visible": false,
+        "color": "#6e57a1",
+        "data": [
+          [
+            "2012/03",
+            870
+          ],
+          [
+            "2013/03",
+            2885
+          ],
+          [
+            "2014/03",
+            5380
+          ],
+          [
+            "2015/03",
+            6316
+          ],
+          [
+            "2016/03",
+            6629
+          ],
+          [
+            "2017/03",
+            5024
+          ],
+          [
+            "2018/03",
+            6756
+          ],
+          [
+            "2019/03",
+            5077
+          ],
+          [
+            "2020/03",
+            5663
+          ],
+          [
+            "2021/03",
+            6130
+          ],
+          [
+            "2022/03",
+            7645
+          ],
+          [
+            "2023/03",
+            6533
+          ],
+          [
+            "2024/03",
+            12986
+          ],
+          [
+            "2025/03",
+            12414
+          ]
+        ]
+      }
+    ],
+    "prev": [
+      {
+        "name": "従業員数",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "color": "#5b9bd5",
+        "data": [
+          [
+            "2012/03",
+            2.6
+          ],
+          [
+            "2013/03",
+            2.3
+          ],
+          [
+            "2014/03",
+            1.6
+          ],
+          [
+            "2015/03",
+            1.5
+          ],
+          [
+            "2016/03",
+            1.4
+          ],
+          [
+            "2017/03",
+            4.5
+          ],
+          [
+            "2018/03",
+            1.3
+          ],
+          [
+            "2019/03",
+            0.5
+          ],
+          [
+            "2020/03",
+            -3.1
+          ],
+          [
+            "2021/03",
+            1.9
+          ],
+          [
+            "2022/03",
+            1.8
+          ],
+          [
+            "2023/03",
+            0.6
+          ],
+          [
+            "2024/03",
+            1.5
+          ],
+          [
+            "2025/03",
+            0.8
+          ]
+        ]
+      },
+      {
+        "name": "売上高",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "color": "#4f81bd",
+        "data": [
+          [
+            "2012/03",
+            -4.6
+          ],
+          [
+            "2013/03",
+            16
+          ],
+          [
+            "2014/03",
+            14.6
+          ],
+          [
+            "2015/03",
+            4.4
+          ],
+          [
+            "2016/03",
+            2.9
+          ],
+          [
+            "2017/03",
+            -7
+          ],
+          [
+            "2018/03",
+            5.1
+          ],
+          [
+            "2019/03",
+            2.4
+          ],
+          [
+            "2020/03",
+            1.9
+          ],
+          [
+            "2021/03",
+            -10.6
+          ],
+          [
+            "2022/03",
+            13.3
+          ],
+          [
+            "2023/03",
+            17.6
+          ],
+          [
+            "2024/03",
+            19.6
+          ],
+          [
+            "2025/03",
+            5.7
+          ]
+        ]
+      },
+      {
+        "name": "営業利益",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "color": "#c0504d",
+        "data": [
+          [
+            "2012/03",
+            -26
+          ],
+          [
+            "2013/03",
+            263.1
+          ],
+          [
+            "2014/03",
+            70.8
+          ],
+          [
+            "2015/03",
+            18.2
+          ],
+          [
+            "2016/03",
+            2.3
+          ],
+          [
+            "2017/03",
+            -33.1
+          ],
+          [
+            "2018/03",
+            18.8
+          ],
+          [
+            "2019/03",
+            2.3
+          ],
+          [
+            "2020/03",
+            0.3
+          ],
+          [
+            "2021/03",
+            -10.1
+          ],
+          [
+            "2022/03",
+            33.9
+          ],
+          [
+            "2023/03",
+            -9.6
+          ],
+          [
+            "2024/03",
+            93.6
+          ],
+          [
+            "2025/03",
+            -11.1
+          ]
+        ]
+      },
+      {
+        "name": "経常利益",
+        "type": "line",
+        "selected": false,
+        "visible": false,
+        "color": "#9abc59",
+        "data": [
+          [
+            "2012/03",
+            -25.1
+          ],
+          [
+            "2013/03",
+            216.9
+          ],
+          [
+            "2014/03",
+            71.1
+          ],
+          [
+            "2015/03",
+            16.7
+          ],
+          [
+            "2016/03",
+            1.7
+          ],
+          [
+            "2017/03",
+            -29.6
+          ],
+          [
+            "2018/03",
+            17.9
+          ],
+          [
+            "2019/03",
+            -13.2
+          ],
+          [
+            "2020/03",
+            26.1
+          ],
+          [
+            "2021/03",
+            3.1
+          ],
+          [
+            "2022/03",
+            33.7
+          ],
+          [
+            "2023/03",
+            -8.7
+          ],
+          [
+            "2024/03",
+            87.1
+          ],
+          [
+            "2025/03",
+            -8.6
+          ]
+        ]
+      },
+      {
+        "name": "当期利益",
+        "type": "line",
+        "selected": false,
+        "visible": false,
+        "color": "#6e57a1",
+        "data": [
+          [
+            "2012/03",
+            -32.3
+          ],
+          [
+            "2013/03",
+            231.6
+          ],
+          [
+            "2014/03",
+            86.5
+          ],
+          [
+            "2015/03",
+            17.4
+          ],
+          [
+            "2016/03",
+            5
+          ],
+          [
+            "2017/03",
+            -24.2
+          ],
+          [
+            "2018/03",
+            34.5
+          ],
+          [
+            "2019/03",
+            -24.9
+          ],
+          [
+            "2020/03",
+            11.5
+          ],
+          [
+            "2021/03",
+            8.2
+          ],
+          [
+            "2022/03",
+            24.7
+          ],
+          [
+            "2023/03",
+            -14.5
+          ],
+          [
+            "2024/03",
+            98.8
+          ],
+          [
+            "2025/03",
+            -4.4
+          ]
+        ]
+      }
+    ],
+    "idx5": [
+      {
+        "name": "従業員数",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "color": "#5b9bd5",
+        "data": [
+          [
+            "2012/03",
+            null
+          ],
+          [
+            "2013/03",
+            null
+          ],
+          [
+            "2014/03",
+            null
+          ],
+          [
+            "2015/03",
+            null
+          ],
+          [
+            "2016/03",
+            null
+          ],
+          [
+            "2017/03",
+            null
+          ],
+          [
+            "2018/03",
+            null
+          ],
+          [
+            "2019/03",
+            null
+          ],
+          [
+            "2020/03",
+            null
+          ],
+          [
+            "2021/03",
+            100
+          ],
+          [
+            "2022/03",
+            101.8
+          ],
+          [
+            "2023/03",
+            102.4
+          ],
+          [
+            "2024/03",
+            104
+          ],
+          [
+            "2025/03",
+            104.8
+          ]
+        ]
+      },
+      {
+        "name": "売上高",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "color": "#4f81bd",
+        "data": [
+          [
+            "2012/03",
+            null
+          ],
+          [
+            "2013/03",
+            null
+          ],
+          [
+            "2014/03",
+            null
+          ],
+          [
+            "2015/03",
+            null
+          ],
+          [
+            "2016/03",
+            null
+          ],
+          [
+            "2017/03",
+            null
+          ],
+          [
+            "2018/03",
+            null
+          ],
+          [
+            "2019/03",
+            null
+          ],
+          [
+            "2020/03",
+            null
+          ],
+          [
+            "2021/03",
+            100
+          ],
+          [
+            "2022/03",
+            113.3
+          ],
+          [
+            "2023/03",
+            133.3
+          ],
+          [
+            "2024/03",
+            159.4
+          ],
+          [
+            "2025/03",
+            168.4
+          ]
+        ]
+      },
+      {
+        "name": "営業利益",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "color": "#c0504d",
+        "data": [
+          [
+            "2012/03",
+            null
+          ],
+          [
+            "2013/03",
+            null
+          ],
+          [
+            "2014/03",
+            null
+          ],
+          [
+            "2015/03",
+            null
+          ],
+          [
+            "2016/03",
+            null
+          ],
+          [
+            "2017/03",
+            null
+          ],
+          [
+            "2018/03",
+            null
+          ],
+          [
+            "2019/03",
+            null
+          ],
+          [
+            "2020/03",
+            null
+          ],
+          [
+            "2021/03",
+            100
+          ],
+          [
+            "2022/03",
+            133.9
+          ],
+          [
+            "2023/03",
+            121
+          ],
+          [
+            "2024/03",
+            234.3
+          ],
+          [
+            "2025/03",
+            208.2
+          ]
+        ]
+      },
+      {
+        "name": "経常利益",
+        "type": "line",
+        "selected": false,
+        "visible": false,
+        "color": "#9abc59",
+        "data": [
+          [
+            "2012/03",
+            null
+          ],
+          [
+            "2013/03",
+            null
+          ],
+          [
+            "2014/03",
+            null
+          ],
+          [
+            "2015/03",
+            null
+          ],
+          [
+            "2016/03",
+            null
+          ],
+          [
+            "2017/03",
+            null
+          ],
+          [
+            "2018/03",
+            null
+          ],
+          [
+            "2019/03",
+            null
+          ],
+          [
+            "2020/03",
+            null
+          ],
+          [
+            "2021/03",
+            100
+          ],
+          [
+            "2022/03",
+            133.7
+          ],
+          [
+            "2023/03",
+            122.1
+          ],
+          [
+            "2024/03",
+            228.5
+          ],
+          [
+            "2025/03",
+            208.7
+          ]
+        ]
+      },
+      {
+        "name": "当期利益",
+        "type": "line",
+        "selected": false,
+        "visible": false,
+        "color": "#6e57a1",
+        "data": [
+          [
+            "2012/03",
+            null
+          ],
+          [
+            "2013/03",
+            null
+          ],
+          [
+            "2014/03",
+            null
+          ],
+          [
+            "2015/03",
+            null
+          ],
+          [
+            "2016/03",
+            null
+          ],
+          [
+            "2017/03",
+            null
+          ],
+          [
+            "2018/03",
+            null
+          ],
+          [
+            "2019/03",
+            null
+          ],
+          [
+            "2020/03",
+            null
+          ],
+          [
+            "2021/03",
+            100
+          ],
+          [
+            "2022/03",
+            124.7
+          ],
+          [
+            "2023/03",
+            106.6
+          ],
+          [
+            "2024/03",
+            211.8
+          ],
+          [
+            "2025/03",
+            202.5
+          ]
+        ]
+      }
+    ],
+    "idx10": [
+      {
+        "name": "従業員数",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "color": "#5b9bd5",
+        "data": [
+          [
+            "2012/03",
+            100
+          ],
+          [
+            "2013/03",
+            100
+          ],
+          [
+            "2014/03",
+            100
+          ],
+          [
+            "2015/03",
+            100
+          ],
+          [
+            "2016/03",
+            100
+          ],
+          [
+            "2017/03",
+            104.5
+          ],
+          [
+            "2018/03",
+            105.8
+          ],
+          [
+            "2019/03",
+            106.3
+          ],
+          [
+            "2020/03",
+            103.1
+          ],
+          [
+            "2021/03",
+            105
+          ],
+          [
+            "2022/03",
+            106.9
+          ],
+          [
+            "2023/03",
+            107.6
+          ],
+          [
+            "2024/03",
+            109.1
+          ],
+          [
+            "2025/03",
+            110
+          ]
+        ]
+      },
+      {
+        "name": "売上高",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "color": "#4f81bd",
+        "data": [
+          [
+            "2012/03",
+            100
+          ],
+          [
+            "2013/03",
+            100
+          ],
+          [
+            "2014/03",
+            100
+          ],
+          [
+            "2015/03",
+            100
+          ],
+          [
+            "2016/03",
+            100
+          ],
+          [
+            "2017/03",
+            93
+          ],
+          [
+            "2018/03",
+            97.8
+          ],
+          [
+            "2019/03",
+            100.1
+          ],
+          [
+            "2020/03",
+            102
+          ],
+          [
+            "2021/03",
+            91.3
+          ],
+          [
+            "2022/03",
+            103.4
+          ],
+          [
+            "2023/03",
+            121.6
+          ],
+          [
+            "2024/03",
+            145.5
+          ],
+          [
+            "2025/03",
+            153.7
+          ]
+        ]
+      },
+      {
+        "name": "営業利益",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "color": "#c0504d",
+        "data": [
+          [
+            "2012/03",
+            100
+          ],
+          [
+            "2013/03",
+            100
+          ],
+          [
+            "2014/03",
+            100
+          ],
+          [
+            "2015/03",
+            100
+          ],
+          [
+            "2016/03",
+            100
+          ],
+          [
+            "2017/03",
+            66.9
+          ],
+          [
+            "2018/03",
+            79.5
+          ],
+          [
+            "2019/03",
+            81.3
+          ],
+          [
+            "2020/03",
+            81.6
+          ],
+          [
+            "2021/03",
+            73.3
+          ],
+          [
+            "2022/03",
+            98.2
+          ],
+          [
+            "2023/03",
+            88.8
+          ],
+          [
+            "2024/03",
+            171.8
+          ],
+          [
+            "2025/03",
+            152.7
+          ]
+        ]
+      },
+      {
+        "name": "経常利益",
+        "type": "line",
+        "selected": false,
+        "visible": false,
+        "color": "#9abc59",
+        "data": [
+          [
+            "2012/03",
+            100
+          ],
+          [
+            "2013/03",
+            100
+          ],
+          [
+            "2014/03",
+            100
+          ],
+          [
+            "2015/03",
+            100
+          ],
+          [
+            "2016/03",
+            100
+          ],
+          [
+            "2017/03",
+            70.4
+          ],
+          [
+            "2018/03",
+            83
+          ],
+          [
+            "2019/03",
+            72.1
+          ],
+          [
+            "2020/03",
+            90.8
+          ],
+          [
+            "2021/03",
+            93.6
+          ],
+          [
+            "2022/03",
+            125.2
+          ],
+          [
+            "2023/03",
+            114.3
+          ],
+          [
+            "2024/03",
+            213.9
+          ],
+          [
+            "2025/03",
+            195.4
+          ]
+        ]
+      },
+      {
+        "name": "当期利益",
+        "type": "line",
+        "selected": false,
+        "visible": false,
+        "color": "#6e57a1",
+        "data": [
+          [
+            "2012/03",
+            100
+          ],
+          [
+            "2013/03",
+            100
+          ],
+          [
+            "2014/03",
+            100
+          ],
+          [
+            "2015/03",
+            100
+          ],
+          [
+            "2016/03",
+            100
+          ],
+          [
+            "2017/03",
+            75.8
+          ],
+          [
+            "2018/03",
+            101.9
+          ],
+          [
+            "2019/03",
+            76.6
+          ],
+          [
+            "2020/03",
+            85.4
+          ],
+          [
+            "2021/03",
+            92.5
+          ],
+          [
+            "2022/03",
+            115.3
+          ],
+          [
+            "2023/03",
+            98.6
+          ],
+          [
+            "2024/03",
+            195.9
+          ],
+          [
+            "2025/03",
+            187.3
+          ]
+        ]
+      }
+    ]
+  },
+  "table": [
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "201203",
+      "ACCOUNTING_STANDARD_FLG": "2",
+      "NUMBER_MONTHS": "12",
+      "EMPLOYEE_NUM": "325905",
+      "SALES_PER_EMP": "57022",
+      "OP_PER_EMP": "1091",
+      "RP_PER_EMP": "1328",
+      "NP_PER_EMP": "870",
+      "PREV_EMPLOYEE_NUM": "2.6",
+      "PREV_SALES_PER_EMP": "-4.6",
+      "PREV_OP_PER_EMP": "-26",
+      "PREV_RP_PER_EMP": "-25.1",
+      "PREV_NP_PER_EMP": "-32.3",
+      "IDX5_EMPLOYEE_NUM": null,
+      "IDX5_SALES_PER_EMP": null,
+      "IDX5_OP_PER_EMP": null,
+      "IDX5_RP_PER_EMP": null,
+      "IDX5_NP_PER_EMP": null,
+      "IDX10_EMPLOYEE_NUM": "100",
+      "IDX10_SALES_PER_EMP": "100",
+      "IDX10_OP_PER_EMP": "100",
+      "IDX10_RP_PER_EMP": "100",
+      "IDX10_NP_PER_EMP": "100"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "201303",
+      "ACCOUNTING_STANDARD_FLG": "2",
+      "NUMBER_MONTHS": "12",
+      "EMPLOYEE_NUM": "333498",
+      "SALES_PER_EMP": "66160",
+      "OP_PER_EMP": "3961",
+      "RP_PER_EMP": "4209",
+      "NP_PER_EMP": "2885",
+      "PREV_EMPLOYEE_NUM": "2.3",
+      "PREV_SALES_PER_EMP": "16",
+      "PREV_OP_PER_EMP": "263.1",
+      "PREV_RP_PER_EMP": "216.9",
+      "PREV_NP_PER_EMP": "231.6",
+      "IDX5_EMPLOYEE_NUM": null,
+      "IDX5_SALES_PER_EMP": null,
+      "IDX5_OP_PER_EMP": null,
+      "IDX5_RP_PER_EMP": null,
+      "IDX5_NP_PER_EMP": null,
+      "IDX10_EMPLOYEE_NUM": "100",
+      "IDX10_SALES_PER_EMP": "100",
+      "IDX10_OP_PER_EMP": "100",
+      "IDX10_RP_PER_EMP": "100",
+      "IDX10_NP_PER_EMP": "100"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "201403",
+      "ACCOUNTING_STANDARD_FLG": "2",
+      "NUMBER_MONTHS": "12",
+      "EMPLOYEE_NUM": "338875",
+      "SALES_PER_EMP": "75815",
+      "OP_PER_EMP": "6764",
+      "RP_PER_EMP": "7203",
+      "NP_PER_EMP": "5380",
+      "PREV_EMPLOYEE_NUM": "1.6",
+      "PREV_SALES_PER_EMP": "14.6",
+      "PREV_OP_PER_EMP": "70.8",
+      "PREV_RP_PER_EMP": "71.1",
+      "PREV_NP_PER_EMP": "86.5",
+      "IDX5_EMPLOYEE_NUM": null,
+      "IDX5_SALES_PER_EMP": null,
+      "IDX5_OP_PER_EMP": null,
+      "IDX5_RP_PER_EMP": null,
+      "IDX5_NP_PER_EMP": null,
+      "IDX10_EMPLOYEE_NUM": "100",
+      "IDX10_SALES_PER_EMP": "100",
+      "IDX10_OP_PER_EMP": "100",
+      "IDX10_RP_PER_EMP": "100",
+      "IDX10_NP_PER_EMP": "100"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "201503",
+      "ACCOUNTING_STANDARD_FLG": "2",
+      "NUMBER_MONTHS": "12",
+      "EMPLOYEE_NUM": "344109",
+      "SALES_PER_EMP": "79145",
+      "OP_PER_EMP": "7993",
+      "RP_PER_EMP": "8407",
+      "NP_PER_EMP": "6316",
+      "PREV_EMPLOYEE_NUM": "1.5",
+      "PREV_SALES_PER_EMP": "4.4",
+      "PREV_OP_PER_EMP": "18.2",
+      "PREV_RP_PER_EMP": "16.7",
+      "PREV_NP_PER_EMP": "17.4",
+      "IDX5_EMPLOYEE_NUM": null,
+      "IDX5_SALES_PER_EMP": null,
+      "IDX5_OP_PER_EMP": null,
+      "IDX5_RP_PER_EMP": null,
+      "IDX5_NP_PER_EMP": null,
+      "IDX10_EMPLOYEE_NUM": "100",
+      "IDX10_SALES_PER_EMP": "100",
+      "IDX10_OP_PER_EMP": "100",
+      "IDX10_RP_PER_EMP": "100",
+      "IDX10_NP_PER_EMP": "100"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "201603",
+      "ACCOUNTING_STANDARD_FLG": "2",
+      "NUMBER_MONTHS": "12",
+      "EMPLOYEE_NUM": "348877",
+      "SALES_PER_EMP": "81413",
+      "OP_PER_EMP": "8180",
+      "RP_PER_EMP": "8551",
+      "NP_PER_EMP": "6629",
+      "PREV_EMPLOYEE_NUM": "1.4",
+      "PREV_SALES_PER_EMP": "2.9",
+      "PREV_OP_PER_EMP": "2.3",
+      "PREV_RP_PER_EMP": "1.7",
+      "PREV_NP_PER_EMP": "5",
+      "IDX5_EMPLOYEE_NUM": null,
+      "IDX5_SALES_PER_EMP": null,
+      "IDX5_OP_PER_EMP": null,
+      "IDX5_RP_PER_EMP": null,
+      "IDX5_NP_PER_EMP": null,
+      "IDX10_EMPLOYEE_NUM": "100",
+      "IDX10_SALES_PER_EMP": "100",
+      "IDX10_OP_PER_EMP": "100",
+      "IDX10_RP_PER_EMP": "100",
+      "IDX10_NP_PER_EMP": "100"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "201703",
+      "ACCOUNTING_STANDARD_FLG": "2",
+      "NUMBER_MONTHS": "12",
+      "EMPLOYEE_NUM": "364445",
+      "SALES_PER_EMP": "75724",
+      "OP_PER_EMP": "5472",
+      "RP_PER_EMP": "6020",
+      "NP_PER_EMP": "5024",
+      "PREV_EMPLOYEE_NUM": "4.5",
+      "PREV_SALES_PER_EMP": "-7",
+      "PREV_OP_PER_EMP": "-33.1",
+      "PREV_RP_PER_EMP": "-29.6",
+      "PREV_NP_PER_EMP": "-24.2",
+      "IDX5_EMPLOYEE_NUM": null,
+      "IDX5_SALES_PER_EMP": null,
+      "IDX5_OP_PER_EMP": null,
+      "IDX5_RP_PER_EMP": null,
+      "IDX5_NP_PER_EMP": null,
+      "IDX10_EMPLOYEE_NUM": "104.5",
+      "IDX10_SALES_PER_EMP": "93",
+      "IDX10_OP_PER_EMP": "66.9",
+      "IDX10_RP_PER_EMP": "70.4",
+      "IDX10_NP_PER_EMP": "75.8"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "201803",
+      "ACCOUNTING_STANDARD_FLG": "2",
+      "NUMBER_MONTHS": "12",
+      "EMPLOYEE_NUM": "369124",
+      "SALES_PER_EMP": "79593",
+      "OP_PER_EMP": "6502",
+      "RP_PER_EMP": "7099",
+      "NP_PER_EMP": "6756",
+      "PREV_EMPLOYEE_NUM": "1.3",
+      "PREV_SALES_PER_EMP": "5.1",
+      "PREV_OP_PER_EMP": "18.8",
+      "PREV_RP_PER_EMP": "17.9",
+      "PREV_NP_PER_EMP": "34.5",
+      "IDX5_EMPLOYEE_NUM": null,
+      "IDX5_SALES_PER_EMP": null,
+      "IDX5_OP_PER_EMP": null,
+      "IDX5_RP_PER_EMP": null,
+      "IDX5_NP_PER_EMP": null,
+      "IDX10_EMPLOYEE_NUM": "105.8",
+      "IDX10_SALES_PER_EMP": "97.8",
+      "IDX10_OP_PER_EMP": "79.5",
+      "IDX10_RP_PER_EMP": "83",
+      "IDX10_NP_PER_EMP": "101.9"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "201903",
+      "ACCOUNTING_STANDARD_FLG": "2",
+      "NUMBER_MONTHS": "12",
+      "EMPLOYEE_NUM": "370870",
+      "SALES_PER_EMP": "81499",
+      "OP_PER_EMP": "6653",
+      "RP_PER_EMP": "6162",
+      "NP_PER_EMP": "5077",
+      "PREV_EMPLOYEE_NUM": "0.5",
+      "PREV_SALES_PER_EMP": "2.4",
+      "PREV_OP_PER_EMP": "2.3",
+      "PREV_RP_PER_EMP": "-13.2",
+      "PREV_NP_PER_EMP": "-24.9",
+      "IDX5_EMPLOYEE_NUM": null,
+      "IDX5_SALES_PER_EMP": null,
+      "IDX5_OP_PER_EMP": null,
+      "IDX5_RP_PER_EMP": null,
+      "IDX5_NP_PER_EMP": null,
+      "IDX10_EMPLOYEE_NUM": "106.3",
+      "IDX10_SALES_PER_EMP": "100.1",
+      "IDX10_OP_PER_EMP": "81.3",
+      "IDX10_RP_PER_EMP": "72.1",
+      "IDX10_NP_PER_EMP": "76.6"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202003",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "NUMBER_MONTHS": "12",
+      "EMPLOYEE_NUM": "359542",
+      "SALES_PER_EMP": "83068",
+      "OP_PER_EMP": "6673",
+      "RP_PER_EMP": "7768",
+      "NP_PER_EMP": "5663",
+      "PREV_EMPLOYEE_NUM": "-3.1",
+      "PREV_SALES_PER_EMP": "1.9",
+      "PREV_OP_PER_EMP": "0.3",
+      "PREV_RP_PER_EMP": "26.1",
+      "PREV_NP_PER_EMP": "11.5",
+      "IDX5_EMPLOYEE_NUM": null,
+      "IDX5_SALES_PER_EMP": null,
+      "IDX5_OP_PER_EMP": null,
+      "IDX5_RP_PER_EMP": null,
+      "IDX5_NP_PER_EMP": null,
+      "IDX10_EMPLOYEE_NUM": "103.1",
+      "IDX10_SALES_PER_EMP": "102",
+      "IDX10_OP_PER_EMP": "81.6",
+      "IDX10_RP_PER_EMP": "90.8",
+      "IDX10_NP_PER_EMP": "85.4"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202103",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "NUMBER_MONTHS": "12",
+      "EMPLOYEE_NUM": "366283",
+      "SALES_PER_EMP": "74299",
+      "OP_PER_EMP": "6000",
+      "RP_PER_EMP": "8006",
+      "NP_PER_EMP": "6130",
+      "PREV_EMPLOYEE_NUM": "1.9",
+      "PREV_SALES_PER_EMP": "-10.6",
+      "PREV_OP_PER_EMP": "-10.1",
+      "PREV_RP_PER_EMP": "3.1",
+      "PREV_NP_PER_EMP": "8.2",
+      "IDX5_EMPLOYEE_NUM": "100",
+      "IDX5_SALES_PER_EMP": "100",
+      "IDX5_OP_PER_EMP": "100",
+      "IDX5_RP_PER_EMP": "100",
+      "IDX5_NP_PER_EMP": "100",
+      "IDX10_EMPLOYEE_NUM": "105",
+      "IDX10_SALES_PER_EMP": "91.3",
+      "IDX10_OP_PER_EMP": "73.3",
+      "IDX10_RP_PER_EMP": "93.6",
+      "IDX10_NP_PER_EMP": "92.5"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202203",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "NUMBER_MONTHS": "12",
+      "EMPLOYEE_NUM": "372817",
+      "SALES_PER_EMP": "84169",
+      "OP_PER_EMP": "8035",
+      "RP_PER_EMP": "10704",
+      "NP_PER_EMP": "7645",
+      "PREV_EMPLOYEE_NUM": "1.8",
+      "PREV_SALES_PER_EMP": "13.3",
+      "PREV_OP_PER_EMP": "33.9",
+      "PREV_RP_PER_EMP": "33.7",
+      "PREV_NP_PER_EMP": "24.7",
+      "IDX5_EMPLOYEE_NUM": "101.8",
+      "IDX5_SALES_PER_EMP": "113.3",
+      "IDX5_OP_PER_EMP": "133.9",
+      "IDX5_RP_PER_EMP": "133.7",
+      "IDX5_NP_PER_EMP": "124.7",
+      "IDX10_EMPLOYEE_NUM": "106.9",
+      "IDX10_SALES_PER_EMP": "103.4",
+      "IDX10_OP_PER_EMP": "98.2",
+      "IDX10_RP_PER_EMP": "125.2",
+      "IDX10_NP_PER_EMP": "115.3"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202303",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "NUMBER_MONTHS": "12",
+      "EMPLOYEE_NUM": "375235",
+      "SALES_PER_EMP": "99016",
+      "OP_PER_EMP": "7262",
+      "RP_PER_EMP": "9777",
+      "NP_PER_EMP": "6533",
+      "PREV_EMPLOYEE_NUM": "0.6",
+      "PREV_SALES_PER_EMP": "17.6",
+      "PREV_OP_PER_EMP": "-9.6",
+      "PREV_RP_PER_EMP": "-8.7",
+      "PREV_NP_PER_EMP": "-14.5",
+      "IDX5_EMPLOYEE_NUM": "102.4",
+      "IDX5_SALES_PER_EMP": "133.3",
+      "IDX5_OP_PER_EMP": "121",
+      "IDX5_RP_PER_EMP": "122.1",
+      "IDX5_NP_PER_EMP": "106.6",
+      "IDX10_EMPLOYEE_NUM": "107.6",
+      "IDX10_SALES_PER_EMP": "121.6",
+      "IDX10_OP_PER_EMP": "88.8",
+      "IDX10_RP_PER_EMP": "114.3",
+      "IDX10_NP_PER_EMP": "98.6"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202403",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "NUMBER_MONTHS": "12",
+      "EMPLOYEE_NUM": "380793",
+      "SALES_PER_EMP": "118425",
+      "OP_PER_EMP": "14057",
+      "RP_PER_EMP": "18291",
+      "NP_PER_EMP": "12986",
+      "PREV_EMPLOYEE_NUM": "1.5",
+      "PREV_SALES_PER_EMP": "19.6",
+      "PREV_OP_PER_EMP": "93.6",
+      "PREV_RP_PER_EMP": "87.1",
+      "PREV_NP_PER_EMP": "98.8",
+      "IDX5_EMPLOYEE_NUM": "104",
+      "IDX5_SALES_PER_EMP": "159.4",
+      "IDX5_OP_PER_EMP": "234.3",
+      "IDX5_RP_PER_EMP": "228.5",
+      "IDX5_NP_PER_EMP": "211.8",
+      "IDX10_EMPLOYEE_NUM": "109.1",
+      "IDX10_SALES_PER_EMP": "145.5",
+      "IDX10_OP_PER_EMP": "171.8",
+      "IDX10_RP_PER_EMP": "213.9",
+      "IDX10_NP_PER_EMP": "195.9"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202503",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "NUMBER_MONTHS": "12",
+      "EMPLOYEE_NUM": "383853",
+      "SALES_PER_EMP": "125143",
+      "OP_PER_EMP": "12493",
+      "RP_PER_EMP": "16711",
+      "NP_PER_EMP": "12414",
+      "PREV_EMPLOYEE_NUM": "0.8",
+      "PREV_SALES_PER_EMP": "5.7",
+      "PREV_OP_PER_EMP": "-11.1",
+      "PREV_RP_PER_EMP": "-8.6",
+      "PREV_NP_PER_EMP": "-4.4",
+      "IDX5_EMPLOYEE_NUM": "104.8",
+      "IDX5_SALES_PER_EMP": "168.4",
+      "IDX5_OP_PER_EMP": "208.2",
+      "IDX5_RP_PER_EMP": "208.7",
+      "IDX5_NP_PER_EMP": "202.5",
+      "IDX10_EMPLOYEE_NUM": "110",
+      "IDX10_SALES_PER_EMP": "153.7",
+      "IDX10_OP_PER_EMP": "152.7",
+      "IDX10_RP_PER_EMP": "195.4",
+      "IDX10_NP_PER_EMP": "187.3"
+    }
+  ]
+}

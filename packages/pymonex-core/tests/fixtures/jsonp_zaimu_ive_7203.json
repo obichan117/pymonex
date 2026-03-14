@@ -1,0 +1,785 @@
+{
+  "table": [
+    {
+      "FISCAL_YEAR": 200703,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "OT_DEPRECIATION": null,
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": null,
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": null,
+      "SG_CAPITAL_EXPENDITURE": "2835817",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 11.842,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "890782",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 3.72
+    },
+    {
+      "FISCAL_YEAR": 200803,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "OT_DEPRECIATION": null,
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": null,
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": null,
+      "SG_CAPITAL_EXPENDITURE": "2759975",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 10.498,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "958882",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 3.647
+    },
+    {
+      "FISCAL_YEAR": 200903,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "OT_DEPRECIATION": null,
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": null,
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": null,
+      "SG_CAPITAL_EXPENDITURE": "2324897",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 11.325,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "904075",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 4.404
+    },
+    {
+      "FISCAL_YEAR": 201003,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "OT_DEPRECIATION": null,
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": null,
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": null,
+      "SG_CAPITAL_EXPENDITURE": "1437601",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 7.586,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "725345",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 3.827
+    },
+    {
+      "FISCAL_YEAR": 201103,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "OT_DEPRECIATION": "1175573",
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": "1175573",
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": 6.189,
+      "SG_CAPITAL_EXPENDITURE": "1691191",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 8.904,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "730340",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 3.845
+    },
+    {
+      "FISCAL_YEAR": 201203,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "OT_DEPRECIATION": "1067830",
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": "1067830",
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": 5.746,
+      "SG_CAPITAL_EXPENDITURE": "1532082",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 8.244,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "779806",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 4.196
+    },
+    {
+      "FISCAL_YEAR": 201303,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "OT_DEPRECIATION": "1105109",
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": "1105109",
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": 5.009,
+      "SG_CAPITAL_EXPENDITURE": "1974152",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 8.947,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "807454",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 3.66
+    },
+    {
+      "FISCAL_YEAR": 201403,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "OT_DEPRECIATION": "1250853",
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": "1250853",
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": 4.869,
+      "SG_CAPITAL_EXPENDITURE": "2709384",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 10.546,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "910517",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 3.544
+    },
+    {
+      "FISCAL_YEAR": 201503,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "OT_DEPRECIATION": "1409075",
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": "1409075",
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": 5.174,
+      "SG_CAPITAL_EXPENDITURE": "3388654",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 12.442,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "1004547",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 3.689
+    },
+    {
+      "FISCAL_YEAR": 201603,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "OT_DEPRECIATION": "1625837",
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": "1625837",
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": 5.724,
+      "SG_CAPITAL_EXPENDITURE": "4069225",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 14.327,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "1055672",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 3.717
+    },
+    {
+      "FISCAL_YEAR": 201703,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "OT_DEPRECIATION": "1610950",
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": "1610950",
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": 5.837,
+      "SG_CAPITAL_EXPENDITURE": "3529423",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 12.789,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "1037528",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 3.76
+    },
+    {
+      "FISCAL_YEAR": 201803,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "OT_DEPRECIATION": "1734033",
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": "1734033",
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": 5.902,
+      "SG_CAPITAL_EXPENDITURE": "3610375",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 12.289,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "1064269",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 3.622
+    },
+    {
+      "FISCAL_YEAR": 201903,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "OT_DEPRECIATION": "1792375",
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": "1792375",
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": 5.93,
+      "SG_CAPITAL_EXPENDITURE": "3752050",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 12.413,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "1048882",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 3.47
+    },
+    {
+      "FISCAL_YEAR": 202003,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 2,
+      "OT_DEPRECIATION": "1605383",
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": "1605383",
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": 5.364,
+      "SG_CAPITAL_EXPENDITURE": "3588414",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 11.989,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "1110369",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 3.71
+    },
+    {
+      "FISCAL_YEAR": 202103,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "OT_DEPRECIATION": "1644290",
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": "1644290",
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": 6.042,
+      "SG_CAPITAL_EXPENDITURE": "3568857",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 13.114,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "1090424",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 4.007
+    },
+    {
+      "FISCAL_YEAR": 202203,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "OT_DEPRECIATION": "1821880",
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": "1821880",
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": 5.806,
+      "SG_CAPITAL_EXPENDITURE": "3629968",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 11.568,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "1124262",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 3.583
+    },
+    {
+      "FISCAL_YEAR": 202303,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "OT_DEPRECIATION": "2039904",
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": "2039904",
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": 5.49,
+      "SG_CAPITAL_EXPENDITURE": "3513234",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 9.456,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "1241686",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 3.342
+    },
+    {
+      "FISCAL_YEAR": 202403,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "OT_DEPRECIATION": "2087066",
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": "2087066",
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": 4.628,
+      "SG_CAPITAL_EXPENDITURE": "4878534",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 10.818,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "1238271",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 2.746
+    },
+    {
+      "FISCAL_YEAR": 202503,
+      "NUMBER_MONTHS": 12,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "OT_DEPRECIATION": "2251233",
+      "OT_AMORTIZATION_OF_GOODWILL": null,
+      "OT_DEPRECIATION_TOTAL": "2251233",
+      "OT_DEPRECIATION_TOTAL_SA_RATIO": 4.686,
+      "SG_CAPITAL_EXPENDITURE": "5982703",
+      "SG_CAPITAL_EXPENDITURE_SA_RATIO": 12.454,
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES": "1377018",
+      "PL_RESEARCH_AND_DEVELOPMEN_EXPENSES_SA_RATIO": 2.867
+    }
+  ],
+  "graph": {
+    "perf": [
+      {
+        "name": "減価償却費",
+        "data": [
+          [
+            "2007/03",
+            null
+          ],
+          [
+            "2008/03",
+            null
+          ],
+          [
+            "2009/03",
+            null
+          ],
+          [
+            "2010/03",
+            null
+          ],
+          [
+            "2011/03",
+            1175573
+          ],
+          [
+            "2012/03",
+            1067830
+          ],
+          [
+            "2013/03",
+            1105109
+          ],
+          [
+            "2014/03",
+            1250853
+          ],
+          [
+            "2015/03",
+            1409075
+          ],
+          [
+            "2016/03",
+            1625837
+          ],
+          [
+            "2017/03",
+            1610950
+          ],
+          [
+            "2018/03",
+            1734033
+          ],
+          [
+            "2019/03",
+            1792375
+          ],
+          [
+            "2020/03",
+            1605383
+          ],
+          [
+            "2021/03",
+            1644290
+          ],
+          [
+            "2022/03",
+            1821880
+          ],
+          [
+            "2023/03",
+            2039904
+          ],
+          [
+            "2024/03",
+            2087066
+          ],
+          [
+            "2025/03",
+            2251233
+          ]
+        ],
+        "type": "column",
+        "color": "#9abb59",
+        "selected": true,
+        "visible": true
+      },
+      {
+        "name": "設備投資",
+        "data": [
+          [
+            "2007/03",
+            2835817
+          ],
+          [
+            "2008/03",
+            2759975
+          ],
+          [
+            "2009/03",
+            2324897
+          ],
+          [
+            "2010/03",
+            1437601
+          ],
+          [
+            "2011/03",
+            1691191
+          ],
+          [
+            "2012/03",
+            1532082
+          ],
+          [
+            "2013/03",
+            1974152
+          ],
+          [
+            "2014/03",
+            2709384
+          ],
+          [
+            "2015/03",
+            3388654
+          ],
+          [
+            "2016/03",
+            4069225
+          ],
+          [
+            "2017/03",
+            3529423
+          ],
+          [
+            "2018/03",
+            3610375
+          ],
+          [
+            "2019/03",
+            3752050
+          ],
+          [
+            "2020/03",
+            3588414
+          ],
+          [
+            "2021/03",
+            3568857
+          ],
+          [
+            "2022/03",
+            3629968
+          ],
+          [
+            "2023/03",
+            3513234
+          ],
+          [
+            "2024/03",
+            4878534
+          ],
+          [
+            "2025/03",
+            5982703
+          ]
+        ],
+        "type": "column",
+        "color": "#604a7b",
+        "selected": true,
+        "visible": true
+      },
+      {
+        "name": "研究開発費",
+        "data": [
+          [
+            "2007/03",
+            890782
+          ],
+          [
+            "2008/03",
+            958882
+          ],
+          [
+            "2009/03",
+            904075
+          ],
+          [
+            "2010/03",
+            725345
+          ],
+          [
+            "2011/03",
+            730340
+          ],
+          [
+            "2012/03",
+            779806
+          ],
+          [
+            "2013/03",
+            807454
+          ],
+          [
+            "2014/03",
+            910517
+          ],
+          [
+            "2015/03",
+            1004547
+          ],
+          [
+            "2016/03",
+            1055672
+          ],
+          [
+            "2017/03",
+            1037528
+          ],
+          [
+            "2018/03",
+            1064269
+          ],
+          [
+            "2019/03",
+            1048882
+          ],
+          [
+            "2020/03",
+            1110369
+          ],
+          [
+            "2021/03",
+            1090424
+          ],
+          [
+            "2022/03",
+            1124262
+          ],
+          [
+            "2023/03",
+            1241686
+          ],
+          [
+            "2024/03",
+            1238271
+          ],
+          [
+            "2025/03",
+            1377018
+          ]
+        ],
+        "type": "column",
+        "color": "#4f81bd",
+        "selected": true,
+        "visible": true
+      }
+    ],
+    "sales": [
+      {
+        "name": "売上高減価償却費率",
+        "data": [
+          [
+            "2007/03",
+            null
+          ],
+          [
+            "2008/03",
+            null
+          ],
+          [
+            "2009/03",
+            null
+          ],
+          [
+            "2010/03",
+            null
+          ],
+          [
+            "2011/03",
+            6.19
+          ],
+          [
+            "2012/03",
+            5.75
+          ],
+          [
+            "2013/03",
+            5.01
+          ],
+          [
+            "2014/03",
+            4.87
+          ],
+          [
+            "2015/03",
+            5.17
+          ],
+          [
+            "2016/03",
+            5.72
+          ],
+          [
+            "2017/03",
+            5.84
+          ],
+          [
+            "2018/03",
+            5.9
+          ],
+          [
+            "2019/03",
+            5.93
+          ],
+          [
+            "2020/03",
+            5.36
+          ],
+          [
+            "2021/03",
+            6.04
+          ],
+          [
+            "2022/03",
+            5.81
+          ],
+          [
+            "2023/03",
+            5.49
+          ],
+          [
+            "2024/03",
+            4.63
+          ],
+          [
+            "2025/03",
+            4.69
+          ]
+        ],
+        "type": "line",
+        "color": "#9abb59",
+        "legendIndex": 1,
+        "marker": {
+          "symbol": "square",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": true,
+        "visible": true
+      },
+      {
+        "name": "売上高設備投資比率",
+        "data": [
+          [
+            "2007/03",
+            11.84
+          ],
+          [
+            "2008/03",
+            10.5
+          ],
+          [
+            "2009/03",
+            11.33
+          ],
+          [
+            "2010/03",
+            7.59
+          ],
+          [
+            "2011/03",
+            8.9
+          ],
+          [
+            "2012/03",
+            8.24
+          ],
+          [
+            "2013/03",
+            8.95
+          ],
+          [
+            "2014/03",
+            10.55
+          ],
+          [
+            "2015/03",
+            12.44
+          ],
+          [
+            "2016/03",
+            14.33
+          ],
+          [
+            "2017/03",
+            12.79
+          ],
+          [
+            "2018/03",
+            12.29
+          ],
+          [
+            "2019/03",
+            12.41
+          ],
+          [
+            "2020/03",
+            11.99
+          ],
+          [
+            "2021/03",
+            13.11
+          ],
+          [
+            "2022/03",
+            11.57
+          ],
+          [
+            "2023/03",
+            9.46
+          ],
+          [
+            "2024/03",
+            10.82
+          ],
+          [
+            "2025/03",
+            12.45
+          ]
+        ],
+        "type": "line",
+        "color": "#604a7b",
+        "legendIndex": 2,
+        "marker": {
+          "symbol": "triangle",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": true,
+        "visible": true
+      },
+      {
+        "name": "売上高研究開発費率",
+        "data": [
+          [
+            "2007/03",
+            3.72
+          ],
+          [
+            "2008/03",
+            3.65
+          ],
+          [
+            "2009/03",
+            4.4
+          ],
+          [
+            "2010/03",
+            3.83
+          ],
+          [
+            "2011/03",
+            3.85
+          ],
+          [
+            "2012/03",
+            4.2
+          ],
+          [
+            "2013/03",
+            3.66
+          ],
+          [
+            "2014/03",
+            3.54
+          ],
+          [
+            "2015/03",
+            3.69
+          ],
+          [
+            "2016/03",
+            3.72
+          ],
+          [
+            "2017/03",
+            3.76
+          ],
+          [
+            "2018/03",
+            3.62
+          ],
+          [
+            "2019/03",
+            3.47
+          ],
+          [
+            "2020/03",
+            3.71
+          ],
+          [
+            "2021/03",
+            4.01
+          ],
+          [
+            "2022/03",
+            3.58
+          ],
+          [
+            "2023/03",
+            3.34
+          ],
+          [
+            "2024/03",
+            2.75
+          ],
+          [
+            "2025/03",
+            2.87
+          ]
+        ],
+        "type": "line",
+        "color": "#4f81bd",
+        "legendIndex": 2,
+        "marker": {
+          "symbol": "cross",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": true,
+        "visible": true
+      }
+    ]
+  }
+}

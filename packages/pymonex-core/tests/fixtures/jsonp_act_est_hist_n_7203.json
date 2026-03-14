@@ -1,0 +1,2200 @@
+{
+  "table": [
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202003",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "2",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "6",
+      "ANNOUNCE_DATE": "2019-05-08 13:10:00",
+      "SALES": "30000000",
+      "OPERATING_PROFIT": "2550000",
+      "RECURRING_PROFIT": "2720000",
+      "NET_PROFIT": "2250000",
+      "PREV_SALES": null,
+      "PREV_OPERATING_PROFIT": null,
+      "PREV_RECURRING_PROFIT": null,
+      "PREV_NET_PROFIT": null,
+      "REV_SALES_ARROW": null,
+      "REV_OPERATING_PROFIT_ARROW": null,
+      "REV_RECURRING_PROFIT_ARROW": null,
+      "REV_NET_PROFIT_ARROW": null,
+      "REV_SALES": null,
+      "REV_OPERATING_PROFIT": null,
+      "REV_RECURRING_PROFIT": null,
+      "REV_NET_PROFIT": null,
+      "EARLIER_SALES": null,
+      "EARLIER_OPERATING_PROFIT": null,
+      "EARLIER_RECURRING_PROFIT": null,
+      "EARLIER_NET_PROFIT": null
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202003",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "2",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "6",
+      "ANNOUNCE_DATE": "2019-08-02 13:25:00",
+      "SALES": "29500000",
+      "OPERATING_PROFIT": "2400000",
+      "RECURRING_PROFIT": "2560000",
+      "NET_PROFIT": "2150000",
+      "PREV_SALES": "30000000",
+      "PREV_OPERATING_PROFIT": "2550000",
+      "PREV_RECURRING_PROFIT": "2720000",
+      "PREV_NET_PROFIT": "2250000",
+      "REV_SALES_ARROW": "3",
+      "REV_OPERATING_PROFIT_ARROW": "3",
+      "REV_RECURRING_PROFIT_ARROW": "3",
+      "REV_NET_PROFIT_ARROW": "3",
+      "REV_SALES": "-1.6666666666667",
+      "REV_OPERATING_PROFIT": "-5.8823529411765",
+      "REV_RECURRING_PROFIT": "-5.8823529411765",
+      "REV_NET_PROFIT": "-4.4444444444444",
+      "EARLIER_SALES": "-1.6666666666667",
+      "EARLIER_OPERATING_PROFIT": "-5.8823529411765",
+      "EARLIER_RECURRING_PROFIT": "-5.8823529411765",
+      "EARLIER_NET_PROFIT": "-4.4444444444444"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202003",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "2",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "6",
+      "ANNOUNCE_DATE": "2019-11-07 13:25:00",
+      "SALES": "29500000",
+      "OPERATING_PROFIT": "2400000",
+      "RECURRING_PROFIT": "2630000",
+      "NET_PROFIT": "2150000",
+      "PREV_SALES": "29500000",
+      "PREV_OPERATING_PROFIT": "2400000",
+      "PREV_RECURRING_PROFIT": "2560000",
+      "PREV_NET_PROFIT": "2150000",
+      "REV_SALES_ARROW": "1",
+      "REV_OPERATING_PROFIT_ARROW": "1",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "1",
+      "REV_SALES": "0",
+      "REV_OPERATING_PROFIT": "0",
+      "REV_RECURRING_PROFIT": "2.734375",
+      "REV_NET_PROFIT": "0",
+      "EARLIER_SALES": "-1.6666666666667",
+      "EARLIER_OPERATING_PROFIT": "-5.8823529411765",
+      "EARLIER_RECURRING_PROFIT": "-3.3088235294118",
+      "EARLIER_NET_PROFIT": "-4.4444444444444"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202003",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "2",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "6",
+      "ANNOUNCE_DATE": "2020-02-06 13:25:00",
+      "SALES": "29500000",
+      "OPERATING_PROFIT": "2500000",
+      "RECURRING_PROFIT": "2910000",
+      "NET_PROFIT": "2350000",
+      "PREV_SALES": "29500000",
+      "PREV_OPERATING_PROFIT": "2400000",
+      "PREV_RECURRING_PROFIT": "2630000",
+      "PREV_NET_PROFIT": "2150000",
+      "REV_SALES_ARROW": "1",
+      "REV_OPERATING_PROFIT_ARROW": "2",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "2",
+      "REV_SALES": "0",
+      "REV_OPERATING_PROFIT": "4.1666666666667",
+      "REV_RECURRING_PROFIT": "10.6463878327",
+      "REV_NET_PROFIT": "9.3023255813953",
+      "EARLIER_SALES": "-1.6666666666667",
+      "EARLIER_OPERATING_PROFIT": "-1.9607843137255",
+      "EARLIER_RECURRING_PROFIT": "6.9852941176471",
+      "EARLIER_NET_PROFIT": "4.4444444444444"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202003",
+      "ACT_EST_FLG": "1",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "6",
+      "ANNOUNCE_DATE": "2020-05-12 00:00:00",
+      "SALES": "29866547",
+      "OPERATING_PROFIT": "2399232",
+      "RECURRING_PROFIT": "2792942",
+      "NET_PROFIT": "2036140",
+      "PREV_SALES": null,
+      "PREV_OPERATING_PROFIT": null,
+      "PREV_RECURRING_PROFIT": null,
+      "PREV_NET_PROFIT": null,
+      "REV_SALES_ARROW": null,
+      "REV_OPERATING_PROFIT_ARROW": null,
+      "REV_RECURRING_PROFIT_ARROW": null,
+      "REV_NET_PROFIT_ARROW": null,
+      "REV_SALES": null,
+      "REV_OPERATING_PROFIT": null,
+      "REV_RECURRING_PROFIT": null,
+      "REV_NET_PROFIT": null,
+      "EARLIER_SALES": null,
+      "EARLIER_OPERATING_PROFIT": null,
+      "EARLIER_RECURRING_PROFIT": null,
+      "EARLIER_NET_PROFIT": null
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202103",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "5",
+      "ANNOUNCE_DATE": "2020-05-12 13:10:00",
+      "SALES": "24000000",
+      "OPERATING_PROFIT": "500000",
+      "RECURRING_PROFIT": null,
+      "NET_PROFIT": null,
+      "PREV_SALES": null,
+      "PREV_OPERATING_PROFIT": null,
+      "PREV_RECURRING_PROFIT": null,
+      "PREV_NET_PROFIT": null,
+      "REV_SALES_ARROW": null,
+      "REV_OPERATING_PROFIT_ARROW": null,
+      "REV_RECURRING_PROFIT_ARROW": null,
+      "REV_NET_PROFIT_ARROW": null,
+      "REV_SALES": null,
+      "REV_OPERATING_PROFIT": null,
+      "REV_RECURRING_PROFIT": null,
+      "REV_NET_PROFIT": null,
+      "EARLIER_SALES": null,
+      "EARLIER_OPERATING_PROFIT": null,
+      "EARLIER_RECURRING_PROFIT": null,
+      "EARLIER_NET_PROFIT": null
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202103",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "5",
+      "ANNOUNCE_DATE": "2020-08-06 13:25:00",
+      "SALES": "24000000",
+      "OPERATING_PROFIT": "500000",
+      "RECURRING_PROFIT": "890000",
+      "NET_PROFIT": "730000",
+      "PREV_SALES": "24000000",
+      "PREV_OPERATING_PROFIT": "500000",
+      "PREV_RECURRING_PROFIT": null,
+      "PREV_NET_PROFIT": null,
+      "REV_SALES_ARROW": "1",
+      "REV_OPERATING_PROFIT_ARROW": "1",
+      "REV_RECURRING_PROFIT_ARROW": null,
+      "REV_NET_PROFIT_ARROW": null,
+      "REV_SALES": "0",
+      "REV_OPERATING_PROFIT": "0",
+      "REV_RECURRING_PROFIT": null,
+      "REV_NET_PROFIT": null,
+      "EARLIER_SALES": "0",
+      "EARLIER_OPERATING_PROFIT": "0",
+      "EARLIER_RECURRING_PROFIT": null,
+      "EARLIER_NET_PROFIT": null
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202103",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "5",
+      "ANNOUNCE_DATE": "2020-11-06 12:45:00",
+      "SALES": "26000000",
+      "OPERATING_PROFIT": "1300000",
+      "RECURRING_PROFIT": "1760000",
+      "NET_PROFIT": "1420000",
+      "PREV_SALES": "24000000",
+      "PREV_OPERATING_PROFIT": "500000",
+      "PREV_RECURRING_PROFIT": "890000",
+      "PREV_NET_PROFIT": "730000",
+      "REV_SALES_ARROW": "2",
+      "REV_OPERATING_PROFIT_ARROW": "2",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "2",
+      "REV_SALES": "8.3333333333333",
+      "REV_OPERATING_PROFIT": "160",
+      "REV_RECURRING_PROFIT": "97.752808988764",
+      "REV_NET_PROFIT": "94.520547945205",
+      "EARLIER_SALES": "8.3333333333333",
+      "EARLIER_OPERATING_PROFIT": "160",
+      "EARLIER_RECURRING_PROFIT": "97.752808988764",
+      "EARLIER_NET_PROFIT": "94.520547945205"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202103",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "5",
+      "ANNOUNCE_DATE": "2021-02-10 13:25:00",
+      "SALES": "26500000",
+      "OPERATING_PROFIT": "2000000",
+      "RECURRING_PROFIT": "2550000",
+      "NET_PROFIT": "1900000",
+      "PREV_SALES": "26000000",
+      "PREV_OPERATING_PROFIT": "1300000",
+      "PREV_RECURRING_PROFIT": "1760000",
+      "PREV_NET_PROFIT": "1420000",
+      "REV_SALES_ARROW": "2",
+      "REV_OPERATING_PROFIT_ARROW": "2",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "2",
+      "REV_SALES": "1.9230769230769",
+      "REV_OPERATING_PROFIT": "53.846153846154",
+      "REV_RECURRING_PROFIT": "44.886363636364",
+      "REV_NET_PROFIT": "33.802816901408",
+      "EARLIER_SALES": "10.416666666667",
+      "EARLIER_OPERATING_PROFIT": "300",
+      "EARLIER_RECURRING_PROFIT": "186.51685393258",
+      "EARLIER_NET_PROFIT": "160.27397260274"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202103",
+      "ACT_EST_FLG": "1",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "5",
+      "ANNOUNCE_DATE": "2021-05-12 13:25:00",
+      "SALES": "27214594",
+      "OPERATING_PROFIT": "2197748",
+      "RECURRING_PROFIT": "2932354",
+      "NET_PROFIT": "2245261",
+      "PREV_SALES": "26500000",
+      "PREV_OPERATING_PROFIT": "2000000",
+      "PREV_RECURRING_PROFIT": "2550000",
+      "PREV_NET_PROFIT": "1900000",
+      "REV_SALES_ARROW": "2",
+      "REV_OPERATING_PROFIT_ARROW": "2",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "2",
+      "REV_SALES": "2.6965811320755",
+      "REV_OPERATING_PROFIT": "9.8874",
+      "REV_RECURRING_PROFIT": "14.994274509804",
+      "REV_NET_PROFIT": "18.171631578947",
+      "EARLIER_SALES": "13.394141666667",
+      "EARLIER_OPERATING_PROFIT": "339.5496",
+      "EARLIER_RECURRING_PROFIT": "229.47797752809",
+      "EARLIER_NET_PROFIT": "207.57"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202203",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "4",
+      "ANNOUNCE_DATE": "2021-05-12 13:25:00",
+      "SALES": "30000000",
+      "OPERATING_PROFIT": "2500000",
+      "RECURRING_PROFIT": "3110000",
+      "NET_PROFIT": "2300000",
+      "PREV_SALES": null,
+      "PREV_OPERATING_PROFIT": null,
+      "PREV_RECURRING_PROFIT": null,
+      "PREV_NET_PROFIT": null,
+      "REV_SALES_ARROW": null,
+      "REV_OPERATING_PROFIT_ARROW": null,
+      "REV_RECURRING_PROFIT_ARROW": null,
+      "REV_NET_PROFIT_ARROW": null,
+      "REV_SALES": null,
+      "REV_OPERATING_PROFIT": null,
+      "REV_RECURRING_PROFIT": null,
+      "REV_NET_PROFIT": null,
+      "EARLIER_SALES": null,
+      "EARLIER_OPERATING_PROFIT": null,
+      "EARLIER_RECURRING_PROFIT": null,
+      "EARLIER_NET_PROFIT": null
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202203",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "4",
+      "ANNOUNCE_DATE": "2021-08-04 13:25:00",
+      "SALES": "30000000",
+      "OPERATING_PROFIT": "2500000",
+      "RECURRING_PROFIT": "3110000",
+      "NET_PROFIT": "2300000",
+      "PREV_SALES": "30000000",
+      "PREV_OPERATING_PROFIT": "2500000",
+      "PREV_RECURRING_PROFIT": "3110000",
+      "PREV_NET_PROFIT": "2300000",
+      "REV_SALES_ARROW": "1",
+      "REV_OPERATING_PROFIT_ARROW": "1",
+      "REV_RECURRING_PROFIT_ARROW": "1",
+      "REV_NET_PROFIT_ARROW": "1",
+      "REV_SALES": "0",
+      "REV_OPERATING_PROFIT": "0",
+      "REV_RECURRING_PROFIT": "0",
+      "REV_NET_PROFIT": "0",
+      "EARLIER_SALES": "0",
+      "EARLIER_OPERATING_PROFIT": "0",
+      "EARLIER_RECURRING_PROFIT": "0",
+      "EARLIER_NET_PROFIT": "0"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202203",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "4",
+      "ANNOUNCE_DATE": "2021-11-04 13:25:00",
+      "SALES": "30000000",
+      "OPERATING_PROFIT": "2800000",
+      "RECURRING_PROFIT": "3440000",
+      "NET_PROFIT": "2490000",
+      "PREV_SALES": "30000000",
+      "PREV_OPERATING_PROFIT": "2500000",
+      "PREV_RECURRING_PROFIT": "3110000",
+      "PREV_NET_PROFIT": "2300000",
+      "REV_SALES_ARROW": "1",
+      "REV_OPERATING_PROFIT_ARROW": "2",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "2",
+      "REV_SALES": "0",
+      "REV_OPERATING_PROFIT": "12",
+      "REV_RECURRING_PROFIT": "10.610932475884",
+      "REV_NET_PROFIT": "8.2608695652174",
+      "EARLIER_SALES": "0",
+      "EARLIER_OPERATING_PROFIT": "12",
+      "EARLIER_RECURRING_PROFIT": "10.610932475884",
+      "EARLIER_NET_PROFIT": "8.2608695652174"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202203",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "4",
+      "ANNOUNCE_DATE": "2022-02-09 13:25:00",
+      "SALES": "29500000",
+      "OPERATING_PROFIT": "2800000",
+      "RECURRING_PROFIT": "3520000",
+      "NET_PROFIT": "2490000",
+      "PREV_SALES": "30000000",
+      "PREV_OPERATING_PROFIT": "2800000",
+      "PREV_RECURRING_PROFIT": "3440000",
+      "PREV_NET_PROFIT": "2490000",
+      "REV_SALES_ARROW": "3",
+      "REV_OPERATING_PROFIT_ARROW": "1",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "1",
+      "REV_SALES": "-1.6666666666667",
+      "REV_OPERATING_PROFIT": "0",
+      "REV_RECURRING_PROFIT": "2.3255813953488",
+      "REV_NET_PROFIT": "0",
+      "EARLIER_SALES": "-1.6666666666667",
+      "EARLIER_OPERATING_PROFIT": "12",
+      "EARLIER_RECURRING_PROFIT": "13.183279742765",
+      "EARLIER_NET_PROFIT": "8.2608695652174"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202203",
+      "ACT_EST_FLG": "1",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "4",
+      "ANNOUNCE_DATE": "2022-05-11 13:25:00",
+      "SALES": "31379507",
+      "OPERATING_PROFIT": "2995697",
+      "RECURRING_PROFIT": "3990532",
+      "NET_PROFIT": "2850110",
+      "PREV_SALES": "29500000",
+      "PREV_OPERATING_PROFIT": "2800000",
+      "PREV_RECURRING_PROFIT": "3520000",
+      "PREV_NET_PROFIT": "2490000",
+      "REV_SALES_ARROW": "2",
+      "REV_OPERATING_PROFIT_ARROW": "2",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "2",
+      "REV_SALES": "6.3712101694915",
+      "REV_OPERATING_PROFIT": "6.9891785714286",
+      "REV_RECURRING_PROFIT": "13.367386363636",
+      "REV_NET_PROFIT": "14.462248995984",
+      "EARLIER_SALES": "4.5983566666667",
+      "EARLIER_OPERATING_PROFIT": "19.82788",
+      "EARLIER_RECURRING_PROFIT": "28.312926045016",
+      "EARLIER_NET_PROFIT": "23.917826086957"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202303",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "3",
+      "ANNOUNCE_DATE": "2022-05-11 13:25:00",
+      "SALES": "33000000",
+      "OPERATING_PROFIT": "2400000",
+      "RECURRING_PROFIT": "3130000",
+      "NET_PROFIT": "2260000",
+      "PREV_SALES": null,
+      "PREV_OPERATING_PROFIT": null,
+      "PREV_RECURRING_PROFIT": null,
+      "PREV_NET_PROFIT": null,
+      "REV_SALES_ARROW": null,
+      "REV_OPERATING_PROFIT_ARROW": null,
+      "REV_RECURRING_PROFIT_ARROW": null,
+      "REV_NET_PROFIT_ARROW": null,
+      "REV_SALES": null,
+      "REV_OPERATING_PROFIT": null,
+      "REV_RECURRING_PROFIT": null,
+      "REV_NET_PROFIT": null,
+      "EARLIER_SALES": null,
+      "EARLIER_OPERATING_PROFIT": null,
+      "EARLIER_RECURRING_PROFIT": null,
+      "EARLIER_NET_PROFIT": null
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202303",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "3",
+      "ANNOUNCE_DATE": "2022-08-04 13:25:00",
+      "SALES": "34500000",
+      "OPERATING_PROFIT": "2400000",
+      "RECURRING_PROFIT": "3270000",
+      "NET_PROFIT": "2360000",
+      "PREV_SALES": "33000000",
+      "PREV_OPERATING_PROFIT": "2400000",
+      "PREV_RECURRING_PROFIT": "3130000",
+      "PREV_NET_PROFIT": "2260000",
+      "REV_SALES_ARROW": "2",
+      "REV_OPERATING_PROFIT_ARROW": "1",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "2",
+      "REV_SALES": "4.5454545454545",
+      "REV_OPERATING_PROFIT": "0",
+      "REV_RECURRING_PROFIT": "4.4728434504792",
+      "REV_NET_PROFIT": "4.4247787610619",
+      "EARLIER_SALES": "4.5454545454545",
+      "EARLIER_OPERATING_PROFIT": "0",
+      "EARLIER_RECURRING_PROFIT": "4.4728434504792",
+      "EARLIER_NET_PROFIT": "4.4247787610619"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202303",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "3",
+      "ANNOUNCE_DATE": "2022-11-01 13:25:00",
+      "SALES": "36000000",
+      "OPERATING_PROFIT": "2400000",
+      "RECURRING_PROFIT": "3340000",
+      "NET_PROFIT": "2360000",
+      "PREV_SALES": "34500000",
+      "PREV_OPERATING_PROFIT": "2400000",
+      "PREV_RECURRING_PROFIT": "3270000",
+      "PREV_NET_PROFIT": "2360000",
+      "REV_SALES_ARROW": "2",
+      "REV_OPERATING_PROFIT_ARROW": "1",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "1",
+      "REV_SALES": "4.3478260869565",
+      "REV_OPERATING_PROFIT": "0",
+      "REV_RECURRING_PROFIT": "2.1406727828746",
+      "REV_NET_PROFIT": "0",
+      "EARLIER_SALES": "9.0909090909091",
+      "EARLIER_OPERATING_PROFIT": "0",
+      "EARLIER_RECURRING_PROFIT": "6.7092651757188",
+      "EARLIER_NET_PROFIT": "4.4247787610619"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202303",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "3",
+      "ANNOUNCE_DATE": "2023-02-09 13:25:00",
+      "SALES": "36000000",
+      "OPERATING_PROFIT": "2400000",
+      "RECURRING_PROFIT": "3340000",
+      "NET_PROFIT": "2360000",
+      "PREV_SALES": "36000000",
+      "PREV_OPERATING_PROFIT": "2400000",
+      "PREV_RECURRING_PROFIT": "3340000",
+      "PREV_NET_PROFIT": "2360000",
+      "REV_SALES_ARROW": "1",
+      "REV_OPERATING_PROFIT_ARROW": "1",
+      "REV_RECURRING_PROFIT_ARROW": "1",
+      "REV_NET_PROFIT_ARROW": "1",
+      "REV_SALES": "0",
+      "REV_OPERATING_PROFIT": "0",
+      "REV_RECURRING_PROFIT": "0",
+      "REV_NET_PROFIT": "0",
+      "EARLIER_SALES": "9.0909090909091",
+      "EARLIER_OPERATING_PROFIT": "0",
+      "EARLIER_RECURRING_PROFIT": "6.7092651757188",
+      "EARLIER_NET_PROFIT": "4.4247787610619"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202303",
+      "ACT_EST_FLG": "1",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "3",
+      "ANNOUNCE_DATE": "2023-05-10 13:55:00",
+      "SALES": "37154298",
+      "OPERATING_PROFIT": "2725025",
+      "RECURRING_PROFIT": "3668733",
+      "NET_PROFIT": "2451318",
+      "PREV_SALES": "36000000",
+      "PREV_OPERATING_PROFIT": "2400000",
+      "PREV_RECURRING_PROFIT": "3340000",
+      "PREV_NET_PROFIT": "2360000",
+      "REV_SALES_ARROW": "2",
+      "REV_OPERATING_PROFIT_ARROW": "2",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "2",
+      "REV_SALES": "3.2063833333333",
+      "REV_OPERATING_PROFIT": "13.542708333333",
+      "REV_RECURRING_PROFIT": "9.8423053892216",
+      "REV_NET_PROFIT": "3.869406779661",
+      "EARLIER_SALES": "12.588781818182",
+      "EARLIER_OPERATING_PROFIT": "13.542708333333",
+      "EARLIER_RECURRING_PROFIT": "17.211916932907",
+      "EARLIER_NET_PROFIT": "8.4653982300885"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202403",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "2",
+      "ANNOUNCE_DATE": "2023-05-10 13:55:00",
+      "SALES": "38000000",
+      "OPERATING_PROFIT": "3000000",
+      "RECURRING_PROFIT": "3690000",
+      "NET_PROFIT": "2580000",
+      "PREV_SALES": null,
+      "PREV_OPERATING_PROFIT": null,
+      "PREV_RECURRING_PROFIT": null,
+      "PREV_NET_PROFIT": null,
+      "REV_SALES_ARROW": null,
+      "REV_OPERATING_PROFIT_ARROW": null,
+      "REV_RECURRING_PROFIT_ARROW": null,
+      "REV_NET_PROFIT_ARROW": null,
+      "REV_SALES": null,
+      "REV_OPERATING_PROFIT": null,
+      "REV_RECURRING_PROFIT": null,
+      "REV_NET_PROFIT": null,
+      "EARLIER_SALES": null,
+      "EARLIER_OPERATING_PROFIT": null,
+      "EARLIER_RECURRING_PROFIT": null,
+      "EARLIER_NET_PROFIT": null
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202403",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "2",
+      "ANNOUNCE_DATE": "2023-08-01 13:25:00",
+      "SALES": "38000000",
+      "OPERATING_PROFIT": "3000000",
+      "RECURRING_PROFIT": "3690000",
+      "NET_PROFIT": "2580000",
+      "PREV_SALES": "38000000",
+      "PREV_OPERATING_PROFIT": "3000000",
+      "PREV_RECURRING_PROFIT": "3690000",
+      "PREV_NET_PROFIT": "2580000",
+      "REV_SALES_ARROW": "1",
+      "REV_OPERATING_PROFIT_ARROW": "1",
+      "REV_RECURRING_PROFIT_ARROW": "1",
+      "REV_NET_PROFIT_ARROW": "1",
+      "REV_SALES": "0",
+      "REV_OPERATING_PROFIT": "0",
+      "REV_RECURRING_PROFIT": "0",
+      "REV_NET_PROFIT": "0",
+      "EARLIER_SALES": "0",
+      "EARLIER_OPERATING_PROFIT": "0",
+      "EARLIER_RECURRING_PROFIT": "0",
+      "EARLIER_NET_PROFIT": "0"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202403",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "2",
+      "ANNOUNCE_DATE": "2023-11-01 13:55:00",
+      "SALES": "43000000",
+      "OPERATING_PROFIT": "4500000",
+      "RECURRING_PROFIT": "5550000",
+      "NET_PROFIT": "3950000",
+      "PREV_SALES": "38000000",
+      "PREV_OPERATING_PROFIT": "3000000",
+      "PREV_RECURRING_PROFIT": "3690000",
+      "PREV_NET_PROFIT": "2580000",
+      "REV_SALES_ARROW": "2",
+      "REV_OPERATING_PROFIT_ARROW": "2",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "2",
+      "REV_SALES": "13.157894736842",
+      "REV_OPERATING_PROFIT": "50",
+      "REV_RECURRING_PROFIT": "50.406504065041",
+      "REV_NET_PROFIT": "53.100775193798",
+      "EARLIER_SALES": "13.157894736842",
+      "EARLIER_OPERATING_PROFIT": "50",
+      "EARLIER_RECURRING_PROFIT": "50.406504065041",
+      "EARLIER_NET_PROFIT": "53.100775193798"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202403",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "2",
+      "ANNOUNCE_DATE": "2024-02-06 13:25:00",
+      "SALES": "43500000",
+      "OPERATING_PROFIT": "4900000",
+      "RECURRING_PROFIT": "6200000",
+      "NET_PROFIT": "4500000",
+      "PREV_SALES": "43000000",
+      "PREV_OPERATING_PROFIT": "4500000",
+      "PREV_RECURRING_PROFIT": "5550000",
+      "PREV_NET_PROFIT": "3950000",
+      "REV_SALES_ARROW": "2",
+      "REV_OPERATING_PROFIT_ARROW": "2",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "2",
+      "REV_SALES": "1.1627906976744",
+      "REV_OPERATING_PROFIT": "8.8888888888889",
+      "REV_RECURRING_PROFIT": "11.711711711712",
+      "REV_NET_PROFIT": "13.924050632911",
+      "EARLIER_SALES": "14.473684210526",
+      "EARLIER_OPERATING_PROFIT": "63.333333333333",
+      "EARLIER_RECURRING_PROFIT": "68.021680216802",
+      "EARLIER_NET_PROFIT": "74.418604651163"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202403",
+      "ACT_EST_FLG": "1",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "2",
+      "ANNOUNCE_DATE": "2024-05-08 13:55:00",
+      "SALES": "45095325",
+      "OPERATING_PROFIT": "5352934",
+      "RECURRING_PROFIT": "6965085",
+      "NET_PROFIT": "4944933",
+      "PREV_SALES": "43500000",
+      "PREV_OPERATING_PROFIT": "4900000",
+      "PREV_RECURRING_PROFIT": "6200000",
+      "PREV_NET_PROFIT": "4500000",
+      "REV_SALES_ARROW": "2",
+      "REV_OPERATING_PROFIT_ARROW": "2",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "2",
+      "REV_SALES": "3.6674137931034",
+      "REV_OPERATING_PROFIT": "9.2435510204082",
+      "REV_RECURRING_PROFIT": "12.340080645161",
+      "REV_NET_PROFIT": "9.8874",
+      "EARLIER_SALES": "18.671907894737",
+      "EARLIER_OPERATING_PROFIT": "78.431133333333",
+      "EARLIER_RECURRING_PROFIT": "88.755691056911",
+      "EARLIER_NET_PROFIT": "91.664069767442"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202503",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "1",
+      "ANNOUNCE_DATE": "2024-05-08 13:55:00",
+      "SALES": "46000000",
+      "OPERATING_PROFIT": "4300000",
+      "RECURRING_PROFIT": "5070000",
+      "NET_PROFIT": "3570000",
+      "PREV_SALES": null,
+      "PREV_OPERATING_PROFIT": null,
+      "PREV_RECURRING_PROFIT": null,
+      "PREV_NET_PROFIT": null,
+      "REV_SALES_ARROW": null,
+      "REV_OPERATING_PROFIT_ARROW": null,
+      "REV_RECURRING_PROFIT_ARROW": null,
+      "REV_NET_PROFIT_ARROW": null,
+      "REV_SALES": null,
+      "REV_OPERATING_PROFIT": null,
+      "REV_RECURRING_PROFIT": null,
+      "REV_NET_PROFIT": null,
+      "EARLIER_SALES": null,
+      "EARLIER_OPERATING_PROFIT": null,
+      "EARLIER_RECURRING_PROFIT": null,
+      "EARLIER_NET_PROFIT": null
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202503",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "1",
+      "ANNOUNCE_DATE": "2024-08-01 13:25:00",
+      "SALES": "46000000",
+      "OPERATING_PROFIT": "4300000",
+      "RECURRING_PROFIT": "5070000",
+      "NET_PROFIT": "3570000",
+      "PREV_SALES": "46000000",
+      "PREV_OPERATING_PROFIT": "4300000",
+      "PREV_RECURRING_PROFIT": "5070000",
+      "PREV_NET_PROFIT": "3570000",
+      "REV_SALES_ARROW": "1",
+      "REV_OPERATING_PROFIT_ARROW": "1",
+      "REV_RECURRING_PROFIT_ARROW": "1",
+      "REV_NET_PROFIT_ARROW": "1",
+      "REV_SALES": "0",
+      "REV_OPERATING_PROFIT": "0",
+      "REV_RECURRING_PROFIT": "0",
+      "REV_NET_PROFIT": "0",
+      "EARLIER_SALES": "0",
+      "EARLIER_OPERATING_PROFIT": "0",
+      "EARLIER_RECURRING_PROFIT": "0",
+      "EARLIER_NET_PROFIT": "0"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202503",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "1",
+      "ANNOUNCE_DATE": "2024-11-06 13:55:00",
+      "SALES": "46000000",
+      "OPERATING_PROFIT": "4300000",
+      "RECURRING_PROFIT": "4980000",
+      "NET_PROFIT": "3570000",
+      "PREV_SALES": "46000000",
+      "PREV_OPERATING_PROFIT": "4300000",
+      "PREV_RECURRING_PROFIT": "5070000",
+      "PREV_NET_PROFIT": "3570000",
+      "REV_SALES_ARROW": "1",
+      "REV_OPERATING_PROFIT_ARROW": "1",
+      "REV_RECURRING_PROFIT_ARROW": "3",
+      "REV_NET_PROFIT_ARROW": "1",
+      "REV_SALES": "0",
+      "REV_OPERATING_PROFIT": "0",
+      "REV_RECURRING_PROFIT": "-1.7751479289941",
+      "REV_NET_PROFIT": "0",
+      "EARLIER_SALES": "0",
+      "EARLIER_OPERATING_PROFIT": "0",
+      "EARLIER_RECURRING_PROFIT": "-1.7751479289941",
+      "EARLIER_NET_PROFIT": "0"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202503",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "1",
+      "ANNOUNCE_DATE": "2025-02-05 13:25:00",
+      "SALES": "47000000",
+      "OPERATING_PROFIT": "4700000",
+      "RECURRING_PROFIT": "6180000",
+      "NET_PROFIT": "4520000",
+      "PREV_SALES": "46000000",
+      "PREV_OPERATING_PROFIT": "4300000",
+      "PREV_RECURRING_PROFIT": "4980000",
+      "PREV_NET_PROFIT": "3570000",
+      "REV_SALES_ARROW": "2",
+      "REV_OPERATING_PROFIT_ARROW": "2",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "2",
+      "REV_SALES": "2.1739130434783",
+      "REV_OPERATING_PROFIT": "9.3023255813953",
+      "REV_RECURRING_PROFIT": "24.096385542169",
+      "REV_NET_PROFIT": "26.610644257703",
+      "EARLIER_SALES": "2.1739130434783",
+      "EARLIER_OPERATING_PROFIT": "9.3023255813953",
+      "EARLIER_RECURRING_PROFIT": "21.89349112426",
+      "EARLIER_NET_PROFIT": "26.610644257703"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202503",
+      "ACT_EST_FLG": "1",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "1",
+      "ANNOUNCE_DATE": "2025-05-08 13:55:00",
+      "SALES": "48036704",
+      "OPERATING_PROFIT": "4795586",
+      "RECURRING_PROFIT": "6414590",
+      "NET_PROFIT": "4765086",
+      "PREV_SALES": "47000000",
+      "PREV_OPERATING_PROFIT": "4700000",
+      "PREV_RECURRING_PROFIT": "6180000",
+      "PREV_NET_PROFIT": "4520000",
+      "REV_SALES_ARROW": "2",
+      "REV_OPERATING_PROFIT_ARROW": "2",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "2",
+      "REV_SALES": "2.2057531914894",
+      "REV_OPERATING_PROFIT": "2.0337446808511",
+      "REV_RECURRING_PROFIT": "3.7959546925566",
+      "REV_NET_PROFIT": "5.4222566371681",
+      "EARLIER_SALES": "4.4276173913043",
+      "EARLIER_OPERATING_PROFIT": "11.525255813953",
+      "EARLIER_RECURRING_PROFIT": "26.520512820513",
+      "EARLIER_NET_PROFIT": "33.475798319328"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202603",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "0",
+      "ANNOUNCE_DATE": "2025-05-08 13:55:00",
+      "SALES": "48500000",
+      "OPERATING_PROFIT": "3800000",
+      "RECURRING_PROFIT": "4410000",
+      "NET_PROFIT": "3100000",
+      "PREV_SALES": null,
+      "PREV_OPERATING_PROFIT": null,
+      "PREV_RECURRING_PROFIT": null,
+      "PREV_NET_PROFIT": null,
+      "REV_SALES_ARROW": null,
+      "REV_OPERATING_PROFIT_ARROW": null,
+      "REV_RECURRING_PROFIT_ARROW": null,
+      "REV_NET_PROFIT_ARROW": null,
+      "REV_SALES": null,
+      "REV_OPERATING_PROFIT": null,
+      "REV_RECURRING_PROFIT": null,
+      "REV_NET_PROFIT": null,
+      "EARLIER_SALES": null,
+      "EARLIER_OPERATING_PROFIT": null,
+      "EARLIER_RECURRING_PROFIT": null,
+      "EARLIER_NET_PROFIT": null
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202603",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "0",
+      "ANNOUNCE_DATE": "2025-08-07 14:00:00",
+      "SALES": "48500000",
+      "OPERATING_PROFIT": "3200000",
+      "RECURRING_PROFIT": "3870000",
+      "NET_PROFIT": "2660000",
+      "PREV_SALES": "48500000",
+      "PREV_OPERATING_PROFIT": "3800000",
+      "PREV_RECURRING_PROFIT": "4410000",
+      "PREV_NET_PROFIT": "3100000",
+      "REV_SALES_ARROW": "1",
+      "REV_OPERATING_PROFIT_ARROW": "3",
+      "REV_RECURRING_PROFIT_ARROW": "3",
+      "REV_NET_PROFIT_ARROW": "3",
+      "REV_SALES": "0",
+      "REV_OPERATING_PROFIT": "-15.789473684211",
+      "REV_RECURRING_PROFIT": "-12.244897959184",
+      "REV_NET_PROFIT": "-14.193548387097",
+      "EARLIER_SALES": "0",
+      "EARLIER_OPERATING_PROFIT": "-15.789473684211",
+      "EARLIER_RECURRING_PROFIT": "-12.244897959184",
+      "EARLIER_NET_PROFIT": "-14.193548387097"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202603",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "0",
+      "ANNOUNCE_DATE": "2025-11-05 14:25:00",
+      "SALES": "49000000",
+      "OPERATING_PROFIT": "3400000",
+      "RECURRING_PROFIT": "4180000",
+      "NET_PROFIT": "2930000",
+      "PREV_SALES": "48500000",
+      "PREV_OPERATING_PROFIT": "3200000",
+      "PREV_RECURRING_PROFIT": "3870000",
+      "PREV_NET_PROFIT": "2660000",
+      "REV_SALES_ARROW": "2",
+      "REV_OPERATING_PROFIT_ARROW": "2",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "2",
+      "REV_SALES": "1.0309278350515",
+      "REV_OPERATING_PROFIT": "6.25",
+      "REV_RECURRING_PROFIT": "8.0103359173127",
+      "REV_NET_PROFIT": "10.15037593985",
+      "EARLIER_SALES": "1.0309278350515",
+      "EARLIER_OPERATING_PROFIT": "-10.526315789474",
+      "EARLIER_RECURRING_PROFIT": "-5.2154195011338",
+      "EARLIER_NET_PROFIT": "-5.4838709677419"
+    },
+    {
+      "STOCK_CD": "7203",
+      "FISCAL_YEAR": "202603",
+      "ACT_EST_FLG": "2",
+      "CONS_NONCONS_FLG": "1",
+      "ACCOUNTING_STANDARD_FLG": "3",
+      "FISCAL_TERM_FLG": "1",
+      "NUMBER_MONTHS": "12",
+      "KESSAN_NUM": "0",
+      "ANNOUNCE_DATE": "2026-02-06 14:00:00",
+      "SALES": "50000000",
+      "OPERATING_PROFIT": "3800000",
+      "RECURRING_PROFIT": "5020000",
+      "NET_PROFIT": "3570000",
+      "PREV_SALES": "49000000",
+      "PREV_OPERATING_PROFIT": "3400000",
+      "PREV_RECURRING_PROFIT": "4180000",
+      "PREV_NET_PROFIT": "2930000",
+      "REV_SALES_ARROW": "2",
+      "REV_OPERATING_PROFIT_ARROW": "2",
+      "REV_RECURRING_PROFIT_ARROW": "2",
+      "REV_NET_PROFIT_ARROW": "2",
+      "REV_SALES": "2.0408163265306",
+      "REV_OPERATING_PROFIT": "11.764705882353",
+      "REV_RECURRING_PROFIT": "20.095693779904",
+      "REV_NET_PROFIT": "21.843003412969",
+      "EARLIER_SALES": "3.0927835051546",
+      "EARLIER_OPERATING_PROFIT": "0",
+      "EARLIER_RECURRING_PROFIT": "13.832199546485",
+      "EARLIER_NET_PROFIT": "15.161290322581"
+    }
+  ],
+  "graph": {
+    "sales": [
+      {
+        "name": "実績",
+        "type": "area",
+        "selected": true,
+        "visible": true,
+        "data": [
+          [
+            1589209200000,
+            27214594
+          ],
+          [
+            1620745200000,
+            27214594
+          ],
+          [
+            1652194800000,
+            31379507
+          ],
+          [
+            1683644400000,
+            37154298
+          ],
+          [
+            1715094000000,
+            45095325
+          ],
+          [
+            1746630000000,
+            48036704
+          ]
+        ]
+      },
+      {
+        "name": "202103予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1589209200000,
+            "y": 24000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1596639600000,
+            "y": 24000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1604588400000,
+            "y": 26000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1612882800000,
+            "y": 26500000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1620745200000,
+            "y": 26500000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202203予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1620745200000,
+            "y": 30000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1628002800000,
+            "y": 30000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1635951600000,
+            "y": 30000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1644332400000,
+            "y": 29500000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1652194800000,
+            "y": 29500000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202303予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1652194800000,
+            "y": 33000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1659538800000,
+            "y": 34500000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1667228400000,
+            "y": 36000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1675868400000,
+            "y": 36000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1683644400000,
+            "y": 36000000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202403予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1683644400000,
+            "y": 38000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1690815600000,
+            "y": 38000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1698764400000,
+            "y": 43000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1707145200000,
+            "y": 43500000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1715094000000,
+            "y": 43500000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202503予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1715094000000,
+            "y": 46000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1722438000000,
+            "y": 46000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1730818800000,
+            "y": 46000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1738681200000,
+            "y": 47000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1746630000000,
+            "y": 47000000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202603予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1746630000000,
+            "y": 48500000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1754492400000,
+            "y": 48500000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1762268400000,
+            "y": 49000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1770303600000,
+            "y": 50000000,
+            "marker": {
+              "enabled": true
+            }
+          }
+        ]
+      }
+    ],
+    "op": [
+      {
+        "name": "実績",
+        "type": "area",
+        "selected": true,
+        "visible": true,
+        "data": [
+          [
+            1589209200000,
+            2197748
+          ],
+          [
+            1620745200000,
+            2197748
+          ],
+          [
+            1652194800000,
+            2995697
+          ],
+          [
+            1683644400000,
+            2725025
+          ],
+          [
+            1715094000000,
+            5352934
+          ],
+          [
+            1746630000000,
+            4795586
+          ]
+        ]
+      },
+      {
+        "name": "202103予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1589209200000,
+            "y": 500000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1596639600000,
+            "y": 500000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1604588400000,
+            "y": 1300000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1612882800000,
+            "y": 2000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1620745200000,
+            "y": 2000000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202203予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1620745200000,
+            "y": 2500000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1628002800000,
+            "y": 2500000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1635951600000,
+            "y": 2800000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1644332400000,
+            "y": 2800000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1652194800000,
+            "y": 2800000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202303予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1652194800000,
+            "y": 2400000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1659538800000,
+            "y": 2400000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1667228400000,
+            "y": 2400000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1675868400000,
+            "y": 2400000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1683644400000,
+            "y": 2400000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202403予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1683644400000,
+            "y": 3000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1690815600000,
+            "y": 3000000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1698764400000,
+            "y": 4500000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1707145200000,
+            "y": 4900000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1715094000000,
+            "y": 4900000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202503予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1715094000000,
+            "y": 4300000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1722438000000,
+            "y": 4300000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1730818800000,
+            "y": 4300000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1738681200000,
+            "y": 4700000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1746630000000,
+            "y": 4700000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202603予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1746630000000,
+            "y": 3800000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1754492400000,
+            "y": 3200000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1762268400000,
+            "y": 3400000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1770303600000,
+            "y": 3800000,
+            "marker": {
+              "enabled": true
+            }
+          }
+        ]
+      }
+    ],
+    "rp": [
+      {
+        "name": "実績",
+        "type": "area",
+        "selected": true,
+        "visible": true,
+        "data": [
+          [
+            1589209200000,
+            2932354
+          ],
+          [
+            1620745200000,
+            2932354
+          ],
+          [
+            1652194800000,
+            3990532
+          ],
+          [
+            1683644400000,
+            3668733
+          ],
+          [
+            1715094000000,
+            6965085
+          ],
+          [
+            1746630000000,
+            6414590
+          ]
+        ]
+      },
+      {
+        "name": "202103予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1589209200000,
+            "y": null,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1596639600000,
+            "y": 890000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1604588400000,
+            "y": 1760000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1612882800000,
+            "y": 2550000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1620745200000,
+            "y": 2550000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202203予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1620745200000,
+            "y": 3110000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1628002800000,
+            "y": 3110000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1635951600000,
+            "y": 3440000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1644332400000,
+            "y": 3520000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1652194800000,
+            "y": 3520000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202303予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1652194800000,
+            "y": 3130000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1659538800000,
+            "y": 3270000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1667228400000,
+            "y": 3340000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1675868400000,
+            "y": 3340000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1683644400000,
+            "y": 3340000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202403予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1683644400000,
+            "y": 3690000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1690815600000,
+            "y": 3690000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1698764400000,
+            "y": 5550000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1707145200000,
+            "y": 6200000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1715094000000,
+            "y": 6200000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202503予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1715094000000,
+            "y": 5070000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1722438000000,
+            "y": 5070000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1730818800000,
+            "y": 4980000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1738681200000,
+            "y": 6180000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1746630000000,
+            "y": 6180000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202603予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1746630000000,
+            "y": 4410000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1754492400000,
+            "y": 3870000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1762268400000,
+            "y": 4180000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1770303600000,
+            "y": 5020000,
+            "marker": {
+              "enabled": true
+            }
+          }
+        ]
+      }
+    ],
+    "np": [
+      {
+        "name": "実績",
+        "type": "area",
+        "selected": true,
+        "visible": true,
+        "data": [
+          [
+            1589209200000,
+            2245261
+          ],
+          [
+            1620745200000,
+            2245261
+          ],
+          [
+            1652194800000,
+            2850110
+          ],
+          [
+            1683644400000,
+            2451318
+          ],
+          [
+            1715094000000,
+            4944933
+          ],
+          [
+            1746630000000,
+            4765086
+          ]
+        ]
+      },
+      {
+        "name": "202103予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1589209200000,
+            "y": null,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1596639600000,
+            "y": 730000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1604588400000,
+            "y": 1420000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1612882800000,
+            "y": 1900000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1620745200000,
+            "y": 1900000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202203予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1620745200000,
+            "y": 2300000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1628002800000,
+            "y": 2300000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1635951600000,
+            "y": 2490000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1644332400000,
+            "y": 2490000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1652194800000,
+            "y": 2490000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202303予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1652194800000,
+            "y": 2260000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1659538800000,
+            "y": 2360000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1667228400000,
+            "y": 2360000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1675868400000,
+            "y": 2360000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1683644400000,
+            "y": 2360000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202403予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1683644400000,
+            "y": 2580000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1690815600000,
+            "y": 2580000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1698764400000,
+            "y": 3950000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1707145200000,
+            "y": 4500000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1715094000000,
+            "y": 4500000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202503予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1715094000000,
+            "y": 3570000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1722438000000,
+            "y": 3570000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1730818800000,
+            "y": 3570000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1738681200000,
+            "y": 4520000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1746630000000,
+            "y": 4520000,
+            "marker": {
+              "enabled": false
+            }
+          }
+        ]
+      },
+      {
+        "name": "202603予",
+        "type": "line",
+        "selected": true,
+        "visible": true,
+        "data": [
+          {
+            "x": 1746630000000,
+            "y": 3100000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1754492400000,
+            "y": 2660000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1762268400000,
+            "y": 2930000,
+            "marker": {
+              "enabled": true
+            }
+          },
+          {
+            "x": 1770303600000,
+            "y": 3570000,
+            "marker": {
+              "enabled": true
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

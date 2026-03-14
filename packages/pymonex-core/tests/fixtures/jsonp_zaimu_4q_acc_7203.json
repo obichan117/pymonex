@@ -1,0 +1,2573 @@
+{
+  "table": [
+    {
+      "FISCAL_YEAR": 202103,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 20,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "FY",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2021-05-12 00:00:00",
+      "ACC_SA": 27214594,
+      "ACC_PL_COS": 22382220,
+      "ACC_PL_GPS": 4832374,
+      "ACC_PL_SGAE": 2634625,
+      "ACC_OP": 2197748,
+      "ACC_RP": 2932354,
+      "ACC_NP": 2245261,
+      "ACC_EPS": 172.27,
+      "EPSDil": null,
+      "ACC_SA_REV": -8.88,
+      "ACC_PL_COS_REV": null,
+      "ACC_PL_GPS_REV": null,
+      "ACC_PL_SGAE_REV": null,
+      "ACC_OP_REV": -8.4,
+      "ACC_RP_REV": 4.99,
+      "ACC_NP_REV": 10.27,
+      "ACC_PL_COS_RAT": 82.24,
+      "ACC_PL_GPS_RAT": 17.76,
+      "ACC_PL_SGAE_RAT": 9.68,
+      "ACC_OP_RAT": 8.08,
+      "ACC_RP_RAT": 10.77,
+      "ACC_NP_RAT": 8.25
+    },
+    {
+      "FISCAL_YEAR": 202106,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 19,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "Q1",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2021-08-04 00:00:00",
+      "ACC_SA": 7935558,
+      "ACC_PL_COS": 6285919,
+      "ACC_PL_GPS": 1649639,
+      "ACC_PL_SGAE": 652150,
+      "ACC_OP": 997489,
+      "ACC_RP": 1257220,
+      "ACC_NP": 897832,
+      "ACC_EPS": 68.89,
+      "EPSDil": null,
+      "ACC_SA_REV": 72.48,
+      "ACC_PL_COS_REV": 55.16,
+      "ACC_PL_GPS_REV": 200.25,
+      "ACC_PL_SGAE_REV": 21.78,
+      "ACC_OP_REV": 7065.87,
+      "ACC_RP_REV": 963.34,
+      "ACC_NP_REV": 465.23,
+      "ACC_PL_COS_RAT": 79.21,
+      "ACC_PL_GPS_RAT": 20.79,
+      "ACC_PL_SGAE_RAT": 8.22,
+      "ACC_OP_RAT": 12.57,
+      "ACC_RP_RAT": 15.84,
+      "ACC_NP_RAT": 11.31
+    },
+    {
+      "FISCAL_YEAR": 202109,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 18,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "H1",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2021-11-04 00:00:00",
+      "ACC_SA": 15481299,
+      "ACC_PL_COS": 12392707,
+      "ACC_PL_GPS": 3088592,
+      "ACC_PL_SGAE": 1341128,
+      "ACC_OP": 1747465,
+      "ACC_RP": 2144045,
+      "ACC_NP": 1524484,
+      "ACC_EPS": 116.97,
+      "EPSDil": null,
+      "ACC_SA_REV": 36.1,
+      "ACC_PL_COS_REV": 28.05,
+      "ACC_PL_GPS_REV": 81.94,
+      "ACC_PL_SGAE_REV": 13.89,
+      "ACC_OP_REV": 236.06,
+      "ACC_RP_REV": 194.18,
+      "ACC_NP_REV": 142.22,
+      "ACC_PL_COS_RAT": 80.05,
+      "ACC_PL_GPS_RAT": 19.95,
+      "ACC_PL_SGAE_RAT": 8.66,
+      "ACC_OP_RAT": 11.29,
+      "ACC_RP_RAT": 13.85,
+      "ACC_NP_RAT": 9.85
+    },
+    {
+      "FISCAL_YEAR": 202112,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 17,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "Q3",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2022-02-09 00:00:00",
+      "ACC_SA": 23267041,
+      "ACC_PL_COS": 18652449,
+      "ACC_PL_GPS": 4614592,
+      "ACC_PL_SGAE": 2082757,
+      "ACC_OP": 2531835,
+      "ACC_RP": 3237553,
+      "ACC_NP": 2316222,
+      "ACC_EPS": 177.72,
+      "EPSDil": null,
+      "ACC_SA_REV": 19.16,
+      "ACC_PL_COS_REV": 15.35,
+      "ACC_PL_GPS_REV": 37.57,
+      "ACC_PL_SGAE_REV": 12.8,
+      "ACC_OP_REV": 67.9,
+      "ACC_RP_REV": 73.13,
+      "ACC_NP_REV": 57.77,
+      "ACC_PL_COS_RAT": 80.17,
+      "ACC_PL_GPS_RAT": 19.83,
+      "ACC_PL_SGAE_RAT": 8.95,
+      "ACC_OP_RAT": 10.88,
+      "ACC_RP_RAT": 13.91,
+      "ACC_NP_RAT": 9.95
+    },
+    {
+      "FISCAL_YEAR": 202203,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 16,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "FY",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2022-05-11 00:00:00",
+      "ACC_SA": 31379507,
+      "ACC_PL_COS": 25407834,
+      "ACC_PL_GPS": 5971673,
+      "ACC_PL_SGAE": 2975977,
+      "ACC_OP": 2995697,
+      "ACC_RP": 3990532,
+      "ACC_NP": 2850110,
+      "ACC_EPS": 218.68,
+      "EPSDil": null,
+      "ACC_SA_REV": 15.3,
+      "ACC_PL_COS_REV": 13.52,
+      "ACC_PL_GPS_REV": 23.58,
+      "ACC_PL_SGAE_REV": 12.96,
+      "ACC_OP_REV": 36.31,
+      "ACC_RP_REV": 36.09,
+      "ACC_NP_REV": 26.94,
+      "ACC_PL_COS_RAT": 80.97,
+      "ACC_PL_GPS_RAT": 19.03,
+      "ACC_PL_SGAE_RAT": 9.48,
+      "ACC_OP_RAT": 9.55,
+      "ACC_RP_RAT": 12.72,
+      "ACC_NP_RAT": 9.08
+    },
+    {
+      "FISCAL_YEAR": 202206,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 15,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "Q1",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2022-08-04 00:00:00",
+      "ACC_SA": 8491116,
+      "ACC_PL_COS": 7099967,
+      "ACC_PL_GPS": 1391149,
+      "ACC_PL_SGAE": 812494,
+      "ACC_OP": 578655,
+      "ACC_RP": 1021748,
+      "ACC_NP": 736820,
+      "ACC_EPS": 56.53,
+      "EPSDil": null,
+      "ACC_SA_REV": 7,
+      "ACC_PL_COS_REV": 12.95,
+      "ACC_PL_GPS_REV": -15.67,
+      "ACC_PL_SGAE_REV": 24.59,
+      "ACC_OP_REV": -41.99,
+      "ACC_RP_REV": -18.73,
+      "ACC_NP_REV": -17.93,
+      "ACC_PL_COS_RAT": 83.62,
+      "ACC_PL_GPS_RAT": 16.38,
+      "ACC_PL_SGAE_RAT": 9.57,
+      "ACC_OP_RAT": 6.81,
+      "ACC_RP_RAT": 12.03,
+      "ACC_NP_RAT": 8.68
+    },
+    {
+      "FISCAL_YEAR": 202209,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 14,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "H1",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2022-11-01 00:00:00",
+      "ACC_SA": 17709348,
+      "ACC_PL_COS": 14894470,
+      "ACC_PL_GPS": 2814878,
+      "ACC_PL_SGAE": 1673434,
+      "ACC_OP": 1141444,
+      "ACC_RP": 1834276,
+      "ACC_NP": 1171084,
+      "ACC_EPS": 89.85,
+      "EPSDil": null,
+      "ACC_SA_REV": 14.39,
+      "ACC_PL_COS_REV": 20.19,
+      "ACC_PL_GPS_REV": -8.86,
+      "ACC_PL_SGAE_REV": 24.78,
+      "ACC_OP_REV": -34.68,
+      "ACC_RP_REV": -14.45,
+      "ACC_NP_REV": -23.18,
+      "ACC_PL_COS_RAT": 84.11,
+      "ACC_PL_GPS_RAT": 15.89,
+      "ACC_PL_SGAE_RAT": 9.45,
+      "ACC_OP_RAT": 6.45,
+      "ACC_RP_RAT": 10.36,
+      "ACC_NP_RAT": 6.61
+    },
+    {
+      "FISCAL_YEAR": 202212,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 13,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "Q3",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2023-02-09 00:00:00",
+      "ACC_SA": 27464033,
+      "ACC_PL_COS": 22715862,
+      "ACC_PL_GPS": 4748171,
+      "ACC_PL_SGAE": 2650076,
+      "ACC_OP": 2098095,
+      "ACC_RP": 2869274,
+      "ACC_NP": 1899026,
+      "ACC_EPS": 145.71,
+      "EPSDil": null,
+      "ACC_SA_REV": 18.04,
+      "ACC_PL_COS_REV": 21.78,
+      "ACC_PL_GPS_REV": 2.89,
+      "ACC_PL_SGAE_REV": 27.24,
+      "ACC_OP_REV": -17.13,
+      "ACC_RP_REV": -11.38,
+      "ACC_NP_REV": -18.01,
+      "ACC_PL_COS_RAT": 82.71,
+      "ACC_PL_GPS_RAT": 17.29,
+      "ACC_PL_SGAE_RAT": 9.65,
+      "ACC_OP_RAT": 7.64,
+      "ACC_RP_RAT": 10.45,
+      "ACC_NP_RAT": 6.91
+    },
+    {
+      "FISCAL_YEAR": 202303,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 12,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "FY",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2023-05-10 00:00:00",
+      "ACC_SA": 37154298,
+      "ACC_PL_COS": 30841282,
+      "ACC_PL_GPS": 6313016,
+      "ACC_PL_SGAE": 3587990,
+      "ACC_OP": 2725025,
+      "ACC_RP": 3668733,
+      "ACC_NP": 2451318,
+      "ACC_EPS": 188.08,
+      "EPSDil": null,
+      "ACC_SA_REV": 18.4,
+      "ACC_PL_COS_REV": 21.38,
+      "ACC_PL_GPS_REV": 5.72,
+      "ACC_PL_SGAE_REV": 20.57,
+      "ACC_OP_REV": -9.04,
+      "ACC_RP_REV": -8.06,
+      "ACC_NP_REV": -13.99,
+      "ACC_PL_COS_RAT": 83.01,
+      "ACC_PL_GPS_RAT": 16.99,
+      "ACC_PL_SGAE_RAT": 9.66,
+      "ACC_OP_RAT": 7.33,
+      "ACC_RP_RAT": 9.87,
+      "ACC_NP_RAT": 6.6
+    },
+    {
+      "FISCAL_YEAR": 202306,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 11,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "Q1",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2023-08-01 00:00:00",
+      "ACC_SA": 10546831,
+      "ACC_PL_COS": 8483927,
+      "ACC_PL_GPS": 2062904,
+      "ACC_PL_SGAE": 942003,
+      "ACC_OP": 1120900,
+      "ACC_RP": 1720553,
+      "ACC_NP": 1311372,
+      "ACC_EPS": 100.62,
+      "EPSDil": null,
+      "ACC_SA_REV": 24.21,
+      "ACC_PL_COS_REV": 19.49,
+      "ACC_PL_GPS_REV": 48.29,
+      "ACC_PL_SGAE_REV": 15.94,
+      "ACC_OP_REV": 93.71,
+      "ACC_RP_REV": 68.39,
+      "ACC_NP_REV": 77.98,
+      "ACC_PL_COS_RAT": 80.44,
+      "ACC_PL_GPS_RAT": 19.56,
+      "ACC_PL_SGAE_RAT": 8.93,
+      "ACC_OP_RAT": 10.63,
+      "ACC_RP_RAT": 16.31,
+      "ACC_NP_RAT": 12.43
+    },
+    {
+      "FISCAL_YEAR": 202309,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 10,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "H1",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2023-11-01 00:00:00",
+      "ACC_SA": 21981617,
+      "ACC_PL_COS": 17548777,
+      "ACC_PL_GPS": 4432840,
+      "ACC_PL_SGAE": 1873546,
+      "ACC_OP": 2559294,
+      "ACC_RP": 3521525,
+      "ACC_NP": 2589428,
+      "ACC_EPS": 198.68,
+      "EPSDil": null,
+      "ACC_SA_REV": 24.12,
+      "ACC_PL_COS_REV": 17.82,
+      "ACC_PL_GPS_REV": 57.48,
+      "ACC_PL_SGAE_REV": 11.96,
+      "ACC_OP_REV": 124.22,
+      "ACC_RP_REV": 91.98,
+      "ACC_NP_REV": 121.11,
+      "ACC_PL_COS_RAT": 79.83,
+      "ACC_PL_GPS_RAT": 20.17,
+      "ACC_PL_SGAE_RAT": 8.52,
+      "ACC_OP_RAT": 11.64,
+      "ACC_RP_RAT": 16.02,
+      "ACC_NP_RAT": 11.78
+    },
+    {
+      "FISCAL_YEAR": 202312,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 9,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "Q3",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2024-02-06 00:00:00",
+      "ACC_SA": 34022720,
+      "ACC_PL_COS": 26904590,
+      "ACC_PL_GPS": 7118130,
+      "ACC_PL_SGAE": 2877893,
+      "ACC_OP": 4240238,
+      "ACC_RP": 5357065,
+      "ACC_NP": 3947242,
+      "ACC_EPS": 302.86,
+      "EPSDil": null,
+      "ACC_SA_REV": 23.88,
+      "ACC_PL_COS_REV": 18.44,
+      "ACC_PL_GPS_REV": 49.91,
+      "ACC_PL_SGAE_REV": 8.6,
+      "ACC_OP_REV": 102.1,
+      "ACC_RP_REV": 86.7,
+      "ACC_NP_REV": 107.86,
+      "ACC_PL_COS_RAT": 79.08,
+      "ACC_PL_GPS_RAT": 20.92,
+      "ACC_PL_SGAE_RAT": 8.46,
+      "ACC_OP_RAT": 12.46,
+      "ACC_RP_RAT": 15.75,
+      "ACC_NP_RAT": 11.6
+    },
+    {
+      "FISCAL_YEAR": 202403,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 8,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "FY",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2024-05-08 00:00:00",
+      "ACC_SA": 45095325,
+      "ACC_PL_COS": 35727007,
+      "ACC_PL_GPS": 9368318,
+      "ACC_PL_SGAE": 4015383,
+      "ACC_OP": 5352934,
+      "ACC_RP": 6965085,
+      "ACC_NP": 4944933,
+      "ACC_EPS": 379.41,
+      "EPSDil": null,
+      "ACC_SA_REV": 21.37,
+      "ACC_PL_COS_REV": 15.84,
+      "ACC_PL_GPS_REV": 48.4,
+      "ACC_PL_SGAE_REV": 11.91,
+      "ACC_OP_REV": 96.44,
+      "ACC_RP_REV": 89.85,
+      "ACC_NP_REV": 101.73,
+      "ACC_PL_COS_RAT": 79.23,
+      "ACC_PL_GPS_RAT": 20.77,
+      "ACC_PL_SGAE_RAT": 8.9,
+      "ACC_OP_RAT": 11.87,
+      "ACC_RP_RAT": 15.45,
+      "ACC_NP_RAT": 10.97
+    },
+    {
+      "FISCAL_YEAR": 202406,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 7,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "Q1",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2024-08-01 00:00:00",
+      "ACC_SA": 11837879,
+      "ACC_PL_COS": 9409434,
+      "ACC_PL_GPS": 2428445,
+      "ACC_PL_SGAE": 1119984,
+      "ACC_OP": 1308462,
+      "ACC_RP": 1872258,
+      "ACC_NP": 1333347,
+      "ACC_EPS": 102.3,
+      "EPSDil": null,
+      "ACC_SA_REV": 12.24,
+      "ACC_PL_COS_REV": 10.91,
+      "ACC_PL_GPS_REV": 17.72,
+      "ACC_PL_SGAE_REV": 18.89,
+      "ACC_OP_REV": 16.73,
+      "ACC_RP_REV": 8.82,
+      "ACC_NP_REV": 1.68,
+      "ACC_PL_COS_RAT": 79.49,
+      "ACC_PL_GPS_RAT": 20.51,
+      "ACC_PL_SGAE_RAT": 9.46,
+      "ACC_OP_RAT": 11.05,
+      "ACC_RP_RAT": 15.82,
+      "ACC_NP_RAT": 11.26
+    },
+    {
+      "FISCAL_YEAR": 202409,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 6,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "H1",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2024-11-06 00:00:00",
+      "ACC_SA": 23282450,
+      "ACC_PL_COS": 18415514,
+      "ACC_PL_GPS": 4866936,
+      "ACC_PL_SGAE": 2402719,
+      "ACC_OP": 2464217,
+      "ACC_RP": 2732069,
+      "ACC_NP": 1907113,
+      "ACC_EPS": 146.33,
+      "EPSDil": null,
+      "ACC_SA_REV": 5.92,
+      "ACC_PL_COS_REV": 4.94,
+      "ACC_PL_GPS_REV": 9.79,
+      "ACC_PL_SGAE_REV": 28.24,
+      "ACC_OP_REV": -3.71,
+      "ACC_RP_REV": -22.42,
+      "ACC_NP_REV": -26.35,
+      "ACC_PL_COS_RAT": 79.1,
+      "ACC_PL_GPS_RAT": 20.9,
+      "ACC_PL_SGAE_RAT": 10.32,
+      "ACC_OP_RAT": 10.58,
+      "ACC_RP_RAT": 11.73,
+      "ACC_NP_RAT": 8.19
+    },
+    {
+      "FISCAL_YEAR": 202412,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 5,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "Q3",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2025-02-05 00:00:00",
+      "ACC_SA": 35673545,
+      "ACC_PL_COS": 28427700,
+      "ACC_PL_GPS": 7245845,
+      "ACC_PL_SGAE": 3566354,
+      "ACC_OP": 3679491,
+      "ACC_RP": 5430093,
+      "ACC_NP": 4100389,
+      "ACC_EPS": 314.61,
+      "EPSDil": null,
+      "ACC_SA_REV": 4.85,
+      "ACC_PL_COS_REV": 5.66,
+      "ACC_PL_GPS_REV": 1.79,
+      "ACC_PL_SGAE_REV": 23.92,
+      "ACC_OP_REV": -13.22,
+      "ACC_RP_REV": 1.36,
+      "ACC_NP_REV": 3.88,
+      "ACC_PL_COS_RAT": 79.69,
+      "ACC_PL_GPS_RAT": 20.31,
+      "ACC_PL_SGAE_RAT": 10,
+      "ACC_OP_RAT": 10.31,
+      "ACC_RP_RAT": 15.22,
+      "ACC_NP_RAT": 11.49
+    },
+    {
+      "FISCAL_YEAR": 202503,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 4,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "FY",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2025-05-08 00:00:00",
+      "ACC_SA": 48036704,
+      "ACC_PL_COS": 38458666,
+      "ACC_PL_GPS": 9578038,
+      "ACC_PL_SGAE": 4782452,
+      "ACC_OP": 4795586,
+      "ACC_RP": 6414590,
+      "ACC_NP": 4765086,
+      "ACC_EPS": 365.61,
+      "EPSDil": null,
+      "ACC_SA_REV": 6.52,
+      "ACC_PL_COS_REV": 7.65,
+      "ACC_PL_GPS_REV": 2.24,
+      "ACC_PL_SGAE_REV": 19.1,
+      "ACC_OP_REV": -10.41,
+      "ACC_RP_REV": -7.9,
+      "ACC_NP_REV": -3.64,
+      "ACC_PL_COS_RAT": 80.06,
+      "ACC_PL_GPS_RAT": 19.94,
+      "ACC_PL_SGAE_RAT": 9.96,
+      "ACC_OP_RAT": 9.98,
+      "ACC_RP_RAT": 13.35,
+      "ACC_NP_RAT": 9.92
+    },
+    {
+      "FISCAL_YEAR": 202506,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 3,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "Q1",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2025-08-07 00:00:00",
+      "ACC_SA": 12253326,
+      "ACC_PL_COS": 10057513,
+      "ACC_PL_GPS": 2195813,
+      "ACC_PL_SGAE": 1029672,
+      "ACC_OP": 1166141,
+      "ACC_RP": 1252152,
+      "ACC_NP": 841345,
+      "ACC_EPS": 64.55,
+      "EPSDil": null,
+      "ACC_SA_REV": 3.51,
+      "ACC_PL_COS_REV": 6.89,
+      "ACC_PL_GPS_REV": -9.58,
+      "ACC_PL_SGAE_REV": -8.06,
+      "ACC_OP_REV": -10.88,
+      "ACC_RP_REV": -33.12,
+      "ACC_NP_REV": -36.9,
+      "ACC_PL_COS_RAT": 82.08,
+      "ACC_PL_GPS_RAT": 17.92,
+      "ACC_PL_SGAE_RAT": 8.4,
+      "ACC_OP_RAT": 9.52,
+      "ACC_RP_RAT": 10.22,
+      "ACC_NP_RAT": 6.87
+    },
+    {
+      "FISCAL_YEAR": 202509,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 2,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "H1",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2025-11-05 00:00:00",
+      "ACC_SA": 24630753,
+      "ACC_PL_COS": 20466102,
+      "ACC_PL_GPS": 4164651,
+      "ACC_PL_SGAE": 2158959,
+      "ACC_OP": 2005692,
+      "ACC_RP": 2478127,
+      "ACC_NP": 1773426,
+      "ACC_EPS": 136.07,
+      "EPSDil": null,
+      "ACC_SA_REV": 5.79,
+      "ACC_PL_COS_REV": 11.14,
+      "ACC_PL_GPS_REV": -14.43,
+      "ACC_PL_SGAE_REV": -10.15,
+      "ACC_OP_REV": -18.61,
+      "ACC_RP_REV": -9.29,
+      "ACC_NP_REV": -7.01,
+      "ACC_PL_COS_RAT": 83.09,
+      "ACC_PL_GPS_RAT": 16.91,
+      "ACC_PL_SGAE_RAT": 8.77,
+      "ACC_OP_RAT": 8.14,
+      "ACC_RP_RAT": 10.06,
+      "ACC_NP_RAT": 7.2
+    },
+    {
+      "FISCAL_YEAR": 202512,
+      "ACT_EST_FLG": 1,
+      "KESSAN_NUM": 1,
+      "CONS_NONCONS_FLG": 1,
+      "ACCOUNTING_STANDARD_FLG": 3,
+      "FISCAL_TERM_TYPE": "Q3",
+      "NUMBER_MONTHS": 3,
+      "ANNOUNCE_DATE": "2026-02-06 00:00:00",
+      "ACC_SA": 38087604,
+      "ACC_PL_COS": 31531549,
+      "ACC_PL_GPS": 6556055,
+      "ACC_PL_SGAE": 3359334,
+      "ACC_OP": 3196722,
+      "ACC_RP": 4188484,
+      "ACC_NP": 3030891,
+      "ACC_EPS": 232.55,
+      "EPSDil": null,
+      "ACC_SA_REV": 6.77,
+      "ACC_PL_COS_REV": 10.92,
+      "ACC_PL_GPS_REV": -9.52,
+      "ACC_PL_SGAE_REV": -5.8,
+      "ACC_OP_REV": -13.12,
+      "ACC_RP_REV": -22.87,
+      "ACC_NP_REV": -26.08,
+      "ACC_PL_COS_RAT": 82.79,
+      "ACC_PL_GPS_RAT": 17.21,
+      "ACC_PL_SGAE_RAT": 8.82,
+      "ACC_OP_RAT": 8.39,
+      "ACC_RP_RAT": 11,
+      "ACC_NP_RAT": 7.96
+    }
+  ],
+  "graph": {
+    "performance": [
+      {
+        "name": "売上高(右軸)",
+        "data": [
+          [
+            "2021/03本",
+            27214594
+          ],
+          [
+            "1Q",
+            7935558
+          ],
+          [
+            "2Q",
+            15481299
+          ],
+          [
+            "3Q",
+            23267041
+          ],
+          [
+            "2022/03本",
+            31379507
+          ],
+          [
+            "1Q",
+            8491116
+          ],
+          [
+            "2Q",
+            17709348
+          ],
+          [
+            "3Q",
+            27464033
+          ],
+          [
+            "2023/03本",
+            37154298
+          ],
+          [
+            "1Q",
+            10546831
+          ],
+          [
+            "2Q",
+            21981617
+          ],
+          [
+            "3Q",
+            34022720
+          ],
+          [
+            "2024/03本",
+            45095325
+          ],
+          [
+            "1Q",
+            11837879
+          ],
+          [
+            "2Q",
+            23282450
+          ],
+          [
+            "3Q",
+            35673545
+          ],
+          [
+            "2025/03本",
+            48036704
+          ],
+          [
+            "1Q",
+            12253326
+          ],
+          [
+            "2Q",
+            24630753
+          ],
+          [
+            "3Q",
+            38087604
+          ]
+        ],
+        "type": "column",
+        "yAxis": 1,
+        "legendIndex": 1,
+        "color": "#4f81bd",
+        "selected": true,
+        "visible": true
+      },
+      {
+        "name": "営業利益",
+        "data": [
+          [
+            "2021/03本",
+            2197748
+          ],
+          [
+            "1Q",
+            997489
+          ],
+          [
+            "2Q",
+            1747465
+          ],
+          [
+            "3Q",
+            2531835
+          ],
+          [
+            "2022/03本",
+            2995697
+          ],
+          [
+            "1Q",
+            578655
+          ],
+          [
+            "2Q",
+            1141444
+          ],
+          [
+            "3Q",
+            2098095
+          ],
+          [
+            "2023/03本",
+            2725025
+          ],
+          [
+            "1Q",
+            1120900
+          ],
+          [
+            "2Q",
+            2559294
+          ],
+          [
+            "3Q",
+            4240238
+          ],
+          [
+            "2024/03本",
+            5352934
+          ],
+          [
+            "1Q",
+            1308462
+          ],
+          [
+            "2Q",
+            2464217
+          ],
+          [
+            "3Q",
+            3679491
+          ],
+          [
+            "2025/03本",
+            4795586
+          ],
+          [
+            "1Q",
+            1166141
+          ],
+          [
+            "2Q",
+            2005692
+          ],
+          [
+            "3Q",
+            3196722
+          ]
+        ],
+        "type": "line",
+        "yAxis": 0,
+        "legendIndex": 2,
+        "color": "#c0504d",
+        "marker": {
+          "symbol": "square",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": true,
+        "visible": true
+      },
+      {
+        "name": "経常利益",
+        "data": [
+          [
+            "2021/03本",
+            2932354
+          ],
+          [
+            "1Q",
+            1257220
+          ],
+          [
+            "2Q",
+            2144045
+          ],
+          [
+            "3Q",
+            3237553
+          ],
+          [
+            "2022/03本",
+            3990532
+          ],
+          [
+            "1Q",
+            1021748
+          ],
+          [
+            "2Q",
+            1834276
+          ],
+          [
+            "3Q",
+            2869274
+          ],
+          [
+            "2023/03本",
+            3668733
+          ],
+          [
+            "1Q",
+            1720553
+          ],
+          [
+            "2Q",
+            3521525
+          ],
+          [
+            "3Q",
+            5357065
+          ],
+          [
+            "2024/03本",
+            6965085
+          ],
+          [
+            "1Q",
+            1872258
+          ],
+          [
+            "2Q",
+            2732069
+          ],
+          [
+            "3Q",
+            5430093
+          ],
+          [
+            "2025/03本",
+            6414590
+          ],
+          [
+            "1Q",
+            1252152
+          ],
+          [
+            "2Q",
+            2478127
+          ],
+          [
+            "3Q",
+            4188484
+          ]
+        ],
+        "type": "line",
+        "yAxis": 0,
+        "legendIndex": 3,
+        "color": "#9abc59",
+        "marker": {
+          "symbol": "triangle",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": false,
+        "visible": false
+      },
+      {
+        "name": "当期利益",
+        "data": [
+          [
+            "2021/03本",
+            2245261
+          ],
+          [
+            "1Q",
+            897832
+          ],
+          [
+            "2Q",
+            1524484
+          ],
+          [
+            "3Q",
+            2316222
+          ],
+          [
+            "2022/03本",
+            2850110
+          ],
+          [
+            "1Q",
+            736820
+          ],
+          [
+            "2Q",
+            1171084
+          ],
+          [
+            "3Q",
+            1899026
+          ],
+          [
+            "2023/03本",
+            2451318
+          ],
+          [
+            "1Q",
+            1311372
+          ],
+          [
+            "2Q",
+            2589428
+          ],
+          [
+            "3Q",
+            3947242
+          ],
+          [
+            "2024/03本",
+            4944933
+          ],
+          [
+            "1Q",
+            1333347
+          ],
+          [
+            "2Q",
+            1907113
+          ],
+          [
+            "3Q",
+            4100389
+          ],
+          [
+            "2025/03本",
+            4765086
+          ],
+          [
+            "1Q",
+            841345
+          ],
+          [
+            "2Q",
+            1773426
+          ],
+          [
+            "3Q",
+            3030891
+          ]
+        ],
+        "type": "line",
+        "yAxis": 0,
+        "legendIndex": 4,
+        "color": "#6e57a1",
+        "marker": {
+          "symbol": "cross",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": false,
+        "visible": false
+      },
+      {
+        "name": "売上原価",
+        "data": [
+          [
+            "2021/03本",
+            22382220
+          ],
+          [
+            "1Q",
+            6285919
+          ],
+          [
+            "2Q",
+            12392707
+          ],
+          [
+            "3Q",
+            18652449
+          ],
+          [
+            "2022/03本",
+            25407834
+          ],
+          [
+            "1Q",
+            7099967
+          ],
+          [
+            "2Q",
+            14894470
+          ],
+          [
+            "3Q",
+            22715862
+          ],
+          [
+            "2023/03本",
+            30841282
+          ],
+          [
+            "1Q",
+            8483927
+          ],
+          [
+            "2Q",
+            17548777
+          ],
+          [
+            "3Q",
+            26904590
+          ],
+          [
+            "2024/03本",
+            35727007
+          ],
+          [
+            "1Q",
+            9409434
+          ],
+          [
+            "2Q",
+            18415514
+          ],
+          [
+            "3Q",
+            28427700
+          ],
+          [
+            "2025/03本",
+            38458666
+          ],
+          [
+            "1Q",
+            10057513
+          ],
+          [
+            "2Q",
+            20466102
+          ],
+          [
+            "3Q",
+            31531549
+          ]
+        ],
+        "type": "line",
+        "dashStyle": "dash",
+        "yAxis": 0,
+        "legendIndex": 5,
+        "color": "#00b0f0",
+        "marker": {
+          "symbol": "circle",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": false,
+        "visible": false
+      },
+      {
+        "name": "売上総利益",
+        "data": [
+          [
+            "2021/03本",
+            4832374
+          ],
+          [
+            "1Q",
+            1649639
+          ],
+          [
+            "2Q",
+            3088592
+          ],
+          [
+            "3Q",
+            4614592
+          ],
+          [
+            "2022/03本",
+            5971673
+          ],
+          [
+            "1Q",
+            1391149
+          ],
+          [
+            "2Q",
+            2814878
+          ],
+          [
+            "3Q",
+            4748171
+          ],
+          [
+            "2023/03本",
+            6313016
+          ],
+          [
+            "1Q",
+            2062904
+          ],
+          [
+            "2Q",
+            4432840
+          ],
+          [
+            "3Q",
+            7118130
+          ],
+          [
+            "2024/03本",
+            9368318
+          ],
+          [
+            "1Q",
+            2428445
+          ],
+          [
+            "2Q",
+            4866936
+          ],
+          [
+            "3Q",
+            7245845
+          ],
+          [
+            "2025/03本",
+            9578038
+          ],
+          [
+            "1Q",
+            2195813
+          ],
+          [
+            "2Q",
+            4164651
+          ],
+          [
+            "3Q",
+            6556055
+          ]
+        ],
+        "type": "line",
+        "yAxis": 0,
+        "legendIndex": 6,
+        "color": "#ea9595",
+        "marker": {
+          "symbol": "diamond",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": false,
+        "visible": false
+      },
+      {
+        "name": "販売管理費",
+        "data": [
+          [
+            "2021/03本",
+            2634625
+          ],
+          [
+            "1Q",
+            652150
+          ],
+          [
+            "2Q",
+            1341128
+          ],
+          [
+            "3Q",
+            2082757
+          ],
+          [
+            "2022/03本",
+            2975977
+          ],
+          [
+            "1Q",
+            812494
+          ],
+          [
+            "2Q",
+            1673434
+          ],
+          [
+            "3Q",
+            2650076
+          ],
+          [
+            "2023/03本",
+            3587990
+          ],
+          [
+            "1Q",
+            942003
+          ],
+          [
+            "2Q",
+            1873546
+          ],
+          [
+            "3Q",
+            2877893
+          ],
+          [
+            "2024/03本",
+            4015383
+          ],
+          [
+            "1Q",
+            1119984
+          ],
+          [
+            "2Q",
+            2402719
+          ],
+          [
+            "3Q",
+            3566354
+          ],
+          [
+            "2025/03本",
+            4782452
+          ],
+          [
+            "1Q",
+            1029672
+          ],
+          [
+            "2Q",
+            2158959
+          ],
+          [
+            "3Q",
+            3359334
+          ]
+        ],
+        "type": "line",
+        "dashStyle": "dash",
+        "yAxis": 0,
+        "legendIndex": 7,
+        "color": "#ffc561",
+        "marker": {
+          "symbol": "triangle-down",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": false,
+        "visible": false
+      }
+    ],
+    "prev": [
+      {
+        "name": "売上高",
+        "data": [
+          [
+            "2021/03本",
+            -8.9
+          ],
+          [
+            "1Q",
+            72.5
+          ],
+          [
+            "2Q",
+            36.1
+          ],
+          [
+            "3Q",
+            19.2
+          ],
+          [
+            "2022/03本",
+            15.3
+          ],
+          [
+            "1Q",
+            7
+          ],
+          [
+            "2Q",
+            14.4
+          ],
+          [
+            "3Q",
+            18
+          ],
+          [
+            "2023/03本",
+            18.4
+          ],
+          [
+            "1Q",
+            24.2
+          ],
+          [
+            "2Q",
+            24.1
+          ],
+          [
+            "3Q",
+            23.9
+          ],
+          [
+            "2024/03本",
+            21.4
+          ],
+          [
+            "1Q",
+            12.2
+          ],
+          [
+            "2Q",
+            5.9
+          ],
+          [
+            "3Q",
+            4.9
+          ],
+          [
+            "2025/03本",
+            6.5
+          ],
+          [
+            "1Q",
+            3.5
+          ],
+          [
+            "2Q",
+            5.8
+          ],
+          [
+            "3Q",
+            6.8
+          ]
+        ],
+        "type": "line",
+        "yAxis": 0,
+        "legendIndex": 1,
+        "color": "#4f81bd",
+        "marker": {
+          "symbol": "diamond",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": true,
+        "visible": true
+      },
+      {
+        "name": "営業利益",
+        "data": [
+          [
+            "2021/03本",
+            -8.4
+          ],
+          [
+            "1Q",
+            7065.9
+          ],
+          [
+            "2Q",
+            236.1
+          ],
+          [
+            "3Q",
+            67.9
+          ],
+          [
+            "2022/03本",
+            36.3
+          ],
+          [
+            "1Q",
+            -42
+          ],
+          [
+            "2Q",
+            -34.7
+          ],
+          [
+            "3Q",
+            -17.1
+          ],
+          [
+            "2023/03本",
+            -9
+          ],
+          [
+            "1Q",
+            93.7
+          ],
+          [
+            "2Q",
+            124.2
+          ],
+          [
+            "3Q",
+            102.1
+          ],
+          [
+            "2024/03本",
+            96.4
+          ],
+          [
+            "1Q",
+            16.7
+          ],
+          [
+            "2Q",
+            -3.7
+          ],
+          [
+            "3Q",
+            -13.2
+          ],
+          [
+            "2025/03本",
+            -10.4
+          ],
+          [
+            "1Q",
+            -10.9
+          ],
+          [
+            "2Q",
+            -18.6
+          ],
+          [
+            "3Q",
+            -13.1
+          ]
+        ],
+        "type": "line",
+        "yAxis": 0,
+        "legendIndex": 2,
+        "color": "#c0504d",
+        "marker": {
+          "symbol": "square",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": true,
+        "visible": true
+      },
+      {
+        "name": "経常利益",
+        "data": [
+          [
+            "2021/03本",
+            5
+          ],
+          [
+            "1Q",
+            963.3
+          ],
+          [
+            "2Q",
+            194.2
+          ],
+          [
+            "3Q",
+            73.1
+          ],
+          [
+            "2022/03本",
+            36.1
+          ],
+          [
+            "1Q",
+            -18.7
+          ],
+          [
+            "2Q",
+            -14.5
+          ],
+          [
+            "3Q",
+            -11.4
+          ],
+          [
+            "2023/03本",
+            -8.1
+          ],
+          [
+            "1Q",
+            68.4
+          ],
+          [
+            "2Q",
+            92
+          ],
+          [
+            "3Q",
+            86.7
+          ],
+          [
+            "2024/03本",
+            89.9
+          ],
+          [
+            "1Q",
+            8.8
+          ],
+          [
+            "2Q",
+            -22.4
+          ],
+          [
+            "3Q",
+            1.4
+          ],
+          [
+            "2025/03本",
+            -7.9
+          ],
+          [
+            "1Q",
+            -33.1
+          ],
+          [
+            "2Q",
+            -9.3
+          ],
+          [
+            "3Q",
+            -22.9
+          ]
+        ],
+        "type": "line",
+        "yAxis": 0,
+        "legendIndex": 3,
+        "color": "#9abc59",
+        "marker": {
+          "symbol": "triangle",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": false,
+        "visible": false
+      },
+      {
+        "name": "当期利益",
+        "data": [
+          [
+            "2021/03本",
+            10.3
+          ],
+          [
+            "1Q",
+            465.2
+          ],
+          [
+            "2Q",
+            142.2
+          ],
+          [
+            "3Q",
+            57.8
+          ],
+          [
+            "2022/03本",
+            26.9
+          ],
+          [
+            "1Q",
+            -17.9
+          ],
+          [
+            "2Q",
+            -23.2
+          ],
+          [
+            "3Q",
+            -18
+          ],
+          [
+            "2023/03本",
+            -14
+          ],
+          [
+            "1Q",
+            78
+          ],
+          [
+            "2Q",
+            121.1
+          ],
+          [
+            "3Q",
+            107.9
+          ],
+          [
+            "2024/03本",
+            101.7
+          ],
+          [
+            "1Q",
+            1.7
+          ],
+          [
+            "2Q",
+            -26.4
+          ],
+          [
+            "3Q",
+            3.9
+          ],
+          [
+            "2025/03本",
+            -3.6
+          ],
+          [
+            "1Q",
+            -36.9
+          ],
+          [
+            "2Q",
+            -7
+          ],
+          [
+            "3Q",
+            -26.1
+          ]
+        ],
+        "type": "line",
+        "yAxis": 0,
+        "legendIndex": 4,
+        "color": "#6e57a1",
+        "marker": {
+          "symbol": "cross",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": false,
+        "visible": false
+      },
+      {
+        "name": "売上原価",
+        "data": [
+          [
+            "2021/03本",
+            null
+          ],
+          [
+            "1Q",
+            55.2
+          ],
+          [
+            "2Q",
+            28.1
+          ],
+          [
+            "3Q",
+            15.4
+          ],
+          [
+            "2022/03本",
+            13.5
+          ],
+          [
+            "1Q",
+            13
+          ],
+          [
+            "2Q",
+            20.2
+          ],
+          [
+            "3Q",
+            21.8
+          ],
+          [
+            "2023/03本",
+            21.4
+          ],
+          [
+            "1Q",
+            19.5
+          ],
+          [
+            "2Q",
+            17.8
+          ],
+          [
+            "3Q",
+            18.4
+          ],
+          [
+            "2024/03本",
+            15.8
+          ],
+          [
+            "1Q",
+            10.9
+          ],
+          [
+            "2Q",
+            4.9
+          ],
+          [
+            "3Q",
+            5.7
+          ],
+          [
+            "2025/03本",
+            7.7
+          ],
+          [
+            "1Q",
+            6.9
+          ],
+          [
+            "2Q",
+            11.1
+          ],
+          [
+            "3Q",
+            10.9
+          ]
+        ],
+        "type": "line",
+        "dashStyle": "dash",
+        "yAxis": 0,
+        "legendIndex": 5,
+        "color": "#00b0f0",
+        "marker": {
+          "symbol": "circle",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": false,
+        "visible": false
+      },
+      {
+        "name": "売上総利益",
+        "data": [
+          [
+            "2021/03本",
+            null
+          ],
+          [
+            "1Q",
+            200.3
+          ],
+          [
+            "2Q",
+            81.9
+          ],
+          [
+            "3Q",
+            37.6
+          ],
+          [
+            "2022/03本",
+            23.6
+          ],
+          [
+            "1Q",
+            -15.7
+          ],
+          [
+            "2Q",
+            -8.9
+          ],
+          [
+            "3Q",
+            2.9
+          ],
+          [
+            "2023/03本",
+            5.7
+          ],
+          [
+            "1Q",
+            48.3
+          ],
+          [
+            "2Q",
+            57.5
+          ],
+          [
+            "3Q",
+            49.9
+          ],
+          [
+            "2024/03本",
+            48.4
+          ],
+          [
+            "1Q",
+            17.7
+          ],
+          [
+            "2Q",
+            9.8
+          ],
+          [
+            "3Q",
+            1.8
+          ],
+          [
+            "2025/03本",
+            2.2
+          ],
+          [
+            "1Q",
+            -9.6
+          ],
+          [
+            "2Q",
+            -14.4
+          ],
+          [
+            "3Q",
+            -9.5
+          ]
+        ],
+        "type": "line",
+        "yAxis": 0,
+        "legendIndex": 6,
+        "color": "#ea9595",
+        "marker": {
+          "symbol": "diamond",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": false,
+        "visible": false
+      },
+      {
+        "name": "販売管理費",
+        "data": [
+          [
+            "2021/03本",
+            null
+          ],
+          [
+            "1Q",
+            21.8
+          ],
+          [
+            "2Q",
+            13.9
+          ],
+          [
+            "3Q",
+            12.8
+          ],
+          [
+            "2022/03本",
+            13
+          ],
+          [
+            "1Q",
+            24.6
+          ],
+          [
+            "2Q",
+            24.8
+          ],
+          [
+            "3Q",
+            27.2
+          ],
+          [
+            "2023/03本",
+            20.6
+          ],
+          [
+            "1Q",
+            15.9
+          ],
+          [
+            "2Q",
+            12
+          ],
+          [
+            "3Q",
+            8.6
+          ],
+          [
+            "2024/03本",
+            11.9
+          ],
+          [
+            "1Q",
+            18.9
+          ],
+          [
+            "2Q",
+            28.2
+          ],
+          [
+            "3Q",
+            23.9
+          ],
+          [
+            "2025/03本",
+            19.1
+          ],
+          [
+            "1Q",
+            -8.1
+          ],
+          [
+            "2Q",
+            -10.2
+          ],
+          [
+            "3Q",
+            -5.8
+          ]
+        ],
+        "type": "line",
+        "dashStyle": "dash",
+        "yAxis": 0,
+        "legendIndex": 7,
+        "color": "#ffc561",
+        "marker": {
+          "symbol": "triangle-down",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": false,
+        "visible": false
+      }
+    ],
+    "profit": [
+      {
+        "name": "売上高営業利益率",
+        "data": [
+          [
+            "2021/03本",
+            8.08
+          ],
+          [
+            "1Q",
+            12.57
+          ],
+          [
+            "2Q",
+            11.29
+          ],
+          [
+            "3Q",
+            10.88
+          ],
+          [
+            "2022/03本",
+            9.55
+          ],
+          [
+            "1Q",
+            6.81
+          ],
+          [
+            "2Q",
+            6.45
+          ],
+          [
+            "3Q",
+            7.64
+          ],
+          [
+            "2023/03本",
+            7.33
+          ],
+          [
+            "1Q",
+            10.63
+          ],
+          [
+            "2Q",
+            11.64
+          ],
+          [
+            "3Q",
+            12.46
+          ],
+          [
+            "2024/03本",
+            11.87
+          ],
+          [
+            "1Q",
+            11.05
+          ],
+          [
+            "2Q",
+            10.58
+          ],
+          [
+            "3Q",
+            10.31
+          ],
+          [
+            "2025/03本",
+            9.98
+          ],
+          [
+            "1Q",
+            9.52
+          ],
+          [
+            "2Q",
+            8.14
+          ],
+          [
+            "3Q",
+            8.39
+          ]
+        ],
+        "type": "line",
+        "yAxis": 0,
+        "legendIndex": 1,
+        "color": "#c0504d",
+        "marker": {
+          "symbol": "square",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": true,
+        "visible": true
+      },
+      {
+        "name": "売上高経常利益率",
+        "data": [
+          [
+            "2021/03本",
+            10.77
+          ],
+          [
+            "1Q",
+            15.84
+          ],
+          [
+            "2Q",
+            13.85
+          ],
+          [
+            "3Q",
+            13.91
+          ],
+          [
+            "2022/03本",
+            12.72
+          ],
+          [
+            "1Q",
+            12.03
+          ],
+          [
+            "2Q",
+            10.36
+          ],
+          [
+            "3Q",
+            10.45
+          ],
+          [
+            "2023/03本",
+            9.87
+          ],
+          [
+            "1Q",
+            16.31
+          ],
+          [
+            "2Q",
+            16.02
+          ],
+          [
+            "3Q",
+            15.75
+          ],
+          [
+            "2024/03本",
+            15.45
+          ],
+          [
+            "1Q",
+            15.82
+          ],
+          [
+            "2Q",
+            11.73
+          ],
+          [
+            "3Q",
+            15.22
+          ],
+          [
+            "2025/03本",
+            13.35
+          ],
+          [
+            "1Q",
+            10.22
+          ],
+          [
+            "2Q",
+            10.06
+          ],
+          [
+            "3Q",
+            11
+          ]
+        ],
+        "type": "line",
+        "yAxis": 0,
+        "legendIndex": 2,
+        "color": "#9abc59",
+        "marker": {
+          "symbol": "triangle",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": false,
+        "visible": false
+      },
+      {
+        "name": "売上高当期利益率",
+        "data": [
+          [
+            "2021/03本",
+            8.25
+          ],
+          [
+            "1Q",
+            11.31
+          ],
+          [
+            "2Q",
+            9.85
+          ],
+          [
+            "3Q",
+            9.95
+          ],
+          [
+            "2022/03本",
+            9.08
+          ],
+          [
+            "1Q",
+            8.68
+          ],
+          [
+            "2Q",
+            6.61
+          ],
+          [
+            "3Q",
+            6.91
+          ],
+          [
+            "2023/03本",
+            6.6
+          ],
+          [
+            "1Q",
+            12.43
+          ],
+          [
+            "2Q",
+            11.78
+          ],
+          [
+            "3Q",
+            11.6
+          ],
+          [
+            "2024/03本",
+            10.97
+          ],
+          [
+            "1Q",
+            11.26
+          ],
+          [
+            "2Q",
+            8.19
+          ],
+          [
+            "3Q",
+            11.49
+          ],
+          [
+            "2025/03本",
+            9.92
+          ],
+          [
+            "1Q",
+            6.87
+          ],
+          [
+            "2Q",
+            7.2
+          ],
+          [
+            "3Q",
+            7.96
+          ]
+        ],
+        "type": "line",
+        "yAxis": 0,
+        "legendIndex": 3,
+        "color": "#6e57a1",
+        "marker": {
+          "symbol": "cross",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": false,
+        "visible": false
+      },
+      {
+        "name": "原価率",
+        "data": [
+          [
+            "2021/03本",
+            82.24
+          ],
+          [
+            "1Q",
+            79.21
+          ],
+          [
+            "2Q",
+            80.05
+          ],
+          [
+            "3Q",
+            80.17
+          ],
+          [
+            "2022/03本",
+            80.97
+          ],
+          [
+            "1Q",
+            83.62
+          ],
+          [
+            "2Q",
+            84.11
+          ],
+          [
+            "3Q",
+            82.71
+          ],
+          [
+            "2023/03本",
+            83.01
+          ],
+          [
+            "1Q",
+            80.44
+          ],
+          [
+            "2Q",
+            79.83
+          ],
+          [
+            "3Q",
+            79.08
+          ],
+          [
+            "2024/03本",
+            79.23
+          ],
+          [
+            "1Q",
+            79.49
+          ],
+          [
+            "2Q",
+            79.1
+          ],
+          [
+            "3Q",
+            79.69
+          ],
+          [
+            "2025/03本",
+            80.06
+          ],
+          [
+            "1Q",
+            82.08
+          ],
+          [
+            "2Q",
+            83.09
+          ],
+          [
+            "3Q",
+            82.79
+          ]
+        ],
+        "type": "line",
+        "yAxis": 0,
+        "dashStyle": "dash",
+        "legendIndex": 6,
+        "color": "#00b0f0",
+        "marker": {
+          "symbol": "circle",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": false,
+        "visible": false
+      },
+      {
+        "name": "売上総利益率",
+        "data": [
+          [
+            "2021/03本",
+            17.76
+          ],
+          [
+            "1Q",
+            20.79
+          ],
+          [
+            "2Q",
+            19.95
+          ],
+          [
+            "3Q",
+            19.83
+          ],
+          [
+            "2022/03本",
+            19.03
+          ],
+          [
+            "1Q",
+            16.38
+          ],
+          [
+            "2Q",
+            15.89
+          ],
+          [
+            "3Q",
+            17.29
+          ],
+          [
+            "2023/03本",
+            16.99
+          ],
+          [
+            "1Q",
+            19.56
+          ],
+          [
+            "2Q",
+            20.17
+          ],
+          [
+            "3Q",
+            20.92
+          ],
+          [
+            "2024/03本",
+            20.77
+          ],
+          [
+            "1Q",
+            20.51
+          ],
+          [
+            "2Q",
+            20.9
+          ],
+          [
+            "3Q",
+            20.31
+          ],
+          [
+            "2025/03本",
+            19.94
+          ],
+          [
+            "1Q",
+            17.92
+          ],
+          [
+            "2Q",
+            16.91
+          ],
+          [
+            "3Q",
+            17.21
+          ]
+        ],
+        "type": "line",
+        "yAxis": 0,
+        "legendIndex": 7,
+        "color": "#ea9595",
+        "marker": {
+          "symbol": "diamond",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": false,
+        "visible": false
+      },
+      {
+        "name": "販管費率",
+        "data": [
+          [
+            "2021/03本",
+            9.68
+          ],
+          [
+            "1Q",
+            8.22
+          ],
+          [
+            "2Q",
+            8.66
+          ],
+          [
+            "3Q",
+            8.95
+          ],
+          [
+            "2022/03本",
+            9.48
+          ],
+          [
+            "1Q",
+            9.57
+          ],
+          [
+            "2Q",
+            9.45
+          ],
+          [
+            "3Q",
+            9.65
+          ],
+          [
+            "2023/03本",
+            9.66
+          ],
+          [
+            "1Q",
+            8.93
+          ],
+          [
+            "2Q",
+            8.52
+          ],
+          [
+            "3Q",
+            8.46
+          ],
+          [
+            "2024/03本",
+            8.9
+          ],
+          [
+            "1Q",
+            9.46
+          ],
+          [
+            "2Q",
+            10.32
+          ],
+          [
+            "3Q",
+            10
+          ],
+          [
+            "2025/03本",
+            9.96
+          ],
+          [
+            "1Q",
+            8.4
+          ],
+          [
+            "2Q",
+            8.77
+          ],
+          [
+            "3Q",
+            8.82
+          ]
+        ],
+        "type": "line",
+        "dashStyle": "dash",
+        "yAxis": 0,
+        "legendIndex": 8,
+        "color": "#ffc561",
+        "marker": {
+          "symbol": "triangle-down",
+          "lineColor": null,
+          "lineWidth": 2
+        },
+        "selected": false,
+        "visible": false
+      }
+    ]
+  }
+}
