@@ -1,0 +1,1309 @@
+
+<!doctype html>
+<html lang="ja" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Python library & CLI for Monex 銘柄スカウター">
+      
+      
+        <meta name="author" content="obichan117">
+      
+      
+      
+        <link rel="prev" href="../getting-started/">
+      
+      
+        <link rel="next" href="../cli/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.5">
+    
+    
+      
+        <title>API Reference - pymonex</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#api-reference" class="md-skip">
+          コンテンツにスキップ
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="ヘッダー">
+    <a href=".." title="pymonex" class="md-header__button md-logo" aria-label="pymonex" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            pymonex
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              API Reference
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="検索" placeholder="検索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="検索">
+        
+        <button type="reset" class="md-search__icon md-icon" title="クリア" aria-label="クリア" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            検索を初期化
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/obichan117/pymonex" title="リポジトリへ" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    obichan117/pymonex
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="ナビゲーション" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="pymonex" class="md-nav__button md-logo" aria-label="pymonex" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    pymonex
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/obichan117/pymonex" title="リポジトリへ" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    obichan117/pymonex
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting-started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API Reference
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目次">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目次
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#scouter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scouter
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Scouter">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#constructor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Constructor
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#authentication-methods" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Authentication Methods
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Authentication Methods">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#login-headless-bool-false-none" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        login(*, headless: bool = False) -&gt; None
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#restore_session-bool" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        restore_session() -&gt; bool
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#close-none" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        close() -&gt; None
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#jsonp-backed-methods" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        JSONP-Backed Methods
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="JSONP-Backed Methods">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#financialscode-livefalse-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        financials(code, *, live=False) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quarterlycode-cumulativefalse-livefalse-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        quarterly(code, *, cumulative=False, live=False) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cash_flowcode-livefalse-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        cash_flow(code, *, live=False) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#balance_sheetcode-livefalse-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        balance_sheet(code, *, live=False) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#employeescode-livefalse-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        employees(code, *, live=False) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#segmentscode-livefalse-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        segments(code, *, live=False) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dividendscode-livefalse-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        dividends(code, *, live=False) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#html-backed-methods" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HTML-Backed Methods
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="HTML-Backed Methods">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#summarycode-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        summary(code) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#company_infocode-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        company_info(code) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kartecode-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        karte(code) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#analystcode-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        analyst(code) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#valuationcode-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        valuation(code) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cache-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cache Management
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cache Management">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#clear_cachecode-str-none-none-none" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        clear_cache(code: str | None = None) -&gt; None
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#list_stocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        list_stocks
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CLI Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目次">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目次
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#scouter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scouter
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Scouter">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#constructor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Constructor
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#authentication-methods" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Authentication Methods
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Authentication Methods">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#login-headless-bool-false-none" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        login(*, headless: bool = False) -&gt; None
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#restore_session-bool" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        restore_session() -&gt; bool
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#close-none" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        close() -&gt; None
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#jsonp-backed-methods" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        JSONP-Backed Methods
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="JSONP-Backed Methods">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#financialscode-livefalse-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        financials(code, *, live=False) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quarterlycode-cumulativefalse-livefalse-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        quarterly(code, *, cumulative=False, live=False) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cash_flowcode-livefalse-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        cash_flow(code, *, live=False) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#balance_sheetcode-livefalse-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        balance_sheet(code, *, live=False) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#employeescode-livefalse-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        employees(code, *, live=False) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#segmentscode-livefalse-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        segments(code, *, live=False) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dividendscode-livefalse-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        dividends(code, *, live=False) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#html-backed-methods" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HTML-Backed Methods
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="HTML-Backed Methods">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#summarycode-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        summary(code) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#company_infocode-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        company_info(code) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kartecode-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        karte(code) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#analystcode-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        analyst(code) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#valuationcode-dataframe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        valuation(code) -&gt; DataFrame
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cache-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cache Management
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cache Management">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#clear_cachecode-str-none-none-none" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        clear_cache(code: str | None = None) -&gt; None
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#list_stocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        list_stocks
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="api-reference">API Reference<a class="headerlink" href="#api-reference" title="Permanent link">&para;</a></h1>
+<h2 id="scouter">Scouter<a class="headerlink" href="#scouter" title="Permanent link">&para;</a></h2>
+<p>::: pymonex.Scouter</p>
+<p>The main high-level interface to Monex Stock Scouter data. All data methods return <code>pandas.DataFrame</code>.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pymonex</span><span class="w"> </span><span class="kn">import</span> <span class="n">Scouter</span>
+</code></pre></div>
+<h3 id="constructor">Constructor<a class="headerlink" href="#constructor" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">Scouter</span><span class="p">(</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>    <span class="n">cookie_path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>    <span class="o">*</span><span class="p">,</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    <span class="n">cache</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="n">cache_path</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="p">)</span>
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>cookie_path</code></td>
+<td><code>Path \| None</code></td>
+<td><code>None</code></td>
+<td>Custom path for cookie storage. Defaults to <code>~/.cache/pymonex/cookies.json</code></td>
+</tr>
+<tr>
+<td><code>cache</code></td>
+<td><code>bool</code></td>
+<td><code>False</code></td>
+<td>Enable ETag-based SQLite caching for JSONP data</td>
+</tr>
+<tr>
+<td><code>cache_path</code></td>
+<td><code>Path \| None</code></td>
+<td><code>None</code></td>
+<td>Custom path for cache database. Defaults to <code>~/.cache/pymonex/cache.db</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="authentication-methods">Authentication Methods<a class="headerlink" href="#authentication-methods" title="Permanent link">&para;</a></h3>
+<h4 id="login-headless-bool-false-none"><code>login(*, headless: bool = False) -&gt; None</code><a class="headerlink" href="#login-headless-bool-false-none" title="Permanent link">&para;</a></h4>
+<p>Open a browser window for manual passkey authentication. Session cookies are saved automatically.</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>headless</code></td>
+<td><code>bool</code></td>
+<td><code>False</code></td>
+<td>Run browser in headless mode</td>
+</tr>
+</tbody>
+</table>
+<h4 id="restore_session-bool"><code>restore_session() -&gt; bool</code><a class="headerlink" href="#restore_session-bool" title="Permanent link">&para;</a></h4>
+<p>Try to restore a previous session from saved cookies.</p>
+<p><strong>Returns:</strong> <code>True</code> if session was restored and is valid, <code>False</code> otherwise.</p>
+<h4 id="close-none"><code>close() -&gt; None</code><a class="headerlink" href="#close-none" title="Permanent link">&para;</a></h4>
+<p>Close the underlying HTTP client and release resources.</p>
+<hr />
+<h3 id="jsonp-backed-methods">JSONP-Backed Methods<a class="headerlink" href="#jsonp-backed-methods" title="Permanent link">&para;</a></h3>
+<p>These methods fetch data from JSONP chart endpoints. They support caching when <code>cache=True</code> is set in the constructor.</p>
+<p>All JSONP methods accept:</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>code</code></td>
+<td><code>str</code></td>
+<td><em>(required)</em></td>
+<td>Stock code (e.g., <code>"7203"</code>)</td>
+</tr>
+<tr>
+<td><code>live</code></td>
+<td><code>bool</code></td>
+<td><code>False</code></td>
+<td>Force fresh fetch, bypassing cache</td>
+</tr>
+</tbody>
+</table>
+<h4 id="financialscode-livefalse-dataframe"><code>financials(code, *, live=False) -&gt; DataFrame</code><a class="headerlink" href="#financialscode-livefalse-dataframe" title="Permanent link">&para;</a></h4>
+<p>通期業績推移 -- Annual financial performance.</p>
+<p><strong>Columns:</strong> 決算期, 会計基準, 売上高, 売上高前期比(%), 営業利益, 営業利益前期比(%), 経常利益, 経常利益前期比(%), 当期利益, 当期利益前期比(%), EPS, BPS</p>
+<h4 id="quarterlycode-cumulativefalse-livefalse-dataframe"><code>quarterly(code, *, cumulative=False, live=False) -&gt; DataFrame</code><a class="headerlink" href="#quarterlycode-cumulativefalse-livefalse-dataframe" title="Permanent link">&para;</a></h4>
+<p>四半期業績推移 -- Quarterly financial performance.</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>cumulative</code></td>
+<td><code>bool</code></td>
+<td><code>False</code></td>
+<td>Show cumulative quarterly data instead of single-quarter</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Columns:</strong> 決算期, 四半期, 売上高, 売上高前年比(%), 営業利益, 営業利益前年比(%), 経常利益, 経常利益前年比(%), 当期利益, 当期利益前年比(%), EPS</p>
+<h4 id="cash_flowcode-livefalse-dataframe"><code>cash_flow(code, *, live=False) -&gt; DataFrame</code><a class="headerlink" href="#cash_flowcode-livefalse-dataframe" title="Permanent link">&para;</a></h4>
+<p>キャッシュフロー推移 -- Cash flow statement.</p>
+<p><strong>Columns:</strong> 決算期, 営業CF, 投資CF, 財務CF, フリーCF, 現金同等物</p>
+<h4 id="balance_sheetcode-livefalse-dataframe"><code>balance_sheet(code, *, live=False) -&gt; DataFrame</code><a class="headerlink" href="#balance_sheetcode-livefalse-dataframe" title="Permanent link">&para;</a></h4>
+<p>貸借対照表 -- Balance sheet.</p>
+<p><strong>Columns:</strong> 決算期, 総資産, 流動資産, 現金, 売上債権, 棚卸資産, 固定資産, 有形固定資産, 無形固定資産, 投資その他, 負債合計, 流動負債, 仕入債務, 固定負債, 純資産, 自己資本</p>
+<h4 id="employeescode-livefalse-dataframe"><code>employees(code, *, live=False) -&gt; DataFrame</code><a class="headerlink" href="#employeescode-livefalse-dataframe" title="Permanent link">&para;</a></h4>
+<p>従業員数・1人当り業績 -- Headcount and per-employee performance.</p>
+<p><strong>Columns:</strong> 決算期, 従業員数, 売上高/人, 営業利益/人, 経常利益/人, 当期利益/人</p>
+<h4 id="segmentscode-livefalse-dataframe"><code>segments(code, *, live=False) -&gt; DataFrame</code><a class="headerlink" href="#segmentscode-livefalse-dataframe" title="Permanent link">&para;</a></h4>
+<p>セグメント業績 -- Business segment breakdown.</p>
+<p><strong>Columns:</strong> 決算期, セグメント, 売上高, 売上高前期比(%), 利益, 利益前期比(%), 利益率(%)</p>
+<h4 id="dividendscode-livefalse-dataframe"><code>dividends(code, *, live=False) -&gt; DataFrame</code><a class="headerlink" href="#dividendscode-livefalse-dataframe" title="Permanent link">&para;</a></h4>
+<p>配当・株主還元 -- Dividend per share history.</p>
+<p><strong>Columns:</strong> 決算期, 1株配当(円)</p>
+<hr />
+<h3 id="html-backed-methods">HTML-Backed Methods<a class="headerlink" href="#html-backed-methods" title="Permanent link">&para;</a></h3>
+<p>These methods scrape HTML pages. They always fetch fresh data (no caching) because the server sends no-cache headers.</p>
+<p>All HTML methods accept:</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>code</code></td>
+<td><code>str</code></td>
+<td><em>(required)</em></td>
+<td>Stock code (e.g., <code>"7203"</code>)</td>
+</tr>
+</tbody>
+</table>
+<h4 id="summarycode-dataframe"><code>summary(code) -&gt; DataFrame</code><a class="headerlink" href="#summarycode-dataframe" title="Permanent link">&para;</a></h4>
+<p>銘柄概要 -- Stock summary from the page header (name, price, market, sector).</p>
+<h4 id="company_infocode-dataframe"><code>company_info(code) -&gt; DataFrame</code><a class="headerlink" href="#company_infocode-dataframe" title="Permanent link">&para;</a></h4>
+<p>企業情報 -- Company profile and description.</p>
+<h4 id="kartecode-dataframe"><code>karte(code) -&gt; DataFrame</code><a class="headerlink" href="#kartecode-dataframe" title="Permanent link">&para;</a></h4>
+<p>銘柄カルテ -- Stock health summary across 6 dimensions.</p>
+<p><strong>Columns:</strong> 項目, 値, サブ項目, サブ値</p>
+<p>Dimensions: long-term trend, short-term trend, dividend, financial health, valuation, analyst rating.</p>
+<h4 id="analystcode-dataframe"><code>analyst(code) -&gt; DataFrame</code><a class="headerlink" href="#analystcode-dataframe" title="Permanent link">&para;</a></h4>
+<p>アナリスト予想 -- Analyst consensus estimates.</p>
+<h4 id="valuationcode-dataframe"><code>valuation(code) -&gt; DataFrame</code><a class="headerlink" href="#valuationcode-dataframe" title="Permanent link">&para;</a></h4>
+<p>株価指標 -- Valuation metrics (PER, PBR, EV/EBITDA).</p>
+<hr />
+<h3 id="cache-management">Cache Management<a class="headerlink" href="#cache-management" title="Permanent link">&para;</a></h3>
+<h4 id="clear_cachecode-str-none-none-none"><code>clear_cache(code: str | None = None) -&gt; None</code><a class="headerlink" href="#clear_cachecode-str-none-none-none" title="Permanent link">&para;</a></h4>
+<p>Clear cached data. Only available when <code>cache=True</code> was set in the constructor.</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>code</code></td>
+<td><code>str \| None</code></td>
+<td><code>None</code></td>
+<td>Stock code to clear. If <code>None</code>, clears entire cache</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="list_stocks">list_stocks<a class="headerlink" href="#list_stocks" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pymonex</span><span class="w"> </span><span class="kn">import</span> <span class="n">list_stocks</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">list_stocks</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">refresh</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span>
+</code></pre></div>
+<p>Get all actively traded domestic equities from the JPX (Japan Exchange Group) master file.</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>refresh</code></td>
+<td><code>bool</code></td>
+<td><code>False</code></td>
+<td>Force re-download of master data (otherwise cached for 7 days)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Returns:</strong> DataFrame with columns: コード, 銘柄名, 市場区分, 33業種区分, 17業種区分, 規模区分</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>This function does <strong>not</strong> require Monex authentication. It downloads public data from JPX.</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  ページトップへ戻る
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy", "content.code.annotate", "navigation.sections", "navigation.expand", "navigation.top", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

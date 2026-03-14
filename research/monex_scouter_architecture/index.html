@@ -1,0 +1,1017 @@
+
+<!doctype html>
+<html lang="ja" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Python library & CLI for Monex 銘柄スカウター">
+      
+      
+        <meta name="author" content="obichan117">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.5">
+    
+    
+      
+        <title>Monex 銘柄スカウター - Architecture Research - pymonex</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#monex-architecture-research" class="md-skip">
+          コンテンツにスキップ
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="ヘッダー">
+    <a href="../.." title="pymonex" class="md-header__button md-logo" aria-label="pymonex" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            pymonex
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Monex 銘柄スカウター - Architecture Research
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="検索" placeholder="検索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="検索">
+        
+        <button type="reset" class="md-search__icon md-icon" title="クリア" aria-label="クリア" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            検索を初期化
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/obichan117/pymonex" title="リポジトリへ" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    obichan117/pymonex
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="ナビゲーション" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="pymonex" class="md-nav__button md-logo" aria-label="pymonex" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    pymonex
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/obichan117/pymonex" title="リポジトリへ" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    obichan117/pymonex
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../getting-started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CLI Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目次">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目次
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#authentication" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Authentication
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Authentication">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#login-flow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Login Flow
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#auth-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Auth Requirements
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Architecture
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Data Architecture">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#two-data-sources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Two Data Sources
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#jsonp-api-endpoints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        JSONP API Endpoints
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#jsonp-callback-pattern" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        JSONP Callback Pattern
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#internal-php-endpoints-require-session-cookies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Internal PHP Endpoints (require session cookies)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#page-urls-tab-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Page URLs (Tab Structure)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Page URLs (Tab Structure)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#searchdiscovery" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Search/Discovery
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#html-embedded-data-server-side-rendered" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HTML-Embedded Data (Server-Side Rendered)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="HTML-Embedded Data (Server-Side Rendered)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#inline-json-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inline JSON Data
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#technology-stack" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Technology Stack
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recommended-library-approach" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recommended Library Approach
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Recommended Library Approach">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#for-graphchart-data-jsonp-endpoints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        For Graph/Chart Data (JSONP endpoints)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#for-table-data-html-embedded" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        For Table Data (HTML-embedded)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recommended-hybrid-approach" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recommended Hybrid Approach
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="monex-architecture-research">Monex 銘柄スカウター - Architecture Research<a class="headerlink" href="#monex-architecture-research" title="Permanent link">&para;</a></h1>
+<h2 id="overview">Overview<a class="headerlink" href="#overview" title="Permanent link">&para;</a></h2>
+<p>銘柄スカウター is a stock analysis tool by Monex Securities, hosted at <code>monex.ifis.co.jp</code> (operated by IFIS Japan).</p>
+<h2 id="authentication">Authentication<a class="headerlink" href="#authentication" title="Permanent link">&para;</a></h2>
+<h3 id="login-flow">Login Flow<a class="headerlink" href="#login-flow" title="Permanent link">&para;</a></h3>
+<ol>
+<li>User logs in at <code>www.monex.co.jp</code></li>
+<li>銘柄スカウター is launched via SSO URL:
+   <code>https://mst.monex.co.jp/pc/ITS/login/LoginIDPassword.jsp?transKbn=2&amp;url1=/servlet/ITS/info/InfoToolCommonActivate?encodePrm=5y1xlqqnz87xhs35bqa6lu7dbu37g</code></li>
+<li>Redirects to <code>monex.ifis.co.jp</code> with session params (<code>hc</code>, <code>u_id</code>)</li>
+<li>Sets cookies: <code>PHPSESSID</code>, <code>USER_ID</code>, <code>C_HC</code></li>
+</ol>
+<h3 id="auth-requirements">Auth Requirements<a class="headerlink" href="#auth-requirements" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>HTML pages</strong> (<code>monex.ifis.co.jp</code>): Require session cookies (PHPSESSID + C_HC)</li>
+<li><strong>JSON endpoints</strong> (<code>img-sec.ifis.co.jp</code>): CloudFront-protected, return 403 without proper Referer header. These are JSONP endpoints loaded via <code>&lt;script&gt;</code> tags (no cookies sent cross-domain). <strong>Likely need Referer: https://monex.ifis.co.jp/</strong> header to access.</li>
+</ul>
+<h2 id="data-architecture">Data Architecture<a class="headerlink" href="#data-architecture" title="Permanent link">&para;</a></h2>
+<h3 id="two-data-sources">Two Data Sources<a class="headerlink" href="#two-data-sources" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Server-side rendered HTML</strong> - Most tabular data is embedded directly in the page HTML</li>
+<li><strong>JSONP API</strong> - Chart/graph data loaded via <code>$.ajax({dataType:'jsonp'})</code> from <code>img-sec.ifis.co.jp</code></li>
+</ol>
+<h3 id="jsonp-api-endpoints">JSONP API Endpoints<a class="headerlink" href="#jsonp-api-endpoints" title="Permanent link">&para;</a></h3>
+<p><strong>Base URL</strong>: <code>https://img-sec.ifis.co.jp/graph/{data_type}/{stock_code}.json</code>
+<strong>Real-time Base</strong>: <code>https://img-sec.ifis.co.jp/graph_rt/{data_type}/{stock_code}.json</code></p>
+<table>
+<thead>
+<tr>
+<th>Endpoint Path</th>
+<th>Description</th>
+<th>Used By</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>stock_price/{code}.json</code></td>
+<td>Stock price history</td>
+<td>All tabs</td>
+</tr>
+<tr>
+<td><code>stock_chart_prog_all/{code}.json</code></td>
+<td>Progress chart (all metrics)</td>
+<td>企業分析</td>
+</tr>
+<tr>
+<td><code>stock_chart_prog_n_all/{code}.json</code></td>
+<td>Progress chart (normalized)</td>
+<td>企業分析</td>
+</tr>
+<tr>
+<td><code>zaimu_fy_all/{code}.json</code></td>
+<td>Annual financials (all)</td>
+<td>企業分析</td>
+</tr>
+<tr>
+<td><code>zaimu_4q_all/{code}.json</code></td>
+<td>Quarterly financials (all)</td>
+<td>企業分析</td>
+</tr>
+<tr>
+<td><code>zaimu_4q_acc/{code}.json</code></td>
+<td>Quarterly financials (cumulative)</td>
+<td>企業分析</td>
+</tr>
+<tr>
+<td><code>zaimu_fa/{code}.json</code></td>
+<td>Financial analysis (fluctuation)</td>
+<td>企業分析</td>
+</tr>
+<tr>
+<td><code>zaimu_bs/{code}.json</code></td>
+<td>Balance sheet</td>
+<td>企業分析</td>
+</tr>
+<tr>
+<td><code>zaimu_fnc/{code}.json</code></td>
+<td>Financial condition</td>
+<td>企業分析</td>
+</tr>
+<tr>
+<td><code>zaimu_itd/{code}.json</code></td>
+<td>Capex/depreciation/R&amp;D</td>
+<td>企業分析</td>
+</tr>
+<tr>
+<td><code>zaimu_ive/{code}.json</code></td>
+<td>Interest-bearing debt</td>
+<td>企業分析</td>
+</tr>
+<tr>
+<td><code>zaimu_turnover_rate/{code}.json</code></td>
+<td>Turnover ratios</td>
+<td>企業分析</td>
+</tr>
+<tr>
+<td><code>employee/{code}.json</code></td>
+<td>Employee data</td>
+<td>企業分析</td>
+</tr>
+<tr>
+<td><code>seg_sales_pct/{code}.json</code></td>
+<td>Segment sales composition</td>
+<td>セグメント</td>
+</tr>
+<tr>
+<td><code>segment_fy/{code}.json</code></td>
+<td>Segment annual data</td>
+<td>セグメント</td>
+</tr>
+<tr>
+<td><code>segment_4q/{code}.json</code></td>
+<td>Segment quarterly data</td>
+<td>セグメント</td>
+</tr>
+<tr>
+<td><code>foreign_sales/{code}.json</code></td>
+<td>Overseas sales data</td>
+<td>セグメント</td>
+</tr>
+<tr>
+<td><code>act_est_hist_n/{code}.json</code> (graph_rt)</td>
+<td>Actual vs estimate history</td>
+<td>業績予想修正</td>
+</tr>
+<tr>
+<td><code>zaimu_dps/{code}.json</code></td>
+<td>Dividend data (chart)</td>
+<td>配当</td>
+</tr>
+<tr>
+<td><code>zaimu_dps_table/{code}.json</code></td>
+<td>Dividend data (table)</td>
+<td>配当</td>
+</tr>
+<tr>
+<td><code>stock_chart_dpsr/{code}.json</code></td>
+<td>Est. dividend yield chart</td>
+<td>配当</td>
+</tr>
+<tr>
+<td><code>stock_chart_dpr/{code}.json</code></td>
+<td>Actual dividend yield chart</td>
+<td>配当</td>
+</tr>
+<tr>
+<td><code>cons_chart/{code}.json</code></td>
+<td>Analyst consensus</td>
+<td>アナリスト予想</td>
+</tr>
+<tr>
+<td><code>stock_index/{code}.json</code></td>
+<td>PER/PBR/Dividend yield</td>
+<td>株価指標</td>
+</tr>
+<tr>
+<td><code>stock_chart_eveb/{code}.json</code></td>
+<td>EV/EBITDA data</td>
+<td>株価指標</td>
+</tr>
+<tr>
+<td><code>theory_per_est/{code}.json</code></td>
+<td>Theory PER (estimate)</td>
+<td>理論株価</td>
+</tr>
+<tr>
+<td><code>theory_per_base/{code}.json</code></td>
+<td>Theory PER (base)</td>
+<td>理論株価</td>
+</tr>
+<tr>
+<td><code>theory_eps_est/{code}.json</code></td>
+<td>Theory EPS (estimate)</td>
+<td>理論株価</td>
+</tr>
+<tr>
+<td><code>theory_pbr_base/{code}.json</code></td>
+<td>Theory PBR (base)</td>
+<td>理論株価</td>
+</tr>
+<tr>
+<td><code>theory_pbr_est/{code}.json</code></td>
+<td>Theory PBR (estimate)</td>
+<td>理論株価</td>
+</tr>
+<tr>
+<td><code>theory_bps_move/{code}.json</code></td>
+<td>BPS movement</td>
+<td>理論株価</td>
+</tr>
+</tbody>
+</table>
+<h3 id="jsonp-callback-pattern">JSONP Callback Pattern<a class="headerlink" href="#jsonp-callback-pattern" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Standard: <code>{data_type}{stock_code}</code> (e.g., <code>stock_price7203</code>, <code>z_fy_all7203</code>)</li>
+<li>Exception: <code>eveb{code}</code> for <code>stock_chart_eveb</code></li>
+</ul>
+<h3 id="internal-php-endpoints-require-session-cookies">Internal PHP Endpoints (require session cookies)<a class="headerlink" href="#internal-php-endpoints-require-session-cookies" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>/index.php?sa=favorite&amp;type=insert&amp;code={code}</code> - Add to favorites</li>
+<li><code>/index.php?sa=favorite&amp;type=delete&amp;code={code}</code> - Remove from favorites</li>
+<li><code>/index.php?sa=autoComplete&amp;wd={query}&amp;limit={n}</code> - Stock search autocomplete</li>
+<li><code>/index.php?sa=tablestate&amp;type=open&amp;section_id={id}</code> - Toggle table sections</li>
+<li><code>/index.php?sa=snsshare</code> - SNS share</li>
+</ul>
+<h2 id="page-urls-tab-structure">Page URLs (Tab Structure)<a class="headerlink" href="#page-urls-tab-structure" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Tab</th>
+<th>URL Pattern</th>
+<th><code>sa</code> parameter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>企業分析</td>
+<td><code>?sa=report_zaimu&amp;bcode={code}</code></td>
+<td><code>report_zaimu</code></td>
+</tr>
+<tr>
+<td>チャート</td>
+<td><code>?sa=report_chart&amp;bcode={code}</code></td>
+<td><code>report_chart</code></td>
+</tr>
+<tr>
+<td>セグメント・海外</td>
+<td><code>?sa=report_segment&amp;bcode={code}</code></td>
+<td><code>report_segment</code></td>
+</tr>
+<tr>
+<td>業績予想修正</td>
+<td><code>?sa=report_announce_hist&amp;bcode={code}</code></td>
+<td><code>report_announce_hist</code></td>
+</tr>
+<tr>
+<td>配当・株主還元</td>
+<td><code>?sa=report_dps&amp;bcode={code}</code></td>
+<td><code>report_dps</code></td>
+</tr>
+<tr>
+<td>アナリスト予想</td>
+<td><code>?sa=report_est&amp;bcode={code}</code></td>
+<td><code>report_est</code></td>
+</tr>
+<tr>
+<td>株価指標</td>
+<td><code>?sa=report_index&amp;bcode={code}</code></td>
+<td><code>report_index</code></td>
+</tr>
+<tr>
+<td>理論株価</td>
+<td><code>?sa=report_theory_dps&amp;bcode={code}</code></td>
+<td><code>report_theory_dps</code></td>
+</tr>
+<tr>
+<td>業績ニュース</td>
+<td><code>?sa=report_topix&amp;bcode={code}</code></td>
+<td><code>report_topix</code></td>
+</tr>
+<tr>
+<td>適時開示</td>
+<td><code>?sa=report_disclose&amp;bcode={code}</code></td>
+<td><code>report_disclose</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="searchdiscovery">Search/Discovery<a class="headerlink" href="#searchdiscovery" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>?sa=find&amp;ta=e&amp;wd={query}</code> - Search by name/code</li>
+<li><code>?sa=find&amp;ta=e&amp;type=1</code> - Basic info list</li>
+<li><code>?sa=find&amp;ta=p&amp;type=1</code> - Earnings schedule list</li>
+<li><code>?sa=find&amp;ta=n&amp;type=1</code> - Earnings forecast list</li>
+</ul>
+<h2 id="html-embedded-data-server-side-rendered">HTML-Embedded Data (Server-Side Rendered)<a class="headerlink" href="#html-embedded-data-server-side-rendered" title="Permanent link">&para;</a></h2>
+<p>The 企業分析 page embeds rich structured data in HTML tables:
+- <strong>企業情報</strong>: Company overview, products, employees, listing date
+- <strong>同業他社情報</strong>: Peer companies
+- <strong>銘柄カルテ</strong>: Stock "medical chart" - key metrics summary
+- <strong>今期進捗状況</strong>: Current period progress (sales, op profit, rp, np with Q1-Q3 actuals)
+- <strong>通期業績推移</strong>: Full-year financials (10+ years of P&amp;L data with growth rates)
+- <strong>四半期業績推移</strong>: Quarterly financials (3-month and cumulative)
+- <strong>キャッシュフロー推移</strong>: Cash flow history
+- <strong>貸借対照表</strong>: Balance sheet (full breakdown)
+- <strong>設備投資・減価償却費・研究開発費</strong>: Capex/Depreciation/R&amp;D
+- <strong>有利子負債</strong>: Interest-bearing debt ratios
+- <strong>各種回転率</strong>: Turnover ratios
+- <strong>従業員数・1人当り業績</strong>: Headcount &amp; per-employee metrics
+- <strong>指標一覧</strong>: Valuation metrics (PER, PBR, ROE, ROA, etc.)</p>
+<h3 id="inline-json-data">Inline JSON Data<a class="headerlink" href="#inline-json-data" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Stock price summary (embedded via <code>JSON.parse()</code>): PER, PBR, 52-week high/low, target price, etc.</li>
+<li>Adjustment coefficients (for stock splits)</li>
+<li>User info (favorites, viewing history)</li>
+<li>Theory stock price data (massive inline JSON on 理論株価 tab)</li>
+</ul>
+<h2 id="technology-stack">Technology Stack<a class="headerlink" href="#technology-stack" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Backend</strong>: PHP (traditional server-side rendering)</li>
+<li><strong>Frontend</strong>: jQuery 2.2.4, jQuery UI</li>
+<li><strong>Charts</strong>: Highstock (Highcharts for financial data)</li>
+<li><strong>Data Transport</strong>: JSONP (not standard AJAX/REST)</li>
+<li><strong>CDN</strong>: CloudFront (for <code>img-sec.ifis.co.jp</code>)</li>
+<li><strong>Other</strong>: html-to-image.js (screenshot export), jquery.tablesorter, jquery.rateyo, moment.js, bignumber.js</li>
+</ul>
+<h2 id="recommended-library-approach">Recommended Library Approach<a class="headerlink" href="#recommended-library-approach" title="Permanent link">&para;</a></h2>
+<h3 id="for-graphchart-data-jsonp-endpoints">For Graph/Chart Data (JSONP endpoints)<a class="headerlink" href="#for-graphchart-data-jsonp-endpoints" title="Permanent link">&para;</a></h3>
+<p><strong>Backend API approach</strong>: Make HTTP requests to <code>img-sec.ifis.co.jp</code> with proper Referer header.
+- Pros: Structured JSON, clean data
+- Cons: Need to handle JSONP wrapper, may need Referer header, CloudFront may block</p>
+<h3 id="for-table-data-html-embedded">For Table Data (HTML-embedded)<a class="headerlink" href="#for-table-data-html-embedded" title="Permanent link">&para;</a></h3>
+<p><strong>HTML scraping approach</strong>: Fetch HTML pages from <code>monex.ifis.co.jp</code> with session cookies, parse HTML tables.
+- Pros: Rich data already in structured tables, no additional requests needed
+- Cons: Requires session cookies (login), HTML parsing needed</p>
+<h3 id="recommended-hybrid-approach">Recommended Hybrid Approach<a class="headerlink" href="#recommended-hybrid-approach" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Login via requests</strong>: POST to <code>mst.monex.co.jp</code> login endpoint, follow redirects to get session cookies</li>
+<li><strong>Scrape HTML</strong>: Fetch each tab's HTML, parse embedded tables with BeautifulSoup</li>
+<li><strong>Fetch JSONP</strong>: Use session's Referer context to fetch JSON endpoints, strip JSONP wrapper</li>
+<li>Both sources complement each other - HTML has table data, JSONP has chart/graph data</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  ページトップへ戻る
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.code.copy", "content.code.annotate", "navigation.sections", "navigation.expand", "navigation.top", "toc.follow"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
